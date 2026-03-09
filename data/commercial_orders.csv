@@ -1,0 +1,1801 @@
+order_id,order_date,region,segment,channel,product_category,is_returning_customer,units,discount_pct,marketing_spend,website_sessions,delivery_days,support_tickets,customer_tenure_months,satisfaction_score,order_value,repeat_purchase_next_90d
+ORD-10312,2023-01-01,North America,Enterprise,Social,Training Services,0,11,17.02,308.09,77,5.5,1,39,3.66,11064.51,0
+ORD-10349,2023-01-01,North America,Enterprise,Paid Search,Training Services,0,8,12.93,718.07,182,1.9,2,43,3.43,8255.13,1
+ORD-11265,2023-01-02,Asia-Pacific,SMB,Organic,AI Insights,1,2,11.16,82.4,38,3.5,1,32,2.66,2934.3,0
+ORD-11296,2023-01-02,North America,Enterprise,Organic,Data Prep,1,6,10.14,271.5,74,4.4,2,37,2.85,8597.89,1
+ORD-11275,2023-01-02,Europe,Consumer,Referral,BI Platform,0,10,9.28,323.01,95,5.7,0,20,2.45,7820.8,1
+ORD-10206,2023-01-02,North America,SMB,Email,BI Platform,1,13,8.91,314.83,120,7.2,4,27,1.98,15685.43,1
+ORD-10997,2023-01-03,North America,SMB,Organic,BI Platform,0,2,15.39,323.6,101,2.4,1,24,3.15,2212.97,0
+ORD-11365,2023-01-03,Africa,SMB,Organic,AI Insights,1,5,10.83,223.79,94,8.8,1,24,3.08,7169.61,0
+ORD-10534,2023-01-03,North America,SMB,Referral,BI Platform,1,1,6.08,291.6,80,6.3,2,18,2.81,1470.18,0
+ORD-10521,2023-01-04,Europe,Enterprise,Email,BI Platform,0,7,12.75,188.16,98,6.2,2,22,2.45,13130.17,1
+ORD-10377,2023-01-04,Europe,Consumer,Organic,AI Insights,0,1,10.92,261.46,106,4.7,1,1,2.91,622.66,0
+ORD-10570,2023-01-05,Europe,SMB,Social,Data Prep,0,1,13.22,697.42,194,3.3,1,31,2.74,686.99,0
+ORD-11618,2023-01-05,Latin America,Enterprise,Paid Search,BI Platform,0,2,10.61,755.24,199,5.9,4,41,2.98,4140.42,0
+ORD-10897,2023-01-06,North America,Enterprise,Referral,AI Insights,1,5,9.89,301.11,96,6.8,6,40,3.2,11953.25,0
+ORD-11522,2023-01-07,Latin America,Consumer,Paid Search,Data Prep,1,4,5.04,809.02,197,6.1,1,15,3.65,2627.45,0
+ORD-11763,2023-01-07,North America,Enterprise,Social,AI Insights,1,8,18.6,340.68,99,5.9,1,33,3.35,16869.32,0
+ORD-11476,2023-01-07,Europe,SMB,Referral,BI Platform,0,1,13.64,367.68,122,3.4,6,6,3.06,1119.3,0
+ORD-11000,2023-01-07,North America,Consumer,Referral,BI Platform,1,13,18.0,130.94,45,7.7,1,34,3.16,8835.11,0
+ORD-10134,2023-01-07,Africa,Consumer,Organic,Training Services,1,5,9.16,235.11,79,5.0,3,1,2.94,2115.22,0
+ORD-10041,2023-01-09,Asia-Pacific,SMB,Organic,AI Insights,1,3,12.25,194.17,74,5.4,5,8,2.35,4214.22,0
+ORD-10385,2023-01-09,Latin America,Enterprise,Organic,AI Insights,0,3,21.39,242.51,70,1.4,2,28,3.48,6073.37,1
+ORD-10785,2023-01-09,Europe,SMB,Social,AI Insights,0,11,10.21,467.94,135,7.7,1,26,3.28,15377.6,1
+ORD-11093,2023-01-09,North America,SMB,Social,BI Platform,1,8,12.61,610.82,193,3.8,0,28,3.23,9372.88,1
+ORD-10986,2023-01-10,Europe,SMB,Referral,BI Platform,0,13,4.57,404.95,118,7.1,1,10,3.01,16476.68,1
+ORD-11615,2023-01-10,North America,Enterprise,Paid Search,Training Services,1,11,9.78,460.31,129,4.0,0,48,3.43,11770.67,1
+ORD-11762,2023-01-11,North America,Consumer,Organic,AI Insights,0,10,15.92,172.84,64,3.8,0,5,3.13,8661.5,0
+ORD-10714,2023-01-11,Asia-Pacific,Enterprise,Organic,Data Prep,1,8,18.23,294.98,89,1.9,1,18,3.08,10882.48,1
+ORD-11031,2023-01-11,Asia-Pacific,SMB,Paid Search,Data Prep,0,1,20.11,415.23,116,4.6,0,7,2.65,963.3,0
+ORD-11782,2023-01-11,North America,SMB,Email,AI Insights,0,10,10.19,377.8,110,2.8,6,24,3.01,14086.24,1
+ORD-11029,2023-01-12,Europe,Consumer,Paid Search,BI Platform,1,4,18.33,514.44,141,2.6,4,29,2.96,2857.82,1
+ORD-11774,2023-01-12,Africa,SMB,Email,Data Prep,0,3,11.0,370.53,98,6.5,3,16,2.6,2588.1,0
+ORD-11459,2023-01-12,Europe,Enterprise,Organic,BI Platform,1,10,2.4,234.44,65,4.6,0,21,3.41,21511.44,1
+ORD-10436,2023-01-13,North America,Enterprise,Paid Search,Training Services,0,10,4.65,753.78,212,5.9,0,36,2.37,11523.94,0
+ORD-10515,2023-01-13,North America,SMB,Paid Search,AI Insights,0,11,9.76,715.53,181,3.0,1,11,2.83,15098.9,1
+ORD-11566,2023-01-14,North America,SMB,Paid Search,Data Prep,1,6,13.01,575.82,143,3.9,1,26,3.08,5015.52,0
+ORD-11015,2023-01-15,North America,SMB,Paid Search,BI Platform,1,7,15.68,949.65,252,4.0,1,10,3.19,7627.42,1
+ORD-10586,2023-01-16,North America,Consumer,Organic,BI Platform,0,2,14.75,323.77,87,5.2,1,29,2.62,1626.33,0
+ORD-11617,2023-01-17,Africa,Consumer,Organic,BI Platform,1,11,15.83,379.4,103,6.7,3,31,3.01,8347.59,1
+ORD-10169,2023-01-18,Latin America,SMB,Referral,Training Services,0,13,6.79,163.89,58,7.0,1,15,2.33,8612.26,0
+ORD-11207,2023-01-18,Europe,Enterprise,Referral,BI Platform,0,7,10.18,390.52,137,3.9,3,40,3.74,14098.68,0
+ORD-11713,2023-01-18,Latin America,Consumer,Referral,Data Prep,0,8,13.85,487.52,127,5.2,1,26,2.89,4199.13,0
+ORD-11676,2023-01-18,Asia-Pacific,Consumer,Referral,BI Platform,1,13,16.52,435.52,110,7.7,2,12,3.13,9297.78,1
+ORD-11160,2023-01-18,North America,Consumer,Referral,Data Prep,1,2,17.43,405.16,106,3.9,2,18,3.76,658.71,1
+ORD-10945,2023-01-19,North America,Consumer,Paid Search,AI Insights,1,13,14.78,883.59,209,2.6,4,34,3.13,11400.96,1
+ORD-11384,2023-01-20,Latin America,Enterprise,Paid Search,AI Insights,1,6,7.88,630.25,163,6.6,4,22,3.08,14255.55,0
+ORD-10855,2023-01-20,Europe,Consumer,Paid Search,Training Services,1,12,12.27,919.92,229,4.1,2,21,3.29,4771.26,0
+ORD-10519,2023-01-20,Asia-Pacific,Consumer,Referral,BI Platform,1,9,15.19,377.73,116,5.4,1,22,4.06,6442.66,0
+ORD-10291,2023-01-21,North America,Consumer,Email,BI Platform,1,7,4.24,301.16,89,4.0,0,21,3.43,6016.98,1
+ORD-10693,2023-01-21,Europe,Consumer,Referral,AI Insights,0,7,10.29,412.28,96,4.6,1,16,3.01,6555.64,0
+ORD-11108,2023-01-21,Latin America,Consumer,Organic,AI Insights,0,12,20.89,404.67,123,8.1,1,20,2.59,9863.93,0
+ORD-11569,2023-01-21,Europe,SMB,Paid Search,AI Insights,1,10,10.39,1008.51,263,6.5,1,25,3.35,14067.32,1
+ORD-10606,2023-01-22,Asia-Pacific,SMB,Organic,AI Insights,0,5,10.07,233.32,79,3.9,1,7,2.74,7113.45,1
+ORD-10237,2023-01-23,Asia-Pacific,Enterprise,Organic,AI Insights,0,6,17.88,178.4,66,3.4,0,42,3.41,12884.78,1
+ORD-11180,2023-01-24,Asia-Pacific,SMB,Paid Search,Training Services,0,5,8.54,604.25,165,5.1,5,17,2.35,3177.45,0
+ORD-11745,2023-01-24,Africa,SMB,Organic,AI Insights,0,3,21.72,189.84,51,5.9,1,30,2.05,3790.79,1
+ORD-11330,2023-01-24,Asia-Pacific,SMB,Email,AI Insights,0,10,16.89,295.46,81,6.7,1,35,3.08,13016.95,0
+ORD-10455,2023-01-25,North America,SMB,Social,Training Services,0,3,10.21,367.23,87,4.5,0,14,3.24,1794.35,0
+ORD-11051,2023-01-25,North America,SMB,Email,BI Platform,0,6,18.23,385.47,109,4.1,1,18,2.55,6862.07,0
+ORD-11277,2023-01-26,North America,SMB,Email,Training Services,0,10,21.42,213.01,65,6.6,2,42,2.67,5764.13,0
+ORD-11040,2023-01-27,North America,Consumer,Organic,Data Prep,0,6,0.0,173.25,51,2.0,2,1,2.7,4100.63,1
+ORD-11166,2023-01-27,Asia-Pacific,SMB,Email,AI Insights,1,12,14.95,275.89,87,5.8,1,20,3.21,15799.28,0
+ORD-11467,2023-01-27,North America,Consumer,Paid Search,BI Platform,0,3,13.09,881.39,190,4.7,1,1,2.62,2227.82,0
+ORD-10831,2023-01-27,Africa,SMB,Social,Data Prep,1,11,20.94,440.99,118,5.4,2,23,3.42,8776.36,1
+ORD-11507,2023-01-27,Europe,Enterprise,Paid Search,AI Insights,0,1,2.89,652.49,173,5.7,3,15,2.72,2385.93,1
+ORD-10603,2023-01-28,Asia-Pacific,Consumer,Referral,BI Platform,1,10,10.09,382.41,132,1.4,1,34,3.58,7611.14,1
+ORD-11703,2023-01-30,Africa,SMB,Paid Search,BI Platform,0,10,10.98,731.11,174,7.1,1,17,2.59,11845.64,1
+ORD-11039,2023-01-30,North America,Enterprise,Organic,AI Insights,1,6,22.51,254.61,75,3.7,1,13,2.81,12085.69,1
+ORD-10374,2023-01-30,North America,SMB,Organic,BI Platform,0,11,14.42,140.29,51,6.8,2,10,3.0,12589.81,1
+ORD-11398,2023-01-31,Africa,Enterprise,Paid Search,AI Insights,0,12,8.23,833.46,226,4.2,1,25,3.4,28499.38,1
+ORD-11690,2023-02-02,Asia-Pacific,SMB,Paid Search,Data Prep,1,11,21.57,808.38,182,4.9,2,35,2.67,8597.99,1
+ORD-10226,2023-02-02,North America,Consumer,Paid Search,AI Insights,1,10,4.23,660.88,162,3.6,2,19,3.45,9651.26,1
+ORD-11728,2023-02-02,North America,Consumer,Paid Search,Training Services,0,6,15.18,705.03,185,5.6,0,7,3.35,2467.84,1
+ORD-10638,2023-02-03,Asia-Pacific,SMB,Referral,BI Platform,1,9,20.92,318.65,76,4.3,0,18,2.97,9233.84,1
+ORD-11643,2023-02-04,North America,SMB,Paid Search,BI Platform,0,4,9.22,670.87,192,4.6,1,16,2.82,4569.85,0
+ORD-10523,2023-02-05,Africa,Enterprise,Paid Search,BI Platform,0,8,19.21,767.63,186,7.2,1,16,3.27,13926.99,1
+ORD-10002,2023-02-05,Asia-Pacific,Enterprise,Referral,Data Prep,1,5,5.23,268.65,75,3.4,1,31,3.57,7943.56,0
+ORD-11439,2023-02-07,Latin America,SMB,Email,Training Services,0,6,11.07,230.36,37,2.6,1,20,3.2,4422.55,1
+ORD-11469,2023-02-08,North America,Enterprise,Referral,AI Insights,0,9,14.38,264.15,95,4.6,3,15,2.9,19630.57,1
+ORD-11382,2023-02-10,Africa,SMB,Paid Search,AI Insights,0,6,16.59,963.09,253,4.5,1,10,2.62,8118.91,1
+ORD-11388,2023-02-16,Latin America,Enterprise,Social,AI Insights,1,12,5.28,390.81,102,3.4,3,15,2.93,28781.29,1
+ORD-10987,2023-02-17,North America,SMB,Social,BI Platform,0,3,16.27,662.28,172,5.1,3,8,2.69,3339.22,1
+ORD-10444,2023-02-17,North America,SMB,Referral,Data Prep,0,2,13.43,268.27,72,4.5,0,28,3.53,1717.27,0
+ORD-10302,2023-02-18,Africa,Consumer,Email,BI Platform,1,9,6.5,152.04,64,7.8,0,1,3.56,7118.4,0
+ORD-10022,2023-02-19,Latin America,SMB,Paid Search,AI Insights,0,13,0.27,456.3,118,6.1,0,25,2.49,20294.83,1
+ORD-11006,2023-02-19,Latin America,SMB,Social,Training Services,0,13,4.33,595.86,144,5.0,3,17,2.84,8897.74,0
+ORD-10089,2023-02-20,Europe,SMB,Paid Search,AI Insights,1,7,8.97,673.67,158,5.2,0,17,2.44,9967.39,1
+ORD-10690,2023-02-21,North America,Consumer,Organic,BI Platform,0,12,12.13,285.08,92,5.8,1,3,3.04,9446.64,1
+ORD-10163,2023-02-21,North America,Enterprise,Paid Search,BI Platform,1,2,20.27,468.52,122,5.5,1,29,3.86,3360.61,0
+ORD-10234,2023-02-22,Latin America,Enterprise,Paid Search,BI Platform,0,1,15.41,830.07,225,6.2,4,11,2.53,1875.26,1
+ORD-11582,2023-02-23,Europe,Consumer,Organic,BI Platform,0,11,14.22,354.93,82,6.0,4,31,2.93,8057.67,1
+ORD-11124,2023-02-23,Europe,Enterprise,Organic,Data Prep,1,10,12.3,217.59,78,4.3,2,42,3.35,14092.85,1
+ORD-11169,2023-02-24,North America,Enterprise,Email,Training Services,0,5,9.42,263.8,74,6.4,0,39,3.36,5570.9,1
+ORD-11701,2023-02-24,Latin America,SMB,Referral,BI Platform,0,6,17.91,234.1,98,4.4,2,16,2.64,6730.64,1
+ORD-11766,2023-02-25,Latin America,Consumer,Paid Search,AI Insights,1,9,11.97,659.56,171,5.6,4,15,3.57,7616.37,1
+ORD-10132,2023-02-26,Africa,Consumer,Referral,Data Prep,1,13,13.66,343.09,107,7.8,1,1,3.41,7592.38,1
+ORD-10975,2023-02-26,Africa,SMB,Organic,BI Platform,0,9,11.57,395.01,97,6.9,2,19,1.8,10784.66,0
+ORD-10728,2023-02-27,Europe,Consumer,Social,Data Prep,1,2,8.09,221.65,65,7.5,1,12,2.71,1129.27,0
+ORD-10869,2023-02-28,North America,SMB,Organic,BI Platform,0,2,1.64,219.23,82,4.8,2,19,2.58,2704.84,0
+ORD-11305,2023-03-01,Latin America,SMB,Referral,Data Prep,0,8,8.03,430.03,127,3.5,1,22,3.22,7234.21,1
+ORD-10810,2023-03-03,North America,Consumer,Paid Search,BI Platform,1,1,8.49,728.25,183,5.3,1,9,3.61,1024.2,1
+ORD-10890,2023-03-03,Europe,Consumer,Referral,AI Insights,0,2,19.27,364.79,85,5.3,0,23,3.35,1423.6,0
+ORD-10893,2023-03-05,North America,Consumer,Organic,Training Services,0,1,9.9,295.32,89,3.7,3,24,2.76,436.86,0
+ORD-11700,2023-03-07,Latin America,SMB,Referral,BI Platform,0,12,18.68,176.83,76,5.5,1,35,3.07,13533.53,1
+ORD-11371,2023-03-08,Latin America,SMB,Organic,AI Insights,0,5,6.21,265.18,96,5.0,1,19,2.63,7340.58,1
+ORD-11086,2023-03-09,Asia-Pacific,Enterprise,Paid Search,BI Platform,1,9,9.31,728.71,201,7.9,0,42,3.88,17812.94,1
+ORD-11779,2023-03-09,Europe,Enterprise,Social,BI Platform,1,2,1.76,280.48,93,1.6,1,12,3.51,4263.75,0
+ORD-11076,2023-03-09,Africa,SMB,Organic,AI Insights,0,4,0.0,355.04,115,2.7,6,29,2.66,6080.85,1
+ORD-11294,2023-03-09,Europe,SMB,Email,Data Prep,0,12,13.54,301.08,107,6.9,1,8,2.34,10340.95,1
+ORD-11712,2023-03-10,Latin America,Consumer,Paid Search,AI Insights,1,1,3.69,738.51,185,7.0,1,30,3.58,883.51,1
+ORD-10996,2023-03-10,Africa,SMB,Paid Search,AI Insights,1,3,3.44,506.35,148,5.2,5,9,2.93,4721.5,0
+ORD-10209,2023-03-10,Europe,SMB,Email,AI Insights,0,7,9.19,211.95,63,4.9,1,23,2.78,9921.65,1
+ORD-11314,2023-03-11,North America,SMB,Paid Search,AI Insights,0,4,9.54,941.09,212,6.9,2,17,2.69,5627.44,0
+ORD-10394,2023-03-11,North America,SMB,Organic,AI Insights,1,9,18.67,186.96,77,7.0,3,29,2.8,11379.28,1
+ORD-11061,2023-03-11,Africa,SMB,Social,AI Insights,0,9,10.23,583.44,153,4.6,3,7,2.41,12686.12,0
+ORD-11037,2023-03-11,Europe,SMB,Email,BI Platform,1,10,21.55,349.71,64,5.6,1,13,3.5,10572.96,1
+ORD-10795,2023-03-11,Europe,Consumer,Paid Search,Data Prep,1,10,4.72,662.32,195,5.4,3,12,3.15,6403.29,1
+ORD-10030,2023-03-13,Asia-Pacific,SMB,Organic,Data Prep,0,12,8.75,455.46,124,5.2,1,37,2.63,11122.24,1
+ORD-11449,2023-03-14,North America,SMB,Social,Training Services,0,11,9.38,479.36,115,4.3,2,10,3.08,7573.99,0
+ORD-10637,2023-03-15,Asia-Pacific,SMB,Social,BI Platform,1,5,17.69,276.81,93,6.3,1,25,2.54,5527.24,1
+ORD-10684,2023-03-16,Africa,Consumer,Social,BI Platform,1,3,7.48,582.21,167,8.3,1,12,3.34,2408.8,0
+ORD-10668,2023-03-16,North America,SMB,Email,BI Platform,1,4,0.82,477.71,116,5.5,1,24,2.69,5385.62,1
+ORD-10446,2023-03-16,Latin America,SMB,Paid Search,Training Services,1,10,17.03,869.1,220,5.2,2,20,3.03,6289.19,0
+ORD-10655,2023-03-18,Europe,SMB,Organic,BI Platform,1,11,18.62,194.3,67,3.8,2,32,3.18,12193.01,1
+ORD-11320,2023-03-20,Europe,Enterprise,Paid Search,Data Prep,1,10,4.71,1004.46,223,2.7,0,52,3.55,15864.25,1
+ORD-11012,2023-03-21,Europe,SMB,Email,Data Prep,0,3,10.71,216.04,68,6.1,0,14,2.7,2694.96,0
+ORD-10928,2023-03-21,Africa,SMB,Organic,Data Prep,0,7,5.06,253.19,85,5.8,1,12,2.99,6895.29,1
+ORD-10136,2023-03-21,Latin America,SMB,Paid Search,BI Platform,0,5,16.54,362.95,93,5.0,6,17,2.77,5441.63,0
+ORD-10772,2023-03-21,Africa,Consumer,Referral,Data Prep,1,1,3.88,284.05,101,4.6,0,19,3.49,180.0,0
+ORD-11018,2023-03-22,North America,SMB,Paid Search,Training Services,0,5,4.99,548.49,141,5.5,1,30,2.97,3582.87,1
+ORD-10459,2023-03-22,Africa,SMB,Email,BI Platform,1,13,11.92,213.12,73,6.0,1,7,3.01,15106.71,1
+ORD-11302,2023-03-23,Asia-Pacific,Consumer,Organic,Training Services,0,9,0.0,191.34,75,6.3,1,17,3.58,4506.27,0
+ORD-11219,2023-03-23,North America,Enterprise,Referral,BI Platform,1,1,14.46,396.66,133,5.3,1,37,3.1,1748.57,1
+ORD-11316,2023-03-24,Africa,Enterprise,Email,AI Insights,1,10,13.25,220.72,81,5.1,2,15,3.32,22283.36,1
+ORD-10576,2023-03-25,Latin America,Consumer,Referral,AI Insights,0,7,13.17,279.48,79,5.5,5,14,2.97,6289.58,1
+ORD-10926,2023-03-25,North America,Consumer,Email,Training Services,1,10,5.02,274.51,93,3.1,0,10,3.1,4675.38,0
+ORD-11781,2023-03-25,Asia-Pacific,Consumer,Email,Data Prep,0,5,0.0,322.89,105,6.9,0,26,2.46,3379.7,0
+ORD-11484,2023-03-25,Africa,Enterprise,Social,Training Services,0,1,10.15,62.6,40,6.4,1,40,2.67,1107.78,0
+ORD-11091,2023-03-26,Asia-Pacific,Consumer,Paid Search,AI Insights,0,8,2.39,524.62,129,5.4,0,24,3.45,7961.61,1
+ORD-10876,2023-03-27,Europe,SMB,Referral,BI Platform,1,8,12.95,282.58,87,3.4,1,34,3.77,9202.6,1
+ORD-11352,2023-03-27,North America,SMB,Organic,AI Insights,0,1,2.33,147.28,47,2.6,2,6,3.08,1720.34,0
+ORD-11203,2023-03-27,Asia-Pacific,Consumer,Paid Search,BI Platform,0,11,11.29,304.34,81,5.2,0,19,3.02,8362.92,0
+ORD-10907,2023-03-29,North America,Enterprise,Organic,Training Services,1,1,15.19,228.82,72,4.1,3,24,3.03,1120.89,0
+ORD-10579,2023-03-29,Europe,SMB,Social,AI Insights,0,1,19.66,483.11,127,5.0,2,24,2.8,1164.49,0
+ORD-10184,2023-03-31,Asia-Pacific,SMB,Referral,AI Insights,1,2,19.29,337.27,114,6.2,4,24,3.02,2712.58,0
+ORD-10280,2023-04-01,North America,SMB,Email,Training Services,1,2,22.55,360.77,81,5.7,1,19,3.06,1624.61,1
+ORD-11438,2023-04-01,Latin America,SMB,Social,Training Services,0,5,9.18,391.93,101,7.0,1,4,2.22,2766.39,0
+ORD-10197,2023-04-02,Asia-Pacific,SMB,Email,Data Prep,0,12,20.02,324.33,102,6.2,2,16,2.67,9558.1,0
+ORD-10896,2023-04-03,North America,Consumer,Paid Search,AI Insights,0,13,10.86,759.21,171,5.0,0,2,2.35,11783.96,1
+ORD-11141,2023-04-03,Asia-Pacific,Enterprise,Organic,BI Platform,0,1,32.62,274.1,84,3.2,1,29,3.62,1493.14,0
+ORD-11287,2023-04-03,Europe,SMB,Email,Training Services,0,8,12.06,332.97,95,4.3,4,21,2.66,5345.62,0
+ORD-11797,2023-04-04,North America,Consumer,Paid Search,Training Services,0,6,11.81,546.65,152,3.5,2,12,2.5,2491.82,0
+ORD-11432,2023-04-05,North America,SMB,Organic,BI Platform,0,10,9.54,405.53,123,3.3,3,21,2.88,12212.43,1
+ORD-10661,2023-04-05,Latin America,SMB,Social,Data Prep,1,2,12.19,445.74,124,4.3,1,26,3.5,1972.79,0
+ORD-10490,2023-04-06,Asia-Pacific,Consumer,Organic,Training Services,0,10,7.97,314.7,90,2.4,1,6,3.9,4440.3,1
+ORD-10160,2023-04-06,North America,SMB,Social,Training Services,0,3,14.55,201.01,68,6.2,1,20,2.79,1769.56,0
+ORD-10677,2023-04-07,Europe,Enterprise,Social,Data Prep,0,2,4.84,712.52,177,5.0,1,11,3.0,3385.44,0
+ORD-10816,2023-04-07,Latin America,Enterprise,Referral,Data Prep,1,6,14.32,371.57,105,3.5,3,17,3.61,7961.26,1
+ORD-11668,2023-04-07,North America,SMB,Social,Data Prep,0,6,17.74,414.46,138,5.7,5,36,3.14,4723.99,0
+ORD-10951,2023-04-07,North America,Consumer,Email,Training Services,0,7,17.66,455.96,131,1.0,0,35,3.55,2737.43,0
+ORD-11134,2023-04-08,Latin America,SMB,Social,Data Prep,1,2,15.37,401.47,108,5.8,5,22,2.93,2019.8,0
+ORD-10908,2023-04-08,North America,Enterprise,Email,Data Prep,0,7,22.55,336.5,83,5.3,2,36,3.03,8635.33,1
+ORD-10701,2023-04-08,Europe,SMB,Email,BI Platform,0,12,3.97,305.97,88,5.2,2,6,2.66,15659.15,1
+ORD-11083,2023-04-09,Asia-Pacific,SMB,Email,AI Insights,1,6,5.42,301.55,105,3.5,1,21,2.99,8613.23,1
+ORD-10527,2023-04-10,Latin America,Enterprise,Paid Search,AI Insights,1,12,10.96,920.61,235,9.1,1,20,2.51,27335.97,1
+ORD-10550,2023-04-10,Europe,Enterprise,Paid Search,Data Prep,0,6,16.46,680.41,184,3.8,1,29,3.58,8091.85,0
+ORD-11311,2023-04-10,Latin America,Enterprise,Paid Search,Training Services,1,11,19.73,678.28,165,5.9,6,15,2.6,10236.1,0
+ORD-10460,2023-04-10,Africa,SMB,Social,AI Insights,1,13,8.59,399.76,119,7.6,3,16,2.57,18715.55,1
+ORD-11649,2023-04-11,Asia-Pacific,Consumer,Social,BI Platform,0,4,15.53,548.43,152,5.4,3,35,3.36,2647.23,0
+ORD-10263,2023-04-11,North America,Enterprise,Paid Search,BI Platform,1,12,9.53,925.58,227,2.6,0,24,4.02,23405.54,1
+ORD-11430,2023-04-12,Latin America,SMB,Organic,Data Prep,0,11,12.45,152.74,63,6.9,2,31,3.03,10082.25,0
+ORD-10498,2023-04-13,Europe,Enterprise,Email,Data Prep,0,5,13.08,442.29,122,5.2,0,13,2.56,6952.76,1
+ORD-11223,2023-04-14,Asia-Pacific,SMB,Email,Data Prep,1,8,17.72,307.84,83,5.3,0,11,3.13,6750.57,1
+ORD-10113,2023-04-16,Africa,SMB,Email,BI Platform,1,6,7.36,203.86,68,3.2,3,33,3.37,7331.98,1
+ORD-11004,2023-04-16,Africa,Enterprise,Email,BI Platform,1,13,16.68,309.15,111,5.7,1,8,4.31,23693.15,1
+ORD-10346,2023-04-17,Latin America,Enterprise,Organic,BI Platform,1,1,8.84,166.98,48,5.9,2,49,3.05,2041.9,1
+ORD-10815,2023-04-18,Latin America,SMB,Email,BI Platform,1,1,25.74,407.35,130,5.6,2,15,3.02,831.11,0
+ORD-11085,2023-04-18,Asia-Pacific,Enterprise,Paid Search,Training Services,1,11,0.0,363.84,113,2.4,2,23,3.81,13421.83,1
+ORD-10431,2023-04-18,Asia-Pacific,SMB,Paid Search,BI Platform,1,11,11.42,700.68,188,4.3,3,27,2.6,12819.09,0
+ORD-11003,2023-04-19,North America,SMB,Email,Data Prep,0,7,0.76,288.4,88,5.1,1,1,2.54,6824.65,1
+ORD-10389,2023-04-19,Asia-Pacific,Consumer,Social,Data Prep,0,12,6.76,472.4,124,4.2,2,6,2.81,7438.17,0
+ORD-11605,2023-04-20,North America,Consumer,Organic,Data Prep,1,4,5.66,288.09,96,3.7,0,7,3.0,2491.4,0
+ORD-11161,2023-04-21,Asia-Pacific,Consumer,Referral,Data Prep,1,10,21.08,60.0,23,3.8,3,20,3.39,4840.79,0
+ORD-11532,2023-04-21,Africa,Enterprise,Organic,AI Insights,0,9,17.96,120.81,46,3.4,1,20,3.71,18855.37,1
+ORD-11599,2023-04-21,North America,SMB,Referral,AI Insights,0,13,17.6,380.63,126,4.8,0,12,2.74,16819.74,1
+ORD-11068,2023-04-22,North America,Consumer,Social,Training Services,1,1,5.29,483.64,126,5.2,3,24,2.76,239.83,0
+ORD-11281,2023-04-22,Europe,Enterprise,Referral,Training Services,1,12,8.26,335.75,96,5.4,1,33,3.04,13094.22,1
+ORD-10288,2023-04-22,Africa,Consumer,Social,AI Insights,0,5,18.64,379.22,90,5.4,1,21,2.86,4351.49,1
+ORD-11528,2023-04-23,North America,SMB,Social,BI Platform,1,7,16.17,413.93,117,5.8,3,18,2.74,7611.07,1
+ORD-10868,2023-04-24,North America,SMB,Social,BI Platform,1,5,1.92,266.44,70,6.1,1,21,3.06,7054.3,1
+ORD-10117,2023-04-26,Asia-Pacific,Consumer,Email,BI Platform,1,10,9.04,301.47,104,7.9,2,2,2.5,7689.51,1
+ORD-11752,2023-04-27,Latin America,SMB,Email,Training Services,1,10,9.98,342.68,114,6.0,2,18,2.86,6709.54,0
+ORD-10231,2023-05-01,Europe,SMB,Referral,BI Platform,1,3,16.06,411.51,127,6.1,4,16,3.23,3336.57,0
+ORD-10760,2023-05-03,Asia-Pacific,SMB,Paid Search,AI Insights,0,2,10.56,856.33,209,5.9,3,18,2.76,2370.32,0
+ORD-11143,2023-05-03,Asia-Pacific,Enterprise,Paid Search,Data Prep,1,2,7.59,975.68,240,2.9,2,31,4.04,2902.36,1
+ORD-11328,2023-05-04,North America,SMB,Email,AI Insights,0,2,14.82,231.65,65,4.9,2,17,2.47,2778.17,0
+ORD-11231,2023-05-04,Africa,Enterprise,Paid Search,BI Platform,0,5,11.38,610.13,149,5.8,1,39,3.54,10168.96,0
+ORD-10566,2023-05-04,Asia-Pacific,SMB,Organic,AI Insights,0,3,13.79,213.68,63,2.8,2,23,3.01,3477.67,0
+ORD-11183,2023-05-05,North America,SMB,Referral,BI Platform,1,7,2.57,469.36,116,7.0,2,38,3.09,9121.27,1
+ORD-10671,2023-05-05,Africa,Consumer,Paid Search,BI Platform,0,13,12.19,514.82,122,5.7,0,20,2.7,9622.25,0
+ORD-11675,2023-05-05,Latin America,SMB,Email,Data Prep,0,7,5.51,336.29,90,7.4,2,25,2.89,6839.98,0
+ORD-11665,2023-05-07,Asia-Pacific,Consumer,Organic,AI Insights,1,8,0.2,184.74,67,5.2,0,13,3.92,8215.98,0
+ORD-10110,2023-05-07,Europe,Enterprise,Social,BI Platform,0,8,15.53,541.55,155,4.9,3,26,2.72,14876.77,0
+ORD-10350,2023-05-08,Africa,SMB,Paid Search,BI Platform,0,9,15.44,544.63,155,5.4,0,20,2.77,10279.84,0
+ORD-11424,2023-05-09,Europe,Enterprise,Referral,AI Insights,0,10,8.7,176.86,46,6.0,1,20,3.2,23830.25,1
+ORD-10924,2023-05-09,North America,Enterprise,Email,AI Insights,1,12,1.96,334.02,86,3.8,4,37,3.26,30144.13,1
+ORD-11707,2023-05-10,Europe,Consumer,Paid Search,AI Insights,1,10,21.42,535.6,144,4.3,4,20,3.09,7872.77,1
+ORD-11517,2023-05-10,Latin America,Enterprise,Email,AI Insights,1,2,16.49,128.8,78,3.6,2,24,3.84,4641.0,0
+ORD-10128,2023-05-12,North America,Enterprise,Email,Training Services,1,10,17.06,257.85,93,5.0,4,24,3.16,9701.25,1
+ORD-10412,2023-05-12,North America,Consumer,Social,AI Insights,1,1,24.09,758.91,181,5.8,2,18,2.68,573.17,0
+ORD-11716,2023-05-12,Europe,SMB,Organic,Data Prep,1,12,12.33,362.11,111,3.5,2,18,2.79,10314.49,1
+ORD-10238,2023-05-12,North America,SMB,Email,BI Platform,0,9,4.28,317.8,71,6.3,0,12,2.32,11218.07,0
+ORD-10587,2023-05-12,Europe,Enterprise,Organic,Data Prep,0,2,16.12,233.17,68,6.4,0,20,3.01,3128.67,0
+ORD-10657,2023-05-13,North America,Enterprise,Paid Search,AI Insights,0,5,13.27,743.73,181,5.7,2,29,2.85,10783.11,1
+ORD-11753,2023-05-14,Asia-Pacific,SMB,Email,AI Insights,1,1,19.44,216.78,77,2.1,2,8,3.49,1040.02,0
+ORD-11270,2023-05-14,Latin America,Enterprise,Paid Search,Data Prep,0,6,11.63,959.11,228,2.7,2,7,2.84,9106.5,1
+ORD-11105,2023-05-14,Asia-Pacific,SMB,Paid Search,BI Platform,1,12,5.82,600.44,147,6.4,2,42,3.17,14966.63,1
+ORD-10148,2023-05-15,Europe,Enterprise,Paid Search,AI Insights,0,11,10.11,815.51,194,4.9,4,22,3.04,25468.96,1
+ORD-11220,2023-05-15,North America,SMB,Email,AI Insights,0,11,8.66,322.61,117,5.1,0,23,2.51,15294.76,0
+ORD-11359,2023-05-15,North America,SMB,Email,BI Platform,1,13,2.77,328.25,87,4.7,2,23,3.44,16600.03,1
+ORD-11331,2023-05-16,Europe,Consumer,Referral,AI Insights,0,7,16.3,216.83,70,5.2,3,28,2.22,5880.93,1
+ORD-11443,2023-05-17,North America,SMB,Paid Search,BI Platform,1,6,8.33,619.39,165,7.0,0,8,2.92,7262.96,1
+ORD-10775,2023-05-17,Asia-Pacific,SMB,Organic,Training Services,0,13,16.18,273.87,87,4.1,1,15,2.89,7925.91,1
+ORD-10079,2023-05-17,Asia-Pacific,SMB,Organic,Training Services,0,12,12.88,263.56,88,5.0,2,9,3.06,7724.86,1
+ORD-10520,2023-05-18,Asia-Pacific,Enterprise,Social,Data Prep,0,8,12.28,465.55,121,3.8,2,39,2.69,11456.75,1
+ORD-11319,2023-05-18,Asia-Pacific,SMB,Paid Search,Data Prep,1,10,7.38,620.84,169,2.8,2,17,3.74,9262.73,1
+ORD-11526,2023-05-19,Europe,SMB,Paid Search,BI Platform,0,12,9.51,250.74,86,2.6,0,27,2.76,14299.85,0
+ORD-10239,2023-05-19,North America,Consumer,Paid Search,AI Insights,0,5,11.27,694.31,180,5.3,3,15,2.46,4361.27,0
+ORD-10567,2023-05-20,North America,SMB,Paid Search,BI Platform,1,10,21.01,944.72,237,1.8,0,1,3.79,10080.61,1
+ORD-11224,2023-05-20,North America,SMB,Paid Search,BI Platform,1,9,12.55,795.57,195,5.3,2,20,3.26,10323.91,1
+ORD-11227,2023-05-21,Europe,Consumer,Paid Search,AI Insights,1,4,15.82,414.81,94,4.7,1,29,2.83,3987.27,0
+ORD-10338,2023-05-21,North America,Consumer,Referral,Training Services,1,12,12.91,301.79,100,5.2,2,19,3.03,4787.4,1
+ORD-10852,2023-05-21,Asia-Pacific,Consumer,Email,Data Prep,0,3,9.92,309.67,97,7.1,2,12,2.24,2051.28,0
+ORD-10629,2023-05-21,Asia-Pacific,Consumer,Paid Search,BI Platform,0,10,8.54,597.11,145,5.2,2,28,3.23,8101.11,1
+ORD-11670,2023-05-22,Europe,SMB,Social,AI Insights,1,10,15.85,379.73,108,1.5,8,27,3.0,12870.41,1
+ORD-11560,2023-05-23,Latin America,SMB,Social,Data Prep,1,9,10.88,236.96,97,7.5,3,15,2.45,7994.96,1
+ORD-10990,2023-05-23,Africa,Consumer,Organic,BI Platform,1,4,17.34,290.24,81,4.8,4,5,2.92,2799.18,0
+ORD-11396,2023-05-23,Africa,SMB,Organic,AI Insights,0,10,14.31,207.14,77,6.2,0,24,2.42,13775.91,1
+ORD-10649,2023-05-23,North America,SMB,Email,Data Prep,1,3,5.79,275.18,98,5.0,1,12,2.97,2687.72,0
+ORD-10264,2023-05-24,Latin America,SMB,Social,BI Platform,0,6,7.88,628.29,159,5.8,1,16,3.39,7669.89,0
+ORD-11194,2023-05-25,Asia-Pacific,SMB,Paid Search,Training Services,0,12,20.73,672.44,184,5.8,1,41,2.98,6937.33,0
+ORD-10144,2023-05-26,Europe,Consumer,Organic,AI Insights,1,5,14.25,277.11,69,5.3,3,13,3.19,4747.26,0
+ORD-10171,2023-05-27,Europe,Consumer,Social,BI Platform,0,12,20.48,189.5,66,1.0,1,20,3.26,8166.4,1
+ORD-11751,2023-05-28,North America,SMB,Email,AI Insights,0,7,17.09,412.73,103,5.7,2,19,2.24,8941.38,0
+ORD-10946,2023-05-28,Asia-Pacific,Enterprise,Social,Training Services,0,8,4.86,412.53,112,6.4,1,26,3.01,9207.21,1
+ORD-11491,2023-05-29,Asia-Pacific,Consumer,Email,BI Platform,0,4,6.23,243.99,74,6.9,3,7,2.23,3043.13,0
+ORD-10061,2023-06-01,Europe,Consumer,Social,BI Platform,0,4,15.75,127.2,52,4.9,0,27,2.81,2672.31,0
+ORD-10127,2023-06-01,North America,Consumer,Paid Search,BI Platform,0,1,13.22,674.97,174,7.1,1,11,2.49,683.47,0
+ORD-11639,2023-06-01,Asia-Pacific,SMB,Referral,Training Services,0,9,17.91,366.78,116,6.0,2,16,2.63,5767.42,0
+ORD-11447,2023-06-01,Africa,Consumer,Social,Data Prep,1,8,12.88,514.39,143,5.1,1,10,3.51,4590.36,1
+ORD-10356,2023-06-03,Asia-Pacific,Enterprise,Social,BI Platform,1,6,11.73,170.18,62,5.3,5,32,2.64,11676.08,0
+ORD-10016,2023-06-04,Africa,Consumer,Paid Search,BI Platform,0,12,7.02,296.0,97,8.9,5,18,1.99,9495.0,0
+ORD-11758,2023-06-06,Latin America,SMB,Paid Search,BI Platform,1,9,8.72,350.24,97,6.3,1,12,2.83,10966.54,0
+ORD-10140,2023-06-06,Europe,Enterprise,Organic,Training Services,0,4,0.0,346.78,99,6.2,2,20,3.13,5172.64,0
+ORD-10314,2023-06-06,Europe,Enterprise,Paid Search,BI Platform,1,4,4.48,664.18,164,5.4,2,17,2.72,8157.25,1
+ORD-10763,2023-06-06,North America,SMB,Social,AI Insights,0,12,12.22,427.84,118,8.0,3,37,2.16,16690.65,1
+ORD-10298,2023-06-07,Asia-Pacific,Enterprise,Organic,Training Services,1,5,19.68,311.7,94,2.1,2,32,3.42,4999.72,1
+ORD-10660,2023-06-07,North America,Consumer,Social,AI Insights,1,10,12.74,467.74,126,5.3,1,28,3.66,8978.29,1
+ORD-10131,2023-06-09,Latin America,SMB,Social,Training Services,1,1,3.7,411.58,91,4.8,2,23,2.73,771.2,0
+ORD-11463,2023-06-10,Europe,SMB,Organic,BI Platform,1,8,19.67,229.85,54,7.4,0,15,3.14,8505.37,1
+ORD-11279,2023-06-10,Africa,SMB,Paid Search,Data Prep,0,5,6.66,1088.98,247,5.0,0,20,2.21,4518.79,0
+ORD-10254,2023-06-10,North America,SMB,Referral,BI Platform,1,6,8.55,336.69,108,3.1,3,33,2.83,7288.56,1
+ORD-10507,2023-06-10,Asia-Pacific,SMB,Email,AI Insights,0,8,6.51,324.48,62,3.1,0,7,3.81,12061.37,1
+ORD-10367,2023-06-10,Asia-Pacific,SMB,Organic,AI Insights,1,1,15.68,125.92,74,2.3,1,6,3.91,1586.17,1
+ORD-10609,2023-06-11,Europe,Consumer,Organic,Training Services,1,7,0.58,191.4,55,5.9,2,16,2.25,3184.18,0
+ORD-10505,2023-06-11,Asia-Pacific,SMB,Organic,Training Services,1,6,16.14,134.29,55,3.4,2,10,3.12,3684.31,0
+ORD-10332,2023-06-11,Asia-Pacific,Consumer,Referral,AI Insights,0,13,14.46,242.46,60,8.3,6,31,2.2,10967.7,0
+ORD-10138,2023-06-12,Asia-Pacific,Enterprise,Email,Data Prep,0,9,8.87,235.54,62,4.1,1,33,3.27,13732.47,1
+ORD-10174,2023-06-14,North America,Enterprise,Email,BI Platform,0,13,7.6,466.86,128,4.3,2,19,3.15,25832.76,1
+ORD-11271,2023-06-15,Europe,Consumer,Paid Search,BI Platform,0,5,19.15,724.8,183,3.9,2,28,2.96,3026.43,1
+ORD-10068,2023-06-15,North America,SMB,Paid Search,Data Prep,0,10,21.47,669.71,167,3.5,2,34,2.69,8115.2,1
+ORD-11133,2023-06-17,Asia-Pacific,Consumer,Organic,BI Platform,0,10,8.61,201.05,62,4.3,2,38,2.8,7519.33,1
+ORD-11369,2023-06-18,Europe,SMB,Referral,Data Prep,1,1,18.62,60.0,24,3.2,1,10,2.84,664.15,0
+ORD-11541,2023-06-18,North America,Consumer,Referral,Data Prep,1,9,8.61,217.63,67,4.2,3,27,3.28,5492.55,0
+ORD-11034,2023-06-19,Europe,SMB,Email,AI Insights,1,3,0.0,275.06,88,3.4,2,10,3.53,4826.19,0
+ORD-11625,2023-06-19,Asia-Pacific,SMB,Paid Search,Data Prep,0,9,2.75,386.32,115,5.7,1,19,3.33,8618.98,0
+ORD-10901,2023-06-20,North America,SMB,Paid Search,Data Prep,0,11,10.42,999.28,247,4.4,1,15,3.37,9803.6,0
+ORD-10939,2023-06-20,North America,SMB,Paid Search,AI Insights,0,7,18.62,996.02,228,5.2,3,28,2.95,8502.94,1
+ORD-11783,2023-06-20,North America,Consumer,Organic,Data Prep,0,1,19.12,288.19,96,6.8,2,15,2.86,603.43,0
+ORD-11099,2023-06-21,North America,SMB,Email,AI Insights,1,11,28.37,187.79,66,5.0,1,17,3.42,12267.73,1
+ORD-10813,2023-06-21,Africa,Consumer,Organic,AI Insights,0,11,12.34,327.31,109,5.4,4,19,2.64,9712.08,0
+ORD-10339,2023-06-22,Latin America,Consumer,Organic,Data Prep,1,13,9.53,134.46,47,2.8,3,28,3.85,7487.35,0
+ORD-11578,2023-06-22,Latin America,SMB,Referral,AI Insights,0,7,9.49,319.2,75,4.8,5,22,3.04,9766.79,0
+ORD-10208,2023-06-22,North America,Enterprise,Social,Data Prep,0,5,16.36,519.13,143,5.6,2,37,3.36,6685.05,0
+ORD-11796,2023-06-24,Africa,Consumer,Paid Search,BI Platform,1,5,15.56,694.05,201,6.1,3,12,3.06,3676.83,0
+ORD-10353,2023-06-26,Africa,Consumer,Email,AI Insights,1,2,13.65,326.96,97,4.0,1,23,2.69,1713.58,1
+ORD-10053,2023-06-26,Asia-Pacific,Consumer,Organic,BI Platform,1,1,10.81,288.91,79,5.4,2,35,2.8,872.97,1
+ORD-11238,2023-06-26,North America,Enterprise,Organic,AI Insights,0,9,18.5,150.13,51,5.1,0,30,3.09,18866.26,1
+ORD-10102,2023-06-27,North America,Consumer,Referral,BI Platform,0,7,10.88,357.83,108,3.7,3,31,3.53,5151.44,0
+ORD-10336,2023-06-28,North America,SMB,Paid Search,AI Insights,1,6,14.39,816.88,194,6.7,1,13,3.32,7857.79,1
+ORD-10331,2023-06-28,North America,Consumer,Referral,Training Services,0,2,13.39,268.45,84,6.2,1,29,3.15,670.19,0
+ORD-10021,2023-06-28,Europe,SMB,Paid Search,Data Prep,0,7,7.32,965.03,241,5.9,0,41,2.46,6659.12,0
+ORD-10023,2023-06-30,Latin America,SMB,Social,BI Platform,1,11,22.42,770.35,194,4.2,2,13,2.95,11590.52,1
+ORD-11767,2023-07-01,North America,SMB,Email,BI Platform,1,8,29.39,279.92,115,6.8,0,1,2.82,7442.11,1
+ORD-10961,2023-07-01,Europe,Consumer,Paid Search,AI Insights,1,13,17.36,621.84,144,4.9,2,32,3.17,10709.44,1
+ORD-10898,2023-07-01,North America,SMB,Social,BI Platform,0,13,18.8,448.98,123,6.6,0,22,2.88,14111.62,1
+ORD-10084,2023-07-01,North America,SMB,Organic,Training Services,1,7,12.84,283.83,99,6.0,1,21,3.19,4410.38,1
+ORD-11290,2023-07-01,Europe,Consumer,Organic,Data Prep,1,1,3.65,370.28,99,5.6,3,10,3.25,523.81,0
+ORD-10279,2023-07-01,Asia-Pacific,Enterprise,Paid Search,Data Prep,1,12,4.72,900.52,226,5.0,0,39,3.47,19356.63,1
+ORD-11571,2023-07-02,Africa,Enterprise,Referral,Data Prep,1,3,9.67,412.21,110,3.1,0,30,4.39,4441.32,0
+ORD-11307,2023-07-04,Asia-Pacific,SMB,Organic,Data Prep,1,7,19.21,210.42,70,4.9,3,16,2.92,5735.1,0
+ORD-11138,2023-07-04,North America,Enterprise,Organic,Data Prep,1,13,12.59,200.18,59,4.4,1,24,3.87,19035.46,1
+ORD-10155,2023-07-04,Asia-Pacific,Consumer,Paid Search,Training Services,1,9,6.28,328.65,86,3.4,5,9,3.16,3959.09,0
+ORD-11147,2023-07-05,Asia-Pacific,Consumer,Referral,AI Insights,1,13,14.81,310.99,98,4.8,2,35,3.35,11245.93,1
+ORD-11293,2023-07-05,Europe,Consumer,Paid Search,AI Insights,0,7,5.65,851.33,248,2.3,2,14,3.43,7212.02,1
+ORD-11608,2023-07-06,Europe,SMB,Organic,BI Platform,0,11,9.27,155.68,63,5.3,0,17,2.83,13077.52,0
+ORD-11414,2023-07-06,North America,Enterprise,Organic,Data Prep,1,13,16.78,187.22,56,5.3,2,19,2.56,18058.12,1
+ORD-10838,2023-07-06,Europe,Consumer,Paid Search,Training Services,1,13,7.31,670.12,148,5.7,2,28,3.33,5435.29,0
+ORD-10835,2023-07-06,Africa,SMB,Referral,BI Platform,1,9,12.05,211.64,52,3.5,1,24,3.49,10818.04,1
+ORD-11014,2023-07-07,Europe,Enterprise,Paid Search,Data Prep,1,9,15.39,875.47,197,2.8,0,22,3.74,12411.7,1
+ORD-10143,2023-07-09,Africa,Enterprise,Referral,AI Insights,1,12,18.02,334.4,92,7.0,1,17,3.71,25390.69,1
+ORD-10626,2023-07-10,Asia-Pacific,Enterprise,Referral,BI Platform,0,9,13.74,311.48,94,4.6,2,32,3.35,16572.31,1
+ORD-10612,2023-07-11,Latin America,SMB,Paid Search,BI Platform,0,5,12.58,850.63,220,4.9,2,7,2.16,5609.93,1
+ORD-11346,2023-07-11,Europe,Consumer,Referral,AI Insights,1,11,15.78,351.94,102,7.6,1,19,3.24,8947.19,1
+ORD-11408,2023-07-13,Asia-Pacific,Enterprise,Email,Data Prep,1,7,16.4,236.78,82,6.4,2,20,3.68,9657.39,1
+ORD-10790,2023-07-13,North America,Consumer,Organic,Training Services,0,13,19.0,228.61,64,7.2,3,12,2.71,4698.71,0
+ORD-10568,2023-07-13,Europe,SMB,Referral,AI Insights,0,5,13.23,309.07,100,5.6,1,26,3.55,6926.9,1
+ORD-11280,2023-07-15,Europe,Enterprise,Organic,AI Insights,0,13,15.4,386.95,126,4.1,1,57,3.29,28116.16,1
+ORD-10962,2023-07-15,North America,Enterprise,Paid Search,Data Prep,1,9,8.87,1089.23,273,3.6,3,33,3.5,13599.33,1
+ORD-11182,2023-07-15,North America,Enterprise,Social,AI Insights,1,1,1.77,372.55,116,4.0,1,41,3.68,2877.83,1
+ORD-10674,2023-07-16,Africa,SMB,Organic,AI Insights,0,5,1.16,139.17,30,6.7,0,29,3.64,7390.63,1
+ORD-10388,2023-07-16,North America,SMB,Social,AI Insights,1,12,15.64,564.57,137,1.8,2,16,2.91,15865.69,1
+ORD-11116,2023-07-16,North America,Enterprise,Paid Search,AI Insights,1,4,24.79,711.87,203,4.0,1,1,3.69,7423.99,1
+ORD-11179,2023-07-16,North America,Consumer,Email,Training Services,1,4,14.06,274.25,64,3.2,1,1,3.45,1925.73,0
+ORD-11164,2023-07-16,North America,Enterprise,Paid Search,Data Prep,0,6,16.94,606.91,147,6.5,1,28,3.08,8368.96,1
+ORD-10201,2023-07-16,Latin America,SMB,Organic,BI Platform,1,6,18.15,340.79,90,4.5,1,11,2.59,6038.67,0
+ORD-10074,2023-07-17,North America,Consumer,Email,AI Insights,1,7,5.59,283.76,74,5.9,5,10,2.6,6882.36,0
+ORD-11347,2023-07-19,Europe,Consumer,Email,Data Prep,0,2,16.04,388.43,114,5.6,4,10,2.62,905.2,0
+ORD-10914,2023-07-19,Latin America,Consumer,Organic,AI Insights,0,13,16.49,210.2,43,6.9,3,33,2.73,11191.36,1
+ORD-11678,2023-07-20,Asia-Pacific,Consumer,Organic,BI Platform,0,3,15.44,153.04,56,2.7,1,33,3.01,2095.92,0
+ORD-10936,2023-07-20,Latin America,Enterprise,Email,Data Prep,0,6,8.55,222.74,92,4.9,0,41,3.35,9426.04,0
+ORD-10369,2023-07-21,Latin America,SMB,Organic,AI Insights,0,2,10.16,71.21,56,6.7,2,10,2.68,2739.76,0
+ORD-10482,2023-07-22,Africa,SMB,Email,AI Insights,0,10,14.69,287.39,73,4.1,0,26,3.2,13431.88,1
+ORD-10495,2023-07-23,Africa,Enterprise,Paid Search,AI Insights,1,5,18.95,925.51,228,6.0,2,44,3.53,10262.25,1
+ORD-11079,2023-07-24,Europe,Enterprise,Social,Data Prep,1,6,19.7,127.11,79,5.3,0,16,3.26,8029.63,1
+ORD-10472,2023-07-24,North America,Consumer,Paid Search,BI Platform,1,13,12.17,799.43,178,7.6,2,20,2.33,9797.36,1
+ORD-10340,2023-07-25,North America,Consumer,Organic,AI Insights,0,7,13.35,327.83,82,4.0,2,25,3.42,6175.13,0
+ORD-11733,2023-07-25,North America,Enterprise,Organic,Data Prep,0,2,15.17,309.17,74,5.9,1,18,2.98,3102.12,0
+ORD-10672,2023-07-25,Latin America,Consumer,Email,BI Platform,1,8,21.84,370.55,120,4.3,1,31,2.23,5555.1,1
+ORD-11768,2023-07-26,North America,Consumer,Social,Data Prep,0,11,19.6,529.22,154,4.0,1,15,2.6,5479.86,0
+ORD-11188,2023-07-26,North America,Enterprise,Organic,Training Services,1,12,8.71,252.64,71,4.5,1,33,2.59,12810.81,1
+ORD-11705,2023-07-26,Latin America,SMB,Referral,BI Platform,0,12,15.98,369.8,99,7.5,2,13,2.9,13722.03,1
+ORD-11523,2023-07-27,Asia-Pacific,Consumer,Referral,Data Prep,0,4,4.21,190.64,48,3.8,3,26,2.86,2797.06,0
+ORD-10370,2023-07-28,Asia-Pacific,SMB,Social,AI Insights,0,4,6.04,690.34,157,4.6,5,1,3.27,5660.0,0
+ORD-10786,2023-07-28,Asia-Pacific,SMB,Paid Search,AI Insights,0,1,11.03,477.93,143,3.6,3,18,2.97,1258.07,0
+ORD-11057,2023-07-29,North America,SMB,Organic,AI Insights,0,8,2.69,156.27,58,5.4,3,14,2.72,12315.23,0
+ORD-11714,2023-07-30,Europe,Consumer,Paid Search,AI Insights,1,6,8.68,826.99,188,5.8,1,17,2.37,5555.93,0
+ORD-11367,2023-07-31,North America,Enterprise,Paid Search,Data Prep,1,10,14.6,1028.67,254,4.8,2,40,3.19,14311.52,1
+ORD-11096,2023-08-01,North America,Consumer,Paid Search,Data Prep,0,1,12.6,608.36,164,3.6,0,26,3.28,551.28,0
+ORD-10955,2023-08-01,Latin America,Consumer,Email,Data Prep,0,13,14.77,186.02,54,1.9,2,32,3.08,6959.56,1
+ORD-11297,2023-08-01,North America,SMB,Referral,BI Platform,0,3,22.82,400.46,111,3.4,1,24,2.48,3108.67,0
+ORD-10091,2023-08-01,Asia-Pacific,Consumer,Referral,AI Insights,1,13,4.08,337.92,82,3.2,2,21,3.73,12589.16,1
+ORD-11072,2023-08-03,Europe,Enterprise,Organic,Training Services,1,8,0.0,287.51,93,6.2,0,33,2.99,9653.08,0
+ORD-11542,2023-08-04,Europe,Enterprise,Paid Search,AI Insights,0,3,7.05,726.91,182,5.3,1,33,3.41,6763.59,1
+ORD-10214,2023-08-05,Asia-Pacific,SMB,Paid Search,AI Insights,0,11,13.52,1098.44,252,5.7,2,21,3.03,14935.24,1
+ORD-10034,2023-08-05,Europe,Enterprise,Referral,AI Insights,1,12,11.46,510.17,157,2.9,1,32,3.04,27374.99,1
+ORD-11385,2023-08-05,North America,Enterprise,Paid Search,Data Prep,1,2,13.2,637.88,161,4.8,1,32,3.04,2756.69,1
+ORD-10210,2023-08-05,Asia-Pacific,Enterprise,Referral,BI Platform,0,11,15.25,177.99,54,4.4,3,38,3.87,20416.9,0
+ORD-11140,2023-08-06,Europe,Consumer,Organic,Training Services,0,6,17.12,145.29,59,6.5,4,23,2.74,2300.46,0
+ORD-10942,2023-08-07,North America,Enterprise,Social,Training Services,1,4,14.35,470.46,129,3.5,1,36,3.62,4335.64,0
+ORD-11725,2023-08-07,North America,SMB,Organic,Training Services,1,8,22.11,276.12,88,6.0,1,40,3.55,4774.29,0
+ORD-11711,2023-08-08,Europe,Consumer,Paid Search,AI Insights,0,8,13.37,543.14,138,5.5,1,32,3.01,6559.1,1
+ORD-10295,2023-08-08,Latin America,SMB,Referral,BI Platform,0,7,1.79,422.32,103,3.7,1,14,4.01,9408.29,1
+ORD-11533,2023-08-08,Asia-Pacific,Enterprise,Paid Search,AI Insights,1,7,13.29,743.53,214,3.6,1,33,3.07,15352.6,1
+ORD-10848,2023-08-09,North America,SMB,Referral,AI Insights,1,13,17.18,304.69,84,5.5,1,3,3.35,16572.47,1
+ORD-11682,2023-08-09,Asia-Pacific,Consumer,Social,AI Insights,1,1,12.34,590.79,149,4.8,1,16,3.26,1007.52,0
+ORD-11435,2023-08-09,Latin America,Enterprise,Organic,BI Platform,0,1,12.99,240.7,72,7.6,3,32,2.0,1986.97,1
+ORD-10348,2023-08-09,Africa,Consumer,Social,Training Services,1,4,10.79,594.48,146,7.0,2,27,2.87,1770.77,0
+ORD-10752,2023-08-09,North America,SMB,Email,Data Prep,1,7,15.81,381.0,129,2.5,4,27,3.39,5771.22,1
+ORD-10211,2023-08-09,Africa,SMB,Organic,AI Insights,1,6,5.33,270.89,105,3.3,0,11,2.88,8981.52,1
+ORD-11251,2023-08-10,North America,Enterprise,Email,Training Services,0,3,22.08,298.18,75,5.3,2,37,3.39,2425.47,0
+ORD-11493,2023-08-10,Asia-Pacific,SMB,Paid Search,BI Platform,0,13,11.89,733.81,192,2.9,3,14,2.25,14753.33,1
+ORD-10843,2023-08-11,Europe,Consumer,Social,AI Insights,0,10,0.0,291.18,70,6.4,2,47,3.2,10278.37,0
+ORD-11638,2023-08-12,North America,Enterprise,Paid Search,Training Services,0,8,8.65,789.61,186,5.3,6,39,1.8,8690.34,1
+ORD-10501,2023-08-12,Latin America,Consumer,Email,BI Platform,1,4,2.02,431.84,130,6.6,1,11,2.85,3557.96,1
+ORD-10380,2023-08-13,Africa,Consumer,Organic,Training Services,0,12,5.96,351.38,103,4.6,2,32,2.7,5067.28,0
+ORD-10282,2023-08-15,North America,SMB,Email,BI Platform,0,7,15.96,354.82,107,5.5,2,22,2.36,8021.25,1
+ORD-11568,2023-08-15,Europe,Enterprise,Organic,AI Insights,1,8,7.97,243.28,69,5.2,1,34,3.6,19036.2,0
+ORD-11318,2023-08-16,Asia-Pacific,SMB,Social,AI Insights,0,1,10.6,575.03,153,5.4,4,38,2.87,1547.98,0
+ORD-11426,2023-08-16,North America,SMB,Paid Search,BI Platform,1,6,12.93,628.72,161,5.4,2,26,2.47,7016.41,1
+ORD-10040,2023-08-16,Europe,Enterprise,Paid Search,BI Platform,0,4,15.6,380.42,113,2.0,1,36,3.59,7917.68,1
+ORD-11475,2023-08-17,Europe,Consumer,Organic,Data Prep,1,3,15.24,189.17,60,4.2,0,28,3.62,1687.36,0
+ORD-11017,2023-08-17,Asia-Pacific,SMB,Referral,BI Platform,0,5,13.87,243.34,86,4.8,0,33,3.0,6173.16,0
+ORD-10125,2023-08-19,Europe,Enterprise,Email,Training Services,0,8,13.82,364.97,99,4.7,1,19,3.03,8310.14,1
+ORD-11021,2023-08-20,Asia-Pacific,SMB,Social,Data Prep,1,6,9.1,445.86,124,3.7,1,18,3.62,5330.46,0
+ORD-11202,2023-08-21,Asia-Pacific,Enterprise,Organic,BI Platform,0,9,13.05,240.11,106,5.8,6,32,2.75,17183.29,1
+ORD-11177,2023-08-22,Europe,Consumer,Organic,AI Insights,1,8,23.24,185.89,64,5.5,0,4,2.97,5960.41,0
+ORD-11437,2023-08-23,Europe,SMB,Organic,AI Insights,0,13,8.04,374.1,103,3.7,1,10,3.06,19124.99,0
+ORD-11071,2023-08-23,Africa,SMB,Paid Search,AI Insights,0,6,13.24,441.61,117,2.7,2,28,2.45,8604.67,1
+ORD-10980,2023-08-24,Latin America,Enterprise,Email,AI Insights,1,1,11.04,171.73,71,3.6,1,15,2.8,2117.37,0
+ORD-10077,2023-08-24,Asia-Pacific,SMB,Referral,Data Prep,1,7,6.88,273.65,104,3.8,1,23,3.24,6864.37,0
+ORD-10969,2023-08-25,North America,Consumer,Referral,AI Insights,1,1,5.8,147.22,53,5.7,2,25,4.06,791.89,0
+ORD-10150,2023-08-27,Asia-Pacific,Consumer,Organic,BI Platform,0,4,8.21,132.91,52,7.5,2,13,2.68,2838.69,0
+ORD-10796,2023-08-27,North America,Enterprise,Organic,AI Insights,0,7,12.06,205.87,63,2.4,0,44,2.81,15943.71,1
+ORD-10747,2023-08-27,Europe,Enterprise,Social,BI Platform,0,5,4.59,431.21,122,4.6,2,24,2.27,10408.37,1
+ORD-10375,2023-08-28,North America,SMB,Organic,BI Platform,1,2,10.71,236.21,55,6.4,4,25,3.14,2327.14,0
+ORD-10899,2023-08-30,Africa,Consumer,Email,Training Services,1,10,21.98,366.61,102,5.2,1,23,3.41,3946.72,1
+ORD-11282,2023-08-30,Europe,SMB,Referral,AI Insights,1,6,10.39,363.03,105,3.3,2,28,2.92,8813.63,1
+ORD-11350,2023-08-31,Asia-Pacific,Enterprise,Organic,BI Platform,1,13,11.62,261.4,89,5.7,3,42,2.95,25231.98,1
+ORD-10656,2023-08-31,Asia-Pacific,SMB,Organic,BI Platform,1,10,9.3,190.5,57,2.9,3,20,3.13,11925.06,0
+ORD-10766,2023-09-01,North America,Enterprise,Paid Search,AI Insights,0,12,21.05,949.5,211,4.4,2,32,2.51,24563.72,1
+ORD-10737,2023-09-01,Europe,SMB,Organic,BI Platform,0,12,0.99,159.28,47,2.1,6,28,3.03,16078.29,1
+ORD-10095,2023-09-03,Africa,Enterprise,Paid Search,BI Platform,1,3,19.42,440.42,120,5.5,1,36,3.02,5318.94,0
+ORD-11374,2023-09-03,Latin America,SMB,Referral,Data Prep,0,5,4.38,380.68,103,7.8,5,32,2.36,4695.45,1
+ORD-10920,2023-09-03,North America,SMB,Organic,BI Platform,0,11,13.23,321.56,81,4.3,2,18,2.54,12879.02,0
+ORD-10616,2023-09-04,Asia-Pacific,Enterprise,Email,BI Platform,0,10,11.96,363.85,108,7.9,2,32,2.29,19363.28,1
+ORD-11048,2023-09-04,Asia-Pacific,Consumer,Paid Search,AI Insights,0,11,15.05,1052.72,266,4.6,2,12,3.02,9347.56,1
+ORD-10808,2023-09-05,Europe,SMB,Social,BI Platform,0,6,7.56,254.83,69,4.1,1,32,2.99,7113.24,1
+ORD-11698,2023-09-07,Latin America,SMB,Paid Search,BI Platform,0,7,17.74,808.28,200,5.8,3,28,3.23,7477.12,1
+ORD-10106,2023-09-07,Europe,SMB,Paid Search,BI Platform,1,5,12.89,368.27,126,2.5,1,21,3.38,5716.62,0
+ORD-10799,2023-09-09,Asia-Pacific,Consumer,Email,Training Services,1,8,9.14,354.86,121,4.0,1,5,3.02,3441.03,1
+ORD-11107,2023-09-09,Europe,Enterprise,Paid Search,BI Platform,0,12,15.93,1154.36,277,1.5,2,22,3.81,22066.61,1
+ORD-11056,2023-09-09,Latin America,SMB,Social,Data Prep,1,13,11.5,509.67,148,6.2,1,25,3.09,11552.87,1
+ORD-11661,2023-09-10,Africa,Consumer,Referral,BI Platform,0,8,4.73,328.51,97,4.6,2,20,3.95,6507.84,0
+ORD-10441,2023-09-10,North America,Enterprise,Email,BI Platform,0,2,13.72,513.93,136,4.8,3,30,2.9,3894.16,0
+ORD-10954,2023-09-12,Latin America,Consumer,Paid Search,BI Platform,0,8,21.17,763.04,187,6.6,2,49,2.8,4965.61,0
+ORD-11683,2023-09-13,North America,SMB,Paid Search,BI Platform,0,6,15.06,626.22,172,5.8,2,32,2.86,6755.0,1
+ORD-10771,2023-09-13,Africa,SMB,Organic,Data Prep,1,5,10.04,371.61,94,6.0,1,20,2.88,4510.26,1
+ORD-11446,2023-09-14,Latin America,SMB,Organic,BI Platform,1,13,9.7,215.4,61,4.4,4,27,2.33,14976.8,0
+ORD-11210,2023-09-14,Asia-Pacific,SMB,Referral,AI Insights,1,10,4.08,323.83,83,5.9,5,16,3.49,14909.65,1
+ORD-10205,2023-09-15,North America,Consumer,Organic,AI Insights,0,12,16.41,201.77,49,5.4,1,25,3.01,10134.15,1
+ORD-11090,2023-09-15,North America,Enterprise,Paid Search,BI Platform,0,10,2.15,636.17,161,4.0,2,28,3.68,21352.51,0
+ORD-10357,2023-09-15,Asia-Pacific,SMB,Social,Data Prep,1,6,12.78,517.44,148,6.4,4,17,2.58,5109.76,0
+ORD-11370,2023-09-16,North America,Consumer,Referral,Data Prep,1,9,10.92,568.41,138,6.2,1,11,3.44,5234.73,1
+ORD-11322,2023-09-16,North America,SMB,Paid Search,Data Prep,0,12,5.1,1001.78,264,5.6,0,31,3.29,11230.31,1
+ORD-11221,2023-09-17,North America,Consumer,Paid Search,BI Platform,0,2,11.8,629.78,162,4.7,4,39,2.44,1307.66,0
+ORD-10881,2023-09-17,Africa,Consumer,Referral,BI Platform,1,1,22.12,238.06,80,7.3,2,26,2.79,478.67,0
+ORD-10711,2023-09-18,Asia-Pacific,SMB,Email,Data Prep,1,12,0.0,266.58,81,5.9,0,19,2.92,12392.61,1
+ORD-10949,2023-09-20,Europe,Enterprise,Paid Search,AI Insights,0,7,3.5,998.99,232,5.3,2,38,3.15,17216.66,1
+ORD-10858,2023-09-20,Europe,Enterprise,Organic,Data Prep,0,5,20.44,84.17,43,6.8,0,23,3.02,6407.77,0
+ORD-10678,2023-09-20,North America,SMB,Paid Search,BI Platform,1,3,11.32,621.95,178,2.9,4,38,3.28,3534.31,0
+ORD-10073,2023-09-21,North America,Consumer,Paid Search,BI Platform,1,5,14.93,340.69,98,5.6,3,27,2.11,3489.75,1
+ORD-10758,2023-09-22,North America,SMB,Referral,BI Platform,0,11,15.63,585.92,142,5.2,0,16,2.58,12337.24,1
+ORD-10717,2023-09-22,North America,Enterprise,Email,BI Platform,0,12,16.9,380.36,99,2.8,1,46,3.4,22164.9,1
+ORD-10242,2023-09-22,North America,SMB,Email,AI Insights,1,10,14.66,392.22,111,5.6,2,27,2.22,13235.86,1
+ORD-10052,2023-09-23,Asia-Pacific,SMB,Paid Search,AI Insights,1,10,16.06,1126.53,273,4.8,2,30,2.86,13273.17,1
+ORD-11450,2023-09-23,Asia-Pacific,Consumer,Organic,Training Services,1,2,10.08,165.37,72,5.1,3,16,2.69,806.47,1
+ORD-11748,2023-09-24,Europe,Enterprise,Email,AI Insights,1,11,25.51,396.04,114,6.2,1,32,3.78,21015.06,1
+ORD-10558,2023-09-25,Africa,Consumer,Paid Search,AI Insights,0,5,16.29,801.43,189,3.6,2,31,3.37,4175.25,1
+ORD-10395,2023-09-25,Europe,Consumer,Organic,AI Insights,0,5,8.41,178.11,63,3.8,1,9,3.47,4365.55,0
+ORD-10751,2023-09-25,Europe,SMB,Organic,AI Insights,1,13,2.63,269.99,86,4.5,1,12,3.3,19951.12,1
+ORD-10533,2023-09-26,Asia-Pacific,Enterprise,Referral,BI Platform,0,3,11.47,407.83,116,3.6,0,42,3.26,5961.91,1
+ORD-10114,2023-09-27,North America,Enterprise,Social,BI Platform,1,6,20.99,403.91,113,2.1,3,25,3.83,10364.23,1
+ORD-11572,2023-09-27,Africa,Consumer,Social,BI Platform,0,11,27.44,505.69,151,6.3,2,19,2.42,7083.71,0
+ORD-10738,2023-09-27,Europe,Enterprise,Referral,BI Platform,0,6,15.0,260.02,77,4.3,0,31,3.52,10966.38,1
+ORD-11167,2023-09-27,Africa,SMB,Referral,Data Prep,1,3,18.36,416.52,120,5.4,2,12,3.37,2225.45,0
+ORD-10290,2023-09-27,Asia-Pacific,SMB,Organic,AI Insights,0,10,12.98,247.45,92,3.5,1,20,3.54,13887.07,0
+ORD-10683,2023-09-29,Europe,SMB,Organic,BI Platform,0,5,0.0,308.85,75,5.9,1,16,2.64,6509.34,0
+ORD-10922,2023-09-29,Africa,SMB,Email,Training Services,0,3,1.31,193.9,79,5.4,1,19,2.45,2421.46,0
+ORD-10497,2023-09-30,Africa,Enterprise,Referral,Training Services,1,7,15.79,104.29,29,6.1,1,24,3.49,7395.6,1
+ORD-10959,2023-09-30,Africa,SMB,Email,Data Prep,0,13,11.85,295.93,87,6.9,0,4,2.46,11642.72,0
+ORD-10248,2023-09-30,Europe,Enterprise,Organic,Data Prep,0,11,14.1,60.0,46,4.9,0,18,3.08,15576.4,1
+ORD-11026,2023-09-30,Latin America,SMB,Social,BI Platform,0,4,6.04,444.6,141,6.8,2,34,2.49,5067.72,1
+ORD-11448,2023-09-30,Africa,Consumer,Organic,BI Platform,1,2,5.84,136.51,43,6.6,0,20,2.77,1599.2,0
+ORD-10604,2023-10-01,Latin America,Consumer,Email,BI Platform,0,8,4.96,280.44,100,5.8,3,15,2.99,6250.81,1
+ORD-10373,2023-10-01,Europe,Enterprise,Organic,Data Prep,0,8,14.44,261.73,81,2.8,1,31,3.06,11394.8,1
+ORD-11013,2023-10-01,Latin America,Enterprise,Paid Search,Training Services,0,3,5.43,790.1,206,6.9,4,32,1.89,3288.12,0
+ORD-11087,2023-10-01,Asia-Pacific,Consumer,Paid Search,AI Insights,0,12,20.55,727.1,171,7.8,3,24,2.31,9822.28,0
+ORD-10833,2023-10-02,Asia-Pacific,SMB,Paid Search,BI Platform,1,4,15.32,574.51,165,4.7,3,16,2.93,4363.01,0
+ORD-10418,2023-10-03,North America,Consumer,Organic,Data Prep,0,7,8.61,134.01,50,4.9,1,20,3.31,4005.97,0
+ORD-10217,2023-10-03,North America,Enterprise,Paid Search,Training Services,0,2,7.23,830.15,195,6.4,2,22,3.02,2378.13,0
+ORD-11556,2023-10-04,Latin America,SMB,Paid Search,BI Platform,1,6,12.76,760.05,188,4.5,1,17,3.11,6715.62,0
+ORD-10355,2023-10-04,Africa,Consumer,Referral,AI Insights,0,13,13.52,259.15,84,5.9,3,27,2.84,11393.87,0
+ORD-10056,2023-10-05,Europe,Enterprise,Organic,BI Platform,0,12,24.31,237.96,72,3.2,3,35,2.62,20285.37,1
+ORD-11729,2023-10-05,Europe,SMB,Paid Search,BI Platform,0,13,11.98,968.84,228,6.5,1,30,2.83,15621.39,1
+ORD-10256,2023-10-06,Asia-Pacific,Consumer,Email,Training Services,1,2,5.06,348.91,93,2.0,2,7,3.38,1081.38,0
+ORD-10461,2023-10-07,North America,Consumer,Email,BI Platform,1,11,8.84,276.08,91,6.2,1,14,3.15,8525.18,1
+ORD-11055,2023-10-08,Asia-Pacific,Consumer,Social,AI Insights,0,4,14.18,477.25,138,4.9,0,14,2.87,3458.39,0
+ORD-10856,2023-10-08,Asia-Pacific,SMB,Organic,AI Insights,1,13,18.55,200.43,37,5.4,3,20,2.39,16485.07,0
+ORD-10647,2023-10-09,Europe,SMB,Organic,BI Platform,0,3,17.66,213.37,64,4.2,1,24,3.18,3466.58,0
+ORD-10413,2023-10-09,Latin America,SMB,Organic,AI Insights,0,13,15.17,281.95,85,7.1,3,8,2.28,17256.06,0
+ORD-11387,2023-10-09,Europe,Consumer,Organic,AI Insights,0,2,2.19,138.7,53,4.8,1,3,2.3,1831.76,0
+ORD-11336,2023-10-10,North America,Consumer,Paid Search,BI Platform,0,11,0.73,909.39,226,4.7,3,33,2.6,9576.05,1
+ORD-11002,2023-10-10,North America,Enterprise,Social,BI Platform,1,1,9.0,534.32,138,2.8,4,21,4.11,1937.33,1
+ORD-11192,2023-10-12,Asia-Pacific,SMB,Paid Search,Data Prep,0,1,9.32,716.56,159,5.5,0,17,3.66,1158.69,0
+ORD-11245,2023-10-13,North America,Consumer,Paid Search,BI Platform,0,5,10.92,665.8,178,4.2,0,7,2.92,3935.15,1
+ORD-10025,2023-10-13,North America,Enterprise,Referral,AI Insights,0,9,2.17,344.35,92,3.5,1,37,3.44,22603.17,1
+ORD-10154,2023-10-14,North America,Consumer,Paid Search,AI Insights,1,5,9.55,744.84,175,5.5,1,21,3.34,4539.07,1
+ORD-10130,2023-10-14,North America,SMB,Social,Data Prep,0,2,11.21,375.92,104,4.1,0,25,3.1,1940.91,1
+ORD-11503,2023-10-15,Europe,Consumer,Referral,BI Platform,1,8,2.82,429.57,107,4.8,3,14,2.78,6227.26,1
+ORD-10516,2023-10-15,Europe,Enterprise,Referral,AI Insights,0,12,13.39,245.5,85,5.5,1,40,3.03,26780.02,1
+ORD-11785,2023-10-17,Asia-Pacific,Consumer,Email,Data Prep,0,4,18.25,325.4,79,3.3,2,24,3.13,2098.56,0
+ORD-10261,2023-10-17,Asia-Pacific,SMB,Organic,BI Platform,1,3,5.2,233.54,81,7.5,6,12,2.25,3679.79,0
+ORD-11598,2023-10-18,Asia-Pacific,SMB,Email,Training Services,1,9,11.94,189.46,71,3.2,3,19,3.05,5904.5,0
+ORD-10974,2023-10-18,Europe,Consumer,Social,BI Platform,0,5,9.0,412.81,119,4.3,3,27,2.5,4064.18,1
+ORD-11708,2023-10-18,Asia-Pacific,SMB,Organic,BI Platform,1,10,19.69,169.57,79,4.7,2,25,3.51,10498.92,0
+ORD-10524,2023-10-18,North America,SMB,Social,AI Insights,0,10,12.48,644.57,176,6.9,3,22,2.43,13662.94,0
+ORD-10597,2023-10-19,Africa,Enterprise,Social,AI Insights,0,9,3.31,383.15,109,6.3,0,21,2.19,21639.69,1
+ORD-11514,2023-10-20,Latin America,SMB,Organic,AI Insights,1,6,7.04,228.67,63,5.0,4,22,2.61,8455.99,0
+ORD-10045,2023-10-21,Asia-Pacific,SMB,Email,BI Platform,0,7,21.86,421.6,113,1.6,4,33,3.52,7488.92,1
+ORD-10837,2023-10-22,Latin America,Enterprise,Organic,AI Insights,1,10,4.19,289.15,69,4.9,1,34,3.62,24558.63,1
+ORD-11148,2023-10-22,Europe,Consumer,Social,AI Insights,0,5,14.71,290.37,93,3.9,0,30,3.29,4102.29,0
+ORD-10689,2023-10-23,Africa,SMB,Referral,AI Insights,1,8,10.95,287.31,83,3.2,2,23,3.61,10947.02,1
+ORD-10976,2023-10-24,Europe,SMB,Social,BI Platform,1,9,5.91,462.87,134,1.0,1,22,3.21,11351.66,1
+ORD-11544,2023-10-25,Europe,SMB,Paid Search,Data Prep,1,7,14.76,634.7,143,5.5,3,19,2.74,6136.48,0
+ORD-10605,2023-10-27,Asia-Pacific,Enterprise,Email,Data Prep,1,3,9.78,239.06,61,5.7,2,28,3.02,4302.97,0
+ORD-10015,2023-10-27,North America,SMB,Email,Data Prep,1,1,18.69,224.97,67,2.4,2,26,2.99,619.39,1
+ORD-10028,2023-11-01,North America,Consumer,Email,Training Services,1,8,18.54,282.77,74,4.0,1,1,3.21,2675.17,0
+ORD-10186,2023-11-03,Europe,Enterprise,Social,AI Insights,0,11,16.15,379.5,120,6.8,0,8,3.14,23811.58,1
+ORD-11364,2023-11-03,Europe,SMB,Organic,BI Platform,1,2,11.56,276.88,84,2.7,1,22,2.93,2608.42,1
+ORD-11586,2023-11-04,Europe,SMB,Organic,AI Insights,0,5,1.03,165.72,71,4.3,2,19,2.83,8022.37,1
+ORD-10347,2023-11-04,North America,Consumer,Organic,Training Services,0,11,19.87,251.22,81,3.6,1,15,3.21,4342.09,0
+ORD-11266,2023-11-04,North America,SMB,Paid Search,AI Insights,0,6,13.22,924.15,252,4.4,1,24,3.23,8370.17,0
+ORD-10571,2023-11-05,Asia-Pacific,SMB,Email,BI Platform,1,11,24.26,231.95,76,8.2,1,32,2.4,11068.55,1
+ORD-11715,2023-11-06,Asia-Pacific,Consumer,Paid Search,Training Services,1,4,13.27,541.41,160,5.0,1,35,2.71,1351.26,0
+ORD-10017,2023-11-06,North America,SMB,Organic,Training Services,1,3,1.95,310.34,81,5.6,1,22,2.66,2186.26,0
+ORD-10309,2023-11-06,North America,Enterprise,Email,AI Insights,0,7,14.45,234.62,73,4.9,2,33,3.16,15507.75,1
+ORD-10420,2023-11-06,Asia-Pacific,SMB,Organic,AI Insights,0,11,10.69,209.41,67,5.1,2,1,2.97,15056.27,0
+ORD-11042,2023-11-06,Asia-Pacific,SMB,Paid Search,Training Services,0,8,9.5,408.21,109,6.0,3,11,2.89,5084.45,1
+ORD-10745,2023-11-07,Europe,SMB,Social,AI Insights,0,1,20.82,354.26,90,5.6,0,26,3.16,1160.67,0
+ORD-10679,2023-11-09,Europe,Consumer,Email,Training Services,1,4,19.37,237.37,82,4.8,3,40,2.33,1448.41,0
+ORD-11252,2023-11-09,North America,SMB,Email,AI Insights,0,12,8.25,302.31,98,4.8,1,19,2.62,17377.52,1
+ORD-10337,2023-11-09,Asia-Pacific,Consumer,Email,AI Insights,0,12,20.83,473.87,145,4.7,0,33,2.81,9490.38,1
+ORD-11399,2023-11-09,Europe,Consumer,Referral,BI Platform,1,4,12.25,414.91,116,4.1,3,29,3.04,2945.96,1
+ORD-10474,2023-11-10,North America,Consumer,Organic,BI Platform,1,7,0.24,216.02,81,6.6,0,23,2.72,5738.63,0
+ORD-10517,2023-11-10,Asia-Pacific,Consumer,Social,AI Insights,0,2,19.16,455.3,136,4.3,1,6,3.15,1607.93,0
+ORD-10757,2023-11-11,Latin America,SMB,Paid Search,BI Platform,1,1,15.61,809.0,200,5.7,2,15,3.35,791.39,1
+ORD-10784,2023-11-11,Latin America,Enterprise,Social,BI Platform,1,12,6.32,517.9,129,4.4,2,36,3.39,24620.04,1
+ORD-10978,2023-11-11,Africa,Enterprise,Referral,BI Platform,1,6,14.96,284.2,71,5.1,3,40,3.28,11233.5,1
+ORD-10228,2023-11-12,Africa,SMB,Social,BI Platform,0,5,15.87,493.04,147,3.4,3,28,3.44,5052.38,0
+ORD-10159,2023-11-13,Asia-Pacific,SMB,Organic,BI Platform,0,10,8.2,260.45,75,4.0,2,15,2.39,12673.36,1
+ORD-10839,2023-11-13,Europe,Enterprise,Paid Search,AI Insights,0,11,0.0,509.96,146,4.7,1,40,2.7,28169.22,0
+ORD-10530,2023-11-13,Asia-Pacific,SMB,Email,Training Services,0,5,16.5,310.41,89,4.8,0,8,3.12,3003.95,1
+ORD-10802,2023-11-13,Latin America,SMB,Organic,AI Insights,1,2,9.13,343.36,94,7.1,2,31,2.87,2716.45,0
+ORD-11295,2023-11-14,Europe,Enterprise,Referral,BI Platform,1,4,6.24,275.32,99,7.1,0,47,3.94,8301.13,1
+ORD-10442,2023-11-14,Asia-Pacific,SMB,Organic,BI Platform,1,7,6.94,265.12,73,3.6,1,9,3.74,8840.41,1
+ORD-11480,2023-11-15,Europe,SMB,Organic,BI Platform,0,13,13.58,291.72,82,7.7,1,17,2.93,14855.38,1
+ORD-11485,2023-11-17,North America,SMB,Paid Search,Training Services,0,9,28.07,590.85,171,5.4,0,25,3.15,4749.19,1
+ORD-11552,2023-11-18,Europe,Enterprise,Paid Search,BI Platform,1,11,9.91,668.12,168,5.6,2,41,3.25,21757.05,1
+ORD-11344,2023-11-21,Latin America,Consumer,Referral,BI Platform,1,13,19.32,201.34,63,3.6,2,24,2.86,8527.24,1
+ORD-11495,2023-11-22,Africa,Consumer,Referral,BI Platform,1,6,17.3,294.8,89,4.9,0,18,3.08,4709.01,0
+ORD-11060,2023-11-23,Latin America,SMB,Email,BI Platform,0,11,9.99,323.35,77,3.7,2,19,3.27,13186.28,1
+ORD-10060,2023-11-23,Asia-Pacific,SMB,Organic,AI Insights,0,13,10.91,230.85,76,3.8,3,13,2.53,18471.86,0
+ORD-11679,2023-11-23,Africa,SMB,Email,Training Services,0,11,12.61,214.83,63,6.1,1,11,2.63,6900.75,0
+ORD-10578,2023-11-23,Asia-Pacific,Enterprise,Email,BI Platform,1,2,12.51,402.96,106,2.6,1,11,3.24,4036.67,1
+ORD-10323,2023-11-25,Africa,Enterprise,Social,Training Services,1,11,12.63,530.12,150,7.8,4,26,3.08,11444.85,1
+ORD-10152,2023-11-26,North America,Consumer,Paid Search,Data Prep,0,2,21.13,557.47,148,4.2,0,8,2.79,904.79,0
+ORD-10673,2023-11-27,Asia-Pacific,SMB,Social,BI Platform,0,7,22.04,282.78,96,5.5,3,26,2.61,7139.53,1
+ORD-11332,2023-11-27,Africa,Enterprise,Email,Training Services,0,5,11.01,283.92,78,4.3,2,52,3.33,5231.87,0
+ORD-11261,2023-11-28,Europe,SMB,Social,Training Services,0,13,9.76,328.94,121,4.5,1,22,3.06,8397.26,0
+ORD-11667,2023-11-28,North America,SMB,Social,Training Services,1,5,9.15,604.92,147,6.4,2,6,2.5,3147.64,0
+ORD-10326,2023-11-28,Asia-Pacific,SMB,Referral,AI Insights,0,5,13.49,388.89,117,5.1,0,28,2.83,7318.22,1
+ORD-10925,2023-11-28,North America,Consumer,Referral,BI Platform,0,9,11.29,196.05,63,4.3,0,9,2.83,6797.78,1
+ORD-10494,2023-11-28,Asia-Pacific,SMB,Organic,BI Platform,1,5,9.13,169.6,56,4.0,2,23,3.12,5992.56,1
+ORD-10780,2023-11-29,North America,Enterprise,Referral,BI Platform,0,1,4.14,346.94,90,5.7,2,39,3.02,2064.55,0
+ORD-11184,2023-11-29,North America,Enterprise,Social,Data Prep,0,12,4.76,411.69,114,3.8,0,29,3.32,19099.57,1
+ORD-10313,2023-11-29,Europe,SMB,Paid Search,AI Insights,0,10,15.15,673.62,177,6.7,6,14,2.37,13376.8,0
+ORD-11496,2023-11-30,Asia-Pacific,Consumer,Email,Training Services,1,12,8.79,209.15,79,5.6,0,26,3.79,5081.97,1
+ORD-11303,2023-11-30,North America,Consumer,Social,BI Platform,0,11,9.34,503.39,122,6.4,0,26,3.46,8511.68,1
+ORD-11397,2023-12-01,Latin America,Enterprise,Paid Search,BI Platform,1,13,11.6,717.65,160,5.2,1,4,3.33,24935.56,1
+ORD-10149,2023-12-01,North America,Consumer,Organic,Data Prep,1,10,12.69,227.07,76,1.0,0,38,3.79,5497.78,1
+ORD-10702,2023-12-02,North America,Consumer,Social,Training Services,1,8,9.93,597.88,145,3.7,2,28,3.08,2792.67,0
+ORD-11253,2023-12-02,Africa,Consumer,Organic,Data Prep,0,11,19.69,256.99,80,3.6,2,2,2.84,5447.11,0
+ORD-11772,2023-12-02,Africa,SMB,Organic,AI Insights,1,12,3.79,260.83,93,5.0,0,7,3.24,17922.71,1
+ORD-11720,2023-12-03,North America,SMB,Organic,Data Prep,0,2,0.0,188.56,42,2.4,4,8,2.95,2110.97,1
+ORD-10245,2023-12-03,Asia-Pacific,Enterprise,Referral,BI Platform,1,6,10.94,436.13,121,2.3,1,16,3.38,11706.42,1
+ORD-11755,2023-12-04,Africa,Consumer,Social,AI Insights,1,4,12.79,614.88,152,5.0,2,18,3.25,3765.22,0
+ORD-11345,2023-12-04,Africa,SMB,Email,BI Platform,1,4,8.61,246.77,89,9.1,1,17,2.75,4961.65,0
+ORD-10244,2023-12-07,Africa,Consumer,Social,AI Insights,0,7,14.35,440.16,120,4.5,2,17,2.53,5861.22,1
+ORD-10122,2023-12-07,North America,SMB,Social,Data Prep,0,7,13.29,274.07,69,4.0,3,18,3.09,6447.87,0
+ORD-11059,2023-12-07,Asia-Pacific,SMB,Organic,AI Insights,1,2,18.03,217.0,67,6.4,0,3,3.08,2568.25,0
+ORD-11576,2023-12-07,Asia-Pacific,Enterprise,Organic,Training Services,0,11,11.74,242.71,79,3.8,2,30,3.25,11835.43,1
+ORD-11098,2023-12-07,Asia-Pacific,SMB,Referral,Data Prep,0,8,19.12,290.51,83,3.8,0,22,3.44,6532.69,1
+ORD-10593,2023-12-10,Africa,Enterprise,Social,Training Services,1,5,16.83,430.18,108,4.3,0,27,3.33,4961.94,0
+ORD-11218,2023-12-10,Asia-Pacific,SMB,Referral,BI Platform,0,13,5.82,506.44,135,2.8,4,22,2.59,16241.8,0
+ORD-10643,2023-12-10,North America,SMB,Referral,Training Services,1,5,22.94,349.76,95,7.3,0,26,2.88,3051.53,1
+ORD-11394,2023-12-11,Asia-Pacific,SMB,Referral,AI Insights,0,3,11.32,423.81,112,6.3,1,31,2.72,3999.5,0
+ORD-10001,2023-12-12,Europe,SMB,Organic,BI Platform,0,5,3.54,237.11,84,7.0,2,2,2.48,6188.83,0
+ORD-10998,2023-12-13,Latin America,SMB,Paid Search,AI Insights,1,4,21.75,944.39,231,5.0,2,20,2.9,5026.5,0
+ORD-11465,2023-12-13,Asia-Pacific,Enterprise,Referral,Data Prep,0,1,10.86,281.56,70,7.3,2,29,3.12,1575.04,1
+ORD-10018,2023-12-13,Asia-Pacific,SMB,Paid Search,BI Platform,0,5,9.89,604.43,169,5.1,2,28,2.8,5833.0,1
+ORD-11392,2023-12-13,North America,SMB,Email,AI Insights,1,7,6.48,448.51,119,8.6,0,35,3.14,10751.93,1
+ORD-10415,2023-12-13,North America,Enterprise,Referral,AI Insights,1,8,11.14,300.8,78,2.7,3,43,3.18,17932.76,1
+ORD-11795,2023-12-14,North America,Consumer,Paid Search,Training Services,0,7,20.44,812.78,194,4.7,3,22,3.49,2065.35,1
+ORD-10000,2023-12-15,Asia-Pacific,SMB,Paid Search,AI Insights,1,2,15.45,786.61,219,6.2,1,29,3.03,2948.26,1
+ORD-10087,2023-12-16,Europe,Enterprise,Social,BI Platform,0,11,3.54,226.14,62,6.0,3,19,2.43,23279.82,1
+ORD-10740,2023-12-16,North America,SMB,Organic,BI Platform,0,2,11.21,237.24,70,5.9,2,21,3.31,2479.84,0
+ORD-10853,2023-12-16,Latin America,Consumer,Email,Data Prep,0,13,7.86,163.81,54,4.7,1,44,2.8,7776.24,1
+ORD-10829,2023-12-16,North America,Enterprise,Organic,Data Prep,1,6,6.79,354.92,85,4.8,5,32,3.48,9648.97,1
+ORD-11769,2023-12-16,Asia-Pacific,SMB,Paid Search,BI Platform,1,2,8.67,665.59,166,8.8,2,16,3.26,2240.73,0
+ORD-11557,2023-12-16,Europe,SMB,Referral,AI Insights,1,12,22.44,447.14,116,3.3,2,17,3.62,14603.31,1
+ORD-10213,2023-12-17,Asia-Pacific,SMB,Organic,AI Insights,1,1,16.53,384.36,111,3.5,0,6,3.09,778.3,0
+ORD-10181,2023-12-18,Latin America,SMB,Social,Data Prep,0,5,15.69,651.41,170,3.7,4,7,2.53,4147.2,0
+ORD-10051,2023-12-18,North America,Consumer,Organic,AI Insights,1,2,14.01,377.1,100,2.7,1,17,3.31,1646.29,0
+ORD-10658,2023-12-18,Africa,SMB,Social,AI Insights,0,12,4.75,300.99,76,8.3,1,4,2.74,17765.87,1
+ORD-11250,2023-12-19,North America,Consumer,Organic,AI Insights,0,8,12.67,255.26,96,5.1,1,8,3.12,6972.57,1
+ORD-10400,2023-12-20,Europe,Enterprise,Email,Data Prep,0,13,3.52,307.58,86,3.8,1,12,3.31,20671.7,1
+ORD-11052,2023-12-21,North America,Consumer,Organic,Data Prep,0,12,10.92,183.25,68,4.4,2,22,2.61,7185.95,0
+ORD-10941,2023-12-21,Asia-Pacific,Consumer,Organic,Training Services,0,13,0.0,206.96,70,3.5,1,1,3.43,6171.28,0
+ORD-11082,2023-12-22,Latin America,SMB,Email,Training Services,0,11,6.02,266.42,90,3.6,0,36,2.46,7089.83,1
+ORD-10468,2023-12-25,North America,Consumer,Social,BI Platform,1,12,10.99,604.75,157,4.6,2,42,2.97,8907.56,1
+ORD-10696,2023-12-25,Asia-Pacific,SMB,Paid Search,BI Platform,0,4,8.66,658.91,190,4.9,4,4,2.01,4901.72,0
+ORD-11505,2023-12-26,Europe,Enterprise,Paid Search,AI Insights,0,12,14.48,843.96,213,4.0,2,42,2.84,26349.22,1
+ORD-10268,2023-12-27,North America,Enterprise,Referral,AI Insights,1,8,14.91,321.77,83,3.2,2,39,3.29,17414.01,1
+ORD-10850,2023-12-29,North America,Consumer,Social,Training Services,0,5,12.33,583.29,153,2.2,0,17,2.8,2000.95,0
+ORD-11590,2023-12-29,North America,Enterprise,Referral,BI Platform,1,2,10.51,312.59,86,2.9,0,35,3.41,3906.73,0
+ORD-10820,2023-12-30,North America,Consumer,Paid Search,Data Prep,0,6,19.87,602.28,160,5.2,4,14,3.09,2701.72,0
+ORD-11267,2023-12-31,Latin America,Enterprise,Organic,Data Prep,0,10,8.95,360.04,120,3.2,2,17,2.49,15210.52,0
+ORD-10801,2023-12-31,Europe,SMB,Email,Data Prep,0,13,15.44,385.79,110,5.8,0,30,2.62,10769.82,1
+ORD-10070,2023-12-31,North America,SMB,Paid Search,AI Insights,0,8,22.38,479.96,135,5.4,2,8,2.6,9419.46,0
+ORD-11613,2023-12-31,Europe,Enterprise,Social,AI Insights,1,8,9.58,775.52,179,4.5,0,31,4.23,18703.24,1
+ORD-10787,2024-01-01,Europe,Enterprise,Organic,BI Platform,0,11,9.31,238.65,75,2.2,4,39,2.89,21696.97,1
+ORD-11010,2024-01-02,Asia-Pacific,Enterprise,Social,BI Platform,1,11,15.42,531.22,137,5.0,4,37,3.01,20195.67,0
+ORD-10343,2024-01-02,Africa,Consumer,Referral,Training Services,0,11,13.12,385.93,99,7.1,1,10,2.47,4899.83,0
+ORD-11481,2024-01-04,North America,Enterprise,Referral,AI Insights,0,3,7.84,281.88,87,6.0,1,1,3.29,6619.38,1
+ORD-11573,2024-01-04,Asia-Pacific,Enterprise,Organic,Training Services,0,13,16.67,348.15,101,3.0,0,25,3.64,12863.11,0
+ORD-11036,2024-01-04,Europe,SMB,Paid Search,Data Prep,0,10,18.73,765.55,192,3.8,3,11,2.55,8236.78,0
+ORD-11418,2024-01-04,Latin America,SMB,Referral,BI Platform,0,3,25.02,341.11,91,4.6,1,31,3.54,2694.92,0
+ORD-11115,2024-01-05,North America,Enterprise,Organic,Data Prep,1,1,13.11,395.78,101,5.3,3,18,3.39,1554.47,1
+ORD-10249,2024-01-05,Europe,SMB,Paid Search,BI Platform,0,10,5.89,1067.64,258,4.1,2,25,2.75,12243.44,1
+ORD-10212,2024-01-07,North America,Enterprise,Referral,BI Platform,0,1,3.89,287.43,63,3.2,0,50,3.99,2132.39,0
+ORD-10250,2024-01-07,Asia-Pacific,Consumer,Paid Search,Training Services,1,8,10.84,843.83,215,5.0,2,27,2.91,3178.26,0
+ORD-11191,2024-01-08,Europe,Consumer,Organic,AI Insights,0,10,18.45,233.32,70,3.7,5,9,3.19,8153.18,1
+ORD-11372,2024-01-08,Europe,Consumer,Paid Search,Data Prep,1,11,1.87,784.05,216,5.8,2,2,2.55,7305.96,1
+ORD-10903,2024-01-08,Europe,Consumer,Paid Search,BI Platform,1,3,14.92,691.56,173,4.9,1,19,3.09,2088.82,0
+ORD-11689,2024-01-09,Europe,SMB,Referral,BI Platform,0,13,11.5,344.95,84,4.3,1,17,3.07,15488.31,1
+ORD-11440,2024-01-10,North America,Consumer,Paid Search,AI Insights,0,8,7.39,432.72,132,5.2,1,19,3.0,7559.57,0
+ORD-10359,2024-01-11,Africa,Enterprise,Paid Search,BI Platform,1,5,13.56,854.57,209,6.5,2,37,2.94,9422.92,1
+ORD-11488,2024-01-12,Latin America,Enterprise,Social,AI Insights,0,7,6.82,403.8,119,4.1,2,38,3.57,16553.71,0
+ORD-11112,2024-01-13,Africa,SMB,Referral,BI Platform,1,8,8.23,437.48,122,5.5,3,1,3.42,9947.74,1
+ORD-10824,2024-01-13,Asia-Pacific,SMB,Referral,Data Prep,0,2,16.0,443.61,129,3.7,2,29,3.22,1683.04,0
+ORD-10180,2024-01-14,Latin America,Consumer,Organic,AI Insights,0,3,18.22,210.78,62,6.7,2,14,2.62,2393.63,0
+ORD-11097,2024-01-15,Asia-Pacific,Enterprise,Paid Search,Data Prep,0,4,5.12,599.1,165,6.5,3,14,2.57,6328.12,0
+ORD-10411,2024-01-15,Asia-Pacific,SMB,Organic,BI Platform,1,1,0.0,216.86,69,4.0,2,1,2.87,1579.33,0
+ORD-10582,2024-01-15,North America,Enterprise,Email,Training Services,1,6,7.98,268.02,66,3.9,1,19,3.88,6612.78,1
+ORD-10383,2024-01-16,Europe,Enterprise,Organic,Training Services,1,1,14.81,185.45,88,4.0,2,21,3.32,940.0,0
+ORD-11135,2024-01-16,Europe,SMB,Email,BI Platform,0,5,19.4,274.29,70,3.9,4,11,2.82,5542.26,0
+ORD-10526,2024-01-18,Latin America,Enterprise,Referral,AI Insights,0,8,7.79,414.08,120,4.7,2,23,2.82,19158.27,1
+ORD-10318,2024-01-19,North America,Enterprise,Email,BI Platform,0,5,17.44,398.88,107,5.2,4,18,2.6,9114.52,1
+ORD-11066,2024-01-19,Europe,SMB,Email,BI Platform,0,9,11.58,419.62,118,5.3,1,15,3.22,10533.84,1
+ORD-11368,2024-01-20,North America,Enterprise,Organic,AI Insights,1,2,10.1,274.07,69,3.5,1,27,3.19,4652.28,0
+ORD-10539,2024-01-20,Asia-Pacific,Enterprise,Email,Training Services,0,8,16.6,96.84,43,1.0,2,40,3.52,8024.16,1
+ORD-10602,2024-01-22,Latin America,Consumer,Organic,AI Insights,1,8,11.78,150.34,72,4.5,3,26,3.17,7350.05,1
+ORD-10044,2024-01-22,Asia-Pacific,Enterprise,Organic,Training Services,1,3,3.43,233.21,91,5.0,4,28,3.17,3600.01,1
+ORD-10549,2024-01-23,Europe,Enterprise,Paid Search,AI Insights,0,6,13.98,791.68,199,4.8,2,30,3.21,13502.74,1
+ORD-11273,2024-01-23,Africa,Consumer,Referral,Data Prep,0,4,18.04,338.68,111,4.9,1,40,2.51,2588.54,0
+ORD-10451,2024-01-24,Latin America,Consumer,Email,Training Services,1,3,22.79,317.78,87,7.1,1,23,2.96,925.91,1
+ORD-11543,2024-01-25,North America,Enterprise,Social,AI Insights,0,2,6.68,355.31,110,3.8,1,44,3.6,4559.61,1
+ORD-10697,2024-01-25,Africa,Enterprise,Referral,Data Prep,0,2,11.64,197.45,44,4.0,0,25,2.94,3052.24,0
+ORD-10704,2024-01-26,North America,SMB,Organic,Data Prep,0,9,25.13,213.43,48,7.8,2,11,1.8,6740.73,0
+ORD-11455,2024-01-26,North America,Consumer,Paid Search,BI Platform,1,6,8.59,1366.58,320,3.0,2,7,3.46,4897.24,1
+ORD-10129,2024-01-26,Africa,SMB,Email,AI Insights,1,8,2.24,176.31,71,7.3,3,13,2.89,12645.82,0
+ORD-10414,2024-01-26,North America,Consumer,Referral,Data Prep,1,10,16.18,239.04,76,3.4,1,35,3.73,5369.36,1
+ORD-10698,2024-01-27,Asia-Pacific,Consumer,Referral,AI Insights,1,9,18.97,296.94,85,6.4,1,7,3.09,7373.01,1
+ORD-10774,2024-01-27,North America,SMB,Referral,Data Prep,0,8,12.92,362.55,100,5.9,3,23,3.08,7110.41,1
+ORD-10909,2024-01-27,North America,SMB,Paid Search,AI Insights,0,3,9.31,852.52,191,8.4,0,21,2.5,4303.88,1
+ORD-10743,2024-01-28,North America,Enterprise,Organic,AI Insights,0,13,10.39,320.86,84,3.3,1,21,2.98,29818.89,1
+ORD-10862,2024-01-28,Asia-Pacific,SMB,Paid Search,BI Platform,1,8,8.97,475.51,115,3.7,1,17,3.19,9938.5,1
+ORD-11458,2024-01-28,Latin America,SMB,Referral,BI Platform,1,3,0.0,188.86,67,5.5,2,29,3.16,4137.57,0
+ORD-11405,2024-01-29,North America,SMB,Paid Search,AI Insights,1,13,7.18,707.47,176,5.0,1,8,3.14,19128.64,1
+ORD-11356,2024-01-30,Africa,Enterprise,Social,AI Insights,1,1,20.5,861.94,188,5.8,1,30,3.24,2384.84,1
+ORD-11498,2024-01-31,Europe,SMB,Social,AI Insights,1,6,4.02,470.0,137,5.5,5,18,2.98,9123.14,0
+ORD-11151,2024-01-31,Asia-Pacific,Consumer,Referral,BI Platform,1,6,7.59,398.52,99,5.8,1,28,2.78,4782.04,1
+ORD-10502,2024-02-01,Latin America,SMB,Referral,BI Platform,0,9,18.05,322.39,86,3.9,3,39,3.74,9647.81,0
+ORD-10749,2024-02-02,Asia-Pacific,SMB,Social,AI Insights,1,1,12.84,394.36,109,6.0,0,4,2.99,1405.66,0
+ORD-11743,2024-02-02,Latin America,Enterprise,Referral,BI Platform,0,7,15.28,281.38,99,2.3,0,38,3.46,12910.07,1
+ORD-11640,2024-02-03,Asia-Pacific,SMB,Organic,AI Insights,1,9,18.16,186.94,50,2.6,2,10,3.12,11634.02,0
+ORD-10200,2024-02-05,Asia-Pacific,Consumer,Organic,Data Prep,1,3,16.27,247.8,67,5.6,1,16,3.32,1700.57,0
+ORD-10305,2024-02-05,Europe,Consumer,Email,Data Prep,1,13,11.09,277.77,79,4.6,4,11,3.11,7300.71,1
+ORD-11109,2024-02-05,North America,SMB,Paid Search,AI Insights,0,6,10.8,498.97,132,3.7,3,23,2.94,8134.8,1
+ORD-11416,2024-02-06,Africa,SMB,Referral,AI Insights,0,1,3.51,306.49,78,5.0,4,23,2.95,1550.12,0
+ORD-10664,2024-02-06,Europe,Enterprise,Email,BI Platform,0,3,5.61,327.63,105,1.0,0,27,3.26,5861.9,1
+ORD-10013,2024-02-07,Asia-Pacific,Enterprise,Social,BI Platform,0,8,25.62,468.87,142,6.9,2,26,2.1,13075.96,1
+ORD-11211,2024-02-07,Asia-Pacific,Consumer,Email,BI Platform,0,9,0.0,396.54,124,3.9,1,39,3.09,7803.4,1
+ORD-11512,2024-02-07,Africa,SMB,Email,AI Insights,0,5,16.26,216.33,71,3.8,0,2,2.56,6532.48,1
+ORD-10218,2024-02-08,Latin America,SMB,Email,AI Insights,1,3,20.16,367.16,104,5.4,1,19,2.84,3808.46,1
+ORD-10599,2024-02-09,Africa,SMB,Organic,AI Insights,1,1,12.3,309.22,97,6.4,1,11,2.67,1167.31,0
+ORD-10950,2024-02-09,Africa,Enterprise,Organic,AI Insights,0,1,5.11,290.48,73,5.3,0,36,2.75,2513.29,0
+ORD-11258,2024-02-09,Africa,Enterprise,Organic,AI Insights,0,8,21.97,366.2,97,5.9,0,43,2.55,16123.38,1
+ORD-10720,2024-02-10,Europe,Enterprise,Social,BI Platform,0,12,8.57,360.9,101,6.3,3,22,2.02,23838.71,1
+ORD-11604,2024-02-11,North America,Consumer,Organic,Training Services,1,13,13.87,284.85,75,5.9,2,20,3.05,5200.02,1
+ORD-10826,2024-02-11,Africa,SMB,Organic,Data Prep,1,5,13.69,376.17,108,5.2,0,26,2.88,4695.5,0
+ORD-11047,2024-02-12,Asia-Pacific,Enterprise,Organic,Data Prep,0,6,17.18,162.08,82,6.7,1,37,2.84,8241.72,0
+ORD-10888,2024-02-12,North America,Enterprise,Paid Search,BI Platform,0,10,13.0,576.09,129,4.6,2,20,3.04,19276.83,1
+ORD-10274,2024-02-12,Asia-Pacific,SMB,Social,Data Prep,0,13,13.39,292.95,103,4.6,0,8,2.47,11406.42,1
+ORD-11198,2024-02-12,North America,Consumer,Social,BI Platform,1,2,7.03,555.55,136,5.9,0,3,2.92,1707.15,1
+ORD-11620,2024-02-13,North America,Consumer,Organic,Training Services,0,5,11.53,227.69,74,2.9,3,27,2.91,1918.19,1
+ORD-11509,2024-02-13,Asia-Pacific,Enterprise,Social,Data Prep,1,11,5.99,259.5,75,1.0,1,45,3.29,17179.61,1
+ORD-10088,2024-02-19,North America,Consumer,Referral,Data Prep,0,1,8.49,328.7,107,5.0,2,29,3.27,272.73,0
+ORD-10153,2024-02-19,Africa,Consumer,Email,BI Platform,1,6,20.28,312.0,90,4.6,1,18,3.29,3971.7,0
+ORD-11710,2024-02-19,Asia-Pacific,Consumer,Paid Search,Training Services,0,1,15.72,313.04,104,1.6,1,25,3.23,620.15,0
+ORD-11520,2024-02-21,North America,Enterprise,Referral,AI Insights,0,10,7.44,379.62,95,3.5,0,46,3.14,24066.6,1
+ORD-10397,2024-02-21,North America,SMB,Paid Search,Training Services,0,13,13.89,363.21,107,7.6,2,9,1.8,8480.76,0
+ORD-11121,2024-02-21,North America,Enterprise,Referral,Data Prep,1,5,7.66,254.43,95,5.3,0,32,3.68,7572.13,0
+ORD-11631,2024-02-21,Asia-Pacific,SMB,Social,BI Platform,0,4,15.86,620.22,166,5.9,4,16,3.29,4224.31,0
+ORD-11400,2024-02-22,Europe,Consumer,Organic,Data Prep,0,5,11.22,296.86,95,1.5,1,17,3.61,3449.96,0
+ORD-11142,2024-02-22,Asia-Pacific,Consumer,Email,Training Services,1,4,14.52,311.04,83,6.0,2,3,3.12,1365.92,0
+ORD-10419,2024-02-23,Latin America,SMB,Email,Data Prep,1,3,15.26,181.36,91,4.1,3,27,3.38,2789.06,0
+ORD-11486,2024-02-26,Latin America,SMB,Email,Data Prep,1,3,2.77,197.29,68,5.0,1,17,3.63,2828.95,1
+ORD-10004,2024-02-26,North America,SMB,Social,AI Insights,1,12,15.57,239.82,79,3.6,2,24,3.3,15768.61,1
+ORD-10715,2024-02-28,North America,Consumer,Referral,AI Insights,0,5,19.85,274.98,96,4.4,1,14,3.24,4098.68,0
+ORD-10286,2024-02-28,North America,SMB,Social,BI Platform,1,4,15.37,392.23,105,5.8,2,30,2.93,4278.01,0
+ORD-11619,2024-03-01,North America,Consumer,Organic,AI Insights,1,8,17.69,302.55,91,5.5,2,17,3.22,7052.08,1
+ORD-10965,2024-03-01,Europe,Consumer,Email,Data Prep,0,6,20.78,254.56,93,2.3,1,15,2.8,3111.27,0
+ORD-10828,2024-03-01,Asia-Pacific,SMB,Organic,Data Prep,0,4,10.49,261.71,89,4.5,1,36,2.65,3962.95,0
+ORD-11063,2024-03-02,Africa,Enterprise,Organic,BI Platform,0,6,5.22,277.11,80,5.8,1,21,2.52,12523.68,1
+ORD-10762,2024-03-02,North America,Consumer,Email,Data Prep,1,9,9.54,285.68,98,4.5,1,3,3.66,4963.01,0
+ORD-10827,2024-03-04,North America,SMB,Organic,BI Platform,0,6,11.12,99.06,51,2.4,1,28,2.95,6941.92,1
+ORD-11256,2024-03-04,Asia-Pacific,SMB,Paid Search,AI Insights,1,6,19.4,435.75,115,3.6,1,22,3.39,7283.55,1
+ORD-10466,2024-03-05,Asia-Pacific,Consumer,Paid Search,Training Services,0,9,12.76,622.81,165,4.9,1,18,2.37,3824.21,1
+ORD-10623,2024-03-06,Europe,Enterprise,Organic,Training Services,1,8,15.34,239.81,77,3.8,2,29,3.16,8195.63,0
+ORD-11110,2024-03-07,North America,Consumer,Email,AI Insights,1,1,9.57,217.19,90,5.8,2,32,2.01,515.25,0
+ORD-11799,2024-03-10,Africa,SMB,Organic,AI Insights,1,13,13.57,249.21,80,3.7,3,9,3.42,17737.83,0
+ORD-11126,2024-03-10,Europe,SMB,Email,BI Platform,1,9,20.57,216.36,59,4.8,0,9,3.68,9302.94,1
+ORD-10830,2024-03-11,Africa,Enterprise,Paid Search,Training Services,0,12,16.74,532.38,143,4.0,0,39,2.52,11921.85,1
+ORD-10611,2024-03-11,Asia-Pacific,Consumer,Paid Search,AI Insights,0,10,12.02,729.46,180,4.9,1,21,3.88,8476.5,1
+ORD-11073,2024-03-12,Latin America,Enterprise,Paid Search,AI Insights,1,10,8.42,671.97,182,5.2,1,1,3.23,23723.78,1
+ORD-10583,2024-03-12,Europe,Enterprise,Referral,BI Platform,1,13,1.1,298.53,69,3.9,2,11,3.82,28113.73,1
+ORD-10562,2024-03-13,Asia-Pacific,SMB,Social,Data Prep,0,4,12.09,381.71,100,2.4,1,4,3.03,3609.94,0
+ORD-10823,2024-03-14,Asia-Pacific,Consumer,Organic,BI Platform,0,10,4.88,179.94,73,4.9,2,15,2.37,8214.27,1
+ORD-10860,2024-03-14,Asia-Pacific,Consumer,Paid Search,Training Services,1,7,14.61,679.04,157,5.1,3,22,2.69,2188.06,1
+ORD-11226,2024-03-14,Europe,SMB,Organic,AI Insights,1,8,9.25,195.66,48,3.8,2,18,2.73,11792.63,1
+ORD-11591,2024-03-15,North America,SMB,Email,BI Platform,0,5,23.11,227.42,59,3.5,1,3,2.4,5197.23,0
+ORD-11022,2024-03-16,Latin America,Enterprise,Referral,AI Insights,1,5,10.23,228.12,78,9.3,2,22,3.67,11561.03,1
+ORD-10968,2024-03-17,Africa,Consumer,Referral,AI Insights,1,11,11.27,312.02,95,7.4,0,25,3.59,9885.35,0
+ORD-10886,2024-03-17,Europe,Enterprise,Email,Data Prep,0,8,18.08,402.15,102,1.0,4,28,2.67,10460.48,1
+ORD-10434,2024-03-17,North America,Consumer,Organic,AI Insights,1,2,18.77,319.52,102,2.8,1,19,3.51,1573.35,1
+ORD-11497,2024-03-17,Africa,SMB,Email,BI Platform,1,4,15.92,197.08,59,7.2,4,18,2.63,4472.24,0
+ORD-10731,2024-03-18,North America,SMB,Social,AI Insights,1,12,15.97,378.58,108,4.9,0,22,3.3,15899.69,1
+ORD-10065,2024-03-20,Africa,Consumer,Paid Search,AI Insights,1,3,14.77,955.28,240,4.8,1,36,2.67,2578.96,0
+ORD-10805,2024-03-21,North America,Enterprise,Referral,AI Insights,0,7,8.57,383.47,112,3.5,5,32,2.62,16822.85,0
+ORD-11693,2024-03-21,Asia-Pacific,SMB,Email,AI Insights,0,10,1.76,309.35,79,3.8,2,28,2.18,15724.13,0
+ORD-10565,2024-03-21,Asia-Pacific,SMB,Paid Search,BI Platform,1,8,8.93,625.69,135,5.7,2,34,3.1,9766.33,0
+ORD-11329,2024-03-21,North America,Consumer,Paid Search,AI Insights,0,10,12.04,1006.24,245,4.7,2,18,2.05,8775.59,0
+ORD-11434,2024-03-21,North America,Enterprise,Referral,Data Prep,0,8,5.3,300.7,90,6.5,2,31,3.06,12348.77,0
+ORD-10569,2024-03-22,Africa,SMB,Paid Search,AI Insights,1,4,2.2,993.98,270,8.1,3,24,2.7,6042.02,1
+ORD-11483,2024-03-22,North America,Enterprise,Organic,AI Insights,0,5,11.6,283.08,79,5.9,1,33,2.87,11429.47,1
+ORD-11046,2024-03-24,North America,Enterprise,Social,AI Insights,1,8,3.9,453.67,129,4.2,0,51,3.85,19813.48,1
+ORD-10316,2024-03-24,Europe,SMB,Referral,Training Services,0,1,6.58,335.16,79,4.7,2,22,3.23,560.28,0
+ORD-10551,2024-03-25,North America,Consumer,Referral,Data Prep,1,7,8.6,527.94,137,8.1,3,14,3.26,4028.09,0
+ORD-10716,2024-03-26,Africa,Enterprise,Social,Data Prep,1,9,10.87,315.53,94,2.7,2,32,3.17,13345.76,1
+ORD-10528,2024-03-28,Asia-Pacific,SMB,Email,Training Services,0,8,13.86,316.41,67,5.0,0,23,3.06,5232.18,0
+ORD-11780,2024-03-28,North America,Consumer,Organic,BI Platform,1,2,13.94,172.24,61,4.2,1,16,3.42,1588.4,0
+ORD-10294,2024-03-28,Asia-Pacific,Consumer,Social,AI Insights,0,10,14.21,485.27,130,6.4,2,10,2.61,8903.44,0
+ORD-10464,2024-03-28,Africa,SMB,Organic,AI Insights,1,10,14.71,247.15,80,8.2,1,5,3.09,13327.13,1
+ORD-10032,2024-03-29,Europe,SMB,Referral,AI Insights,1,12,15.56,288.53,76,4.1,2,28,3.04,15743.04,0
+ORD-10667,2024-03-30,Latin America,SMB,Email,BI Platform,1,1,5.93,242.73,65,3.5,2,16,3.23,1424.73,0
+ORD-10296,2024-03-31,Latin America,Enterprise,Paid Search,BI Platform,0,8,14.98,413.66,106,3.4,2,27,3.76,14917.3,1
+ORD-11588,2024-03-31,North America,SMB,Social,BI Platform,0,7,1.89,634.62,179,4.3,3,31,2.7,9075.0,0
+ORD-10713,2024-04-01,Latin America,Enterprise,Email,Training Services,0,4,12.11,444.79,108,6.6,2,33,2.86,4429.23,0
+ORD-10255,2024-04-02,Asia-Pacific,SMB,Organic,BI Platform,0,6,21.51,232.17,64,5.0,2,38,2.32,6360.81,0
+ORD-10777,2024-04-03,North America,Consumer,Organic,Data Prep,1,9,11.84,195.28,86,3.5,1,18,3.19,5075.72,0
+ORD-10012,2024-04-03,Asia-Pacific,Consumer,Referral,BI Platform,0,8,15.5,380.14,111,5.6,1,29,3.06,6186.98,0
+ORD-11746,2024-04-03,Asia-Pacific,SMB,Email,BI Platform,0,5,16.43,227.28,64,1.9,0,37,2.69,5667.98,1
+ORD-11130,2024-04-04,Latin America,SMB,Paid Search,BI Platform,1,4,3.38,610.37,147,6.8,2,10,3.21,5279.23,1
+ORD-10407,2024-04-04,Asia-Pacific,SMB,Organic,Training Services,1,7,7.16,199.89,62,3.3,0,27,2.93,4848.61,1
+ORD-11308,2024-04-04,North America,Enterprise,Email,AI Insights,1,1,3.53,424.58,121,2.6,1,20,3.85,2541.87,1
+ORD-10147,2024-04-04,Africa,Consumer,Social,AI Insights,1,4,15.33,536.39,134,8.4,3,15,2.89,3374.46,0
+ORD-11358,2024-04-04,Asia-Pacific,Consumer,Paid Search,Data Prep,0,7,26.11,537.78,165,4.7,4,18,1.99,3774.96,0
+ORD-10189,2024-04-05,North America,Enterprise,Email,AI Insights,0,9,8.18,458.76,114,2.0,2,30,3.12,21736.37,1
+ORD-11409,2024-04-05,Asia-Pacific,Enterprise,Paid Search,AI Insights,0,13,13.11,766.44,164,4.5,2,36,2.9,29275.91,1
+ORD-10973,2024-04-06,Latin America,Enterprise,Paid Search,AI Insights,1,7,7.21,699.04,171,6.2,6,18,2.42,16933.0,1
+ORD-10416,2024-04-06,North America,Enterprise,Paid Search,BI Platform,0,12,0.87,550.42,148,7.6,0,18,3.18,26181.4,1
+ORD-11137,2024-04-06,Europe,Enterprise,Organic,AI Insights,0,13,8.92,192.79,62,3.4,3,36,2.89,30347.27,1
+ORD-10923,2024-04-07,Africa,SMB,Social,BI Platform,0,13,16.11,601.13,153,4.9,4,18,3.51,14303.05,1
+ORD-10118,2024-04-09,Europe,SMB,Social,BI Platform,1,5,6.42,446.45,134,4.7,7,5,2.39,6116.18,0
+ORD-10503,2024-04-09,Europe,SMB,Paid Search,AI Insights,1,5,11.47,680.68,187,4.5,4,32,3.27,6702.53,1
+ORD-10390,2024-04-09,Africa,Enterprise,Social,AI Insights,1,13,11.56,602.23,150,4.7,4,20,3.41,29621.89,1
+ORD-11791,2024-04-11,Europe,SMB,Paid Search,BI Platform,0,12,17.74,690.15,152,6.3,3,18,2.3,13022.82,0
+ORD-10867,2024-04-11,Asia-Pacific,Enterprise,Email,AI Insights,0,8,3.02,305.9,82,1.8,2,33,3.19,20242.61,1
+ORD-11292,2024-04-12,Africa,Consumer,Paid Search,Training Services,0,2,24.99,666.37,152,5.6,1,27,2.81,627.49,0
+ORD-10111,2024-04-12,North America,Enterprise,Email,Data Prep,0,1,18.9,293.0,91,2.9,2,15,3.42,1205.64,1
+ORD-11024,2024-04-13,Asia-Pacific,Consumer,Organic,BI Platform,0,10,17.33,100.91,61,6.1,1,5,2.83,7513.03,0
+ORD-11288,2024-04-13,Europe,SMB,Paid Search,AI Insights,0,9,0.82,823.96,210,2.9,0,4,2.89,14308.31,1
+ORD-10058,2024-04-15,North America,Enterprise,Social,BI Platform,0,11,20.56,584.04,148,4.2,3,29,2.72,19047.26,1
+ORD-10252,2024-04-15,Europe,SMB,Paid Search,AI Insights,0,3,12.21,554.41,143,4.9,1,25,2.71,4291.58,0
+ORD-11587,2024-04-16,Africa,Consumer,Referral,BI Platform,1,12,12.66,276.4,88,5.4,0,39,2.92,8718.75,1
+ORD-10402,2024-04-16,Asia-Pacific,Consumer,Social,AI Insights,0,5,8.96,411.67,111,4.7,2,20,2.52,4642.84,0
+ORD-10458,2024-04-16,Asia-Pacific,Enterprise,Paid Search,AI Insights,0,13,13.43,882.83,209,8.4,2,23,3.3,28762.91,1
+ORD-10710,2024-04-17,Latin America,SMB,Referral,BI Platform,1,12,11.2,171.09,55,4.5,2,12,3.38,14200.65,1
+ORD-10735,2024-04-18,Asia-Pacific,SMB,Organic,BI Platform,0,9,22.39,375.5,122,2.8,0,16,3.53,9620.36,1
+ORD-10424,2024-04-18,Africa,Consumer,Email,Data Prep,1,10,4.87,338.5,105,5.6,1,20,2.91,6182.6,0
+ORD-11100,2024-04-18,North America,SMB,Social,Training Services,0,6,14.9,427.85,120,6.4,1,4,2.42,3599.37,0
+ORD-11549,2024-04-19,North America,SMB,Paid Search,Training Services,1,11,16.03,794.81,191,3.8,2,26,3.1,6659.26,1
+ORD-11460,2024-04-20,Asia-Pacific,Enterprise,Organic,BI Platform,1,11,16.56,154.96,67,5.1,1,37,2.91,20125.84,1
+ORD-10405,2024-04-20,Asia-Pacific,SMB,Organic,AI Insights,0,5,12.73,174.38,60,2.9,0,5,3.25,7179.84,1
+ORD-10335,2024-04-21,Africa,SMB,Paid Search,Training Services,1,11,6.01,1028.09,263,5.3,1,35,3.06,7435.26,1
+ORD-10691,2024-04-22,Latin America,SMB,Organic,BI Platform,1,4,15.24,279.25,79,3.1,3,34,3.17,4403.34,0
+ORD-10362,2024-04-22,North America,SMB,Email,AI Insights,1,9,9.95,306.87,93,4.7,1,26,2.16,12909.54,1
+ORD-11145,2024-04-22,Europe,SMB,Organic,Training Services,1,2,10.05,424.59,103,3.6,3,3,3.19,1338.48,0
+ORD-10141,2024-04-22,Europe,SMB,Organic,AI Insights,0,12,6.14,238.47,60,6.3,2,10,2.52,17626.27,1
+ORD-10470,2024-04-23,Europe,SMB,Paid Search,AI Insights,0,6,1.25,672.03,170,4.7,3,8,2.75,9001.86,0
+ORD-10260,2024-04-24,North America,Consumer,Paid Search,Data Prep,0,8,11.81,820.63,203,1.0,2,12,3.37,4495.02,0
+ORD-11721,2024-04-25,North America,Consumer,Referral,BI Platform,0,9,13.14,402.97,124,5.0,2,10,3.05,6897.46,0
+ORD-11637,2024-04-25,Latin America,SMB,Organic,AI Insights,0,5,8.2,259.19,76,4.9,1,22,3.2,7191.15,1
+ORD-10240,2024-04-28,Asia-Pacific,SMB,Email,Data Prep,0,3,11.77,114.85,29,5.2,3,2,2.46,3041.97,0
+ORD-10730,2024-04-29,Europe,SMB,Organic,BI Platform,1,13,13.3,193.95,75,4.9,1,28,3.11,15324.57,1
+ORD-10428,2024-04-29,North America,Enterprise,Referral,Data Prep,0,9,19.65,158.91,45,4.8,0,34,3.69,12274.84,1
+ORD-10729,2024-04-30,Europe,SMB,Social,BI Platform,0,4,13.35,373.41,99,4.0,0,19,3.86,4489.82,0
+ORD-10988,2024-05-01,Europe,Consumer,Email,Training Services,1,6,15.5,291.68,80,6.1,0,25,3.14,2225.19,0
+ORD-11444,2024-05-01,North America,Enterprise,Paid Search,AI Insights,0,12,21.54,528.63,134,3.0,2,21,2.52,24434.87,1
+ORD-11666,2024-05-02,Asia-Pacific,SMB,Paid Search,AI Insights,0,11,10.55,445.96,112,5.4,1,27,2.75,15544.23,0
+ORD-11080,2024-05-02,North America,Enterprise,Social,AI Insights,0,8,8.07,409.16,106,6.6,3,43,2.26,18899.74,1
+ORD-10834,2024-05-05,Asia-Pacific,SMB,Referral,Data Prep,0,7,14.59,359.48,93,6.8,2,13,2.69,5906.26,1
+ORD-10043,2024-05-06,Europe,Consumer,Organic,AI Insights,1,3,19.67,284.04,94,6.9,3,37,3.33,2799.23,1
+ORD-10894,2024-05-09,Asia-Pacific,Consumer,Paid Search,BI Platform,0,5,16.6,936.75,245,4.8,1,1,3.19,3504.36,0
+ORD-10613,2024-05-12,Latin America,SMB,Organic,AI Insights,1,13,14.43,280.93,88,5.1,1,30,3.17,17024.3,1
+ORD-11593,2024-05-12,Europe,Enterprise,Email,Data Prep,1,2,5.64,389.14,108,3.9,3,30,2.08,2923.9,0
+ORD-10281,2024-05-12,North America,Enterprise,Social,Data Prep,1,8,5.58,501.98,151,5.2,3,11,3.51,12602.05,1
+ORD-11119,2024-05-13,Latin America,Consumer,Organic,BI Platform,1,8,5.57,209.65,70,3.2,1,13,3.41,6496.64,1
+ORD-10007,2024-05-14,Asia-Pacific,SMB,Paid Search,BI Platform,0,13,1.85,669.6,173,6.3,2,22,3.66,16966.73,1
+ORD-10624,2024-05-16,Latin America,Consumer,Organic,Training Services,1,5,15.88,311.84,89,5.7,4,12,3.11,2586.97,0
+ORD-11415,2024-05-16,Asia-Pacific,Consumer,Paid Search,BI Platform,0,11,0.76,802.52,164,6.7,1,28,2.98,9338.25,0
+ORD-11118,2024-05-17,North America,Enterprise,Referral,BI Platform,0,6,18.91,385.96,128,2.8,2,32,3.69,10921.0,1
+ORD-10454,2024-05-17,North America,Consumer,Social,BI Platform,1,8,7.06,342.66,91,1.5,2,8,2.87,6476.56,1
+ORD-11531,2024-05-18,North America,SMB,Organic,AI Insights,1,11,9.64,180.3,52,5.7,0,25,3.08,15696.75,1
+ORD-11321,2024-05-18,Europe,SMB,Organic,Data Prep,1,8,7.1,213.44,66,5.3,1,26,3.84,7546.93,1
+ORD-10391,2024-05-19,North America,SMB,Paid Search,AI Insights,1,12,10.4,641.13,165,6.8,3,28,2.45,16947.39,1
+ORD-11168,2024-05-19,Asia-Pacific,SMB,Organic,AI Insights,1,4,8.54,118.27,43,5.6,2,19,2.88,5797.13,0
+ORD-10232,2024-05-20,Latin America,SMB,Paid Search,Data Prep,0,11,14.73,673.43,192,3.1,1,15,3.36,9284.38,1
+ORD-10861,2024-05-20,Asia-Pacific,SMB,Paid Search,BI Platform,1,7,12.79,1069.48,256,1.7,2,5,2.87,8008.49,1
+ORD-10167,2024-05-20,Asia-Pacific,Consumer,Paid Search,BI Platform,0,2,13.18,614.46,175,6.3,2,20,2.55,1328.81,0
+ORD-11644,2024-05-21,North America,Consumer,Paid Search,Training Services,0,4,15.59,655.39,165,3.9,2,25,3.05,1565.58,0
+ORD-10927,2024-05-21,Asia-Pacific,Enterprise,Email,AI Insights,0,13,20.59,556.6,131,3.7,3,35,2.98,26336.23,1
+ORD-11323,2024-05-22,Asia-Pacific,SMB,Social,BI Platform,0,1,9.48,657.13,175,3.0,2,31,3.72,1101.78,1
+ORD-10199,2024-05-22,Europe,SMB,Paid Search,Data Prep,0,9,1.64,418.53,96,5.2,2,24,3.03,9387.18,0
+ORD-10403,2024-05-22,North America,Enterprise,Paid Search,AI Insights,1,4,12.05,837.33,205,1.6,1,32,3.52,9794.39,1
+ORD-10083,2024-05-22,North America,Consumer,Referral,Data Prep,1,4,9.79,391.3,159,4.4,2,30,2.84,2459.41,0
+ORD-10849,2024-05-23,Latin America,Consumer,Organic,Data Prep,1,6,9.12,185.42,65,3.7,1,10,3.29,3294.91,0
+ORD-11655,2024-05-24,Europe,Consumer,Social,Data Prep,0,10,10.91,531.46,147,2.3,1,1,3.2,5763.2,0
+ORD-10317,2024-05-24,Asia-Pacific,Enterprise,Referral,Training Services,1,4,22.66,283.6,101,3.9,1,26,3.77,4082.99,1
+ORD-11461,2024-05-25,Africa,SMB,Organic,Training Services,0,4,20.02,270.52,89,6.8,2,5,2.87,2091.33,0
+ORD-10107,2024-05-25,North America,Enterprise,Email,Data Prep,0,8,4.64,303.88,78,6.1,2,30,2.92,12630.63,1
+ORD-11754,2024-05-25,Europe,SMB,Social,AI Insights,0,11,11.76,300.49,75,3.4,0,26,3.38,14979.56,1
+ORD-11574,2024-05-25,North America,SMB,Organic,AI Insights,0,9,10.41,233.58,101,6.5,2,2,3.16,12647.43,1
+ORD-10608,2024-05-25,Asia-Pacific,SMB,Paid Search,AI Insights,1,13,17.56,509.0,139,3.4,0,20,3.18,17111.15,1
+ORD-10251,2024-05-25,Asia-Pacific,Enterprise,Paid Search,Data Prep,1,5,1.54,1216.14,278,4.7,1,23,3.47,7812.34,1
+ORD-10581,2024-05-27,Africa,Enterprise,Organic,Data Prep,0,13,9.9,287.58,81,5.1,1,26,2.97,19369.32,1
+ORD-11327,2024-05-28,Africa,Enterprise,Referral,BI Platform,0,7,0.0,587.03,161,3.9,2,22,3.01,15756.01,1
+ORD-10782,2024-05-29,Europe,Enterprise,Organic,AI Insights,1,9,9.76,351.71,96,5.7,2,47,2.7,20817.0,1
+ORD-10532,2024-05-29,Europe,Consumer,Paid Search,BI Platform,1,9,17.86,822.1,180,6.9,3,16,3.05,6107.3,0
+ORD-10275,2024-05-31,Europe,SMB,Paid Search,Training Services,1,7,2.32,963.43,216,6.5,3,27,2.88,5316.69,0
+ORD-11157,2024-05-31,North America,Enterprise,Social,BI Platform,0,3,18.31,618.99,178,3.9,2,39,3.44,5499.11,0
+ORD-10734,2024-05-31,North America,Consumer,Social,BI Platform,0,9,17.28,543.84,136,6.7,3,11,2.94,6375.46,1
+ORD-11102,2024-06-01,Asia-Pacific,Enterprise,Paid Search,AI Insights,1,11,0.0,559.41,134,4.8,2,50,3.53,28320.44,1
+ORD-10688,2024-06-01,Asia-Pacific,Enterprise,Social,Data Prep,1,7,11.15,532.89,167,1.9,2,48,3.63,10218.0,1
+ORD-10449,2024-06-01,Africa,SMB,Email,AI Insights,1,10,0.0,380.87,89,5.5,0,12,3.05,15475.42,1
+ORD-11095,2024-06-01,Europe,Enterprise,Email,BI Platform,0,9,5.29,247.33,60,4.0,0,9,3.51,18267.14,1
+ORD-11411,2024-06-04,Latin America,Consumer,Referral,BI Platform,0,3,8.57,200.2,80,6.8,3,16,3.03,2386.16,0
+ORD-11162,2024-06-04,Asia-Pacific,Enterprise,Social,BI Platform,0,3,1.99,550.26,142,3.9,2,23,3.0,6338.76,1
+ORD-10726,2024-06-05,North America,Consumer,Organic,BI Platform,0,1,7.51,325.48,107,3.9,1,1,2.52,887.23,1
+ORD-10422,2024-06-05,North America,SMB,Paid Search,AI Insights,0,4,7.35,965.54,231,5.2,2,18,2.99,5783.23,0
+ORD-11652,2024-06-07,North America,Enterprise,Paid Search,Data Prep,1,10,9.51,465.63,126,7.6,2,26,3.01,14958.27,1
+ORD-10196,2024-06-07,Africa,SMB,Email,Training Services,0,9,4.75,384.4,94,7.3,5,20,2.0,6434.5,1
+ORD-11537,2024-06-07,Asia-Pacific,Consumer,Organic,AI Insights,1,2,4.33,230.76,65,5.0,1,22,2.42,1984.04,0
+ORD-10417,2024-06-07,Asia-Pacific,Consumer,Paid Search,BI Platform,0,8,16.05,877.21,220,4.8,3,18,2.95,5976.14,0
+ORD-10723,2024-06-08,Latin America,SMB,Organic,Data Prep,1,4,20.4,337.87,88,5.8,1,1,3.05,2872.65,0
+ORD-11657,2024-06-08,Asia-Pacific,Consumer,Paid Search,BI Platform,0,13,12.03,733.78,188,4.4,1,29,3.72,9840.15,1
+ORD-10064,2024-06-08,Africa,SMB,Paid Search,BI Platform,1,10,12.45,944.62,231,6.9,1,20,3.69,11841.63,1
+ORD-11196,2024-06-09,North America,SMB,Organic,BI Platform,0,1,7.44,194.37,64,5.7,1,27,2.5,1295.45,0
+ORD-11391,2024-06-09,Asia-Pacific,Enterprise,Social,BI Platform,0,9,18.29,614.86,154,4.5,2,25,2.93,16198.56,1
+ORD-10940,2024-06-10,North America,Enterprise,Organic,Training Services,1,7,11.08,274.96,74,4.2,3,44,3.37,7346.98,0
+ORD-10277,2024-06-10,Europe,Enterprise,Social,AI Insights,0,2,15.27,462.04,127,3.5,2,19,3.52,4305.16,0
+ORD-10685,2024-06-11,Europe,SMB,Organic,AI Insights,1,9,7.06,237.79,80,4.3,2,18,2.81,13153.97,1
+ORD-10870,2024-06-12,Asia-Pacific,SMB,Social,Data Prep,0,10,15.71,630.45,173,5.4,1,1,3.22,8486.08,1
+ORD-10872,2024-06-13,Latin America,SMB,Email,AI Insights,1,10,13.8,280.83,95,4.1,2,23,3.2,13776.61,1
+ORD-10372,2024-06-13,Europe,SMB,Referral,BI Platform,1,6,16.27,373.71,101,7.9,3,13,2.81,6095.55,1
+ORD-10157,2024-06-13,Asia-Pacific,Enterprise,Paid Search,BI Platform,0,8,15.26,818.96,229,3.6,1,31,3.09,15194.38,0
+ORD-11246,2024-06-14,Africa,SMB,Organic,BI Platform,1,6,5.5,336.54,94,5.3,3,24,3.06,7643.63,0
+ORD-10426,2024-06-15,North America,Consumer,Email,AI Insights,0,3,25.43,360.75,95,3.7,1,30,2.93,2169.76,0
+ORD-11419,2024-06-15,Latin America,SMB,Paid Search,Training Services,1,5,22.06,794.03,193,6.5,2,14,3.03,2810.01,0
+ORD-10361,2024-06-15,North America,SMB,Organic,Training Services,1,5,4.92,180.87,59,6.9,2,24,3.57,3311.37,1
+ORD-10409,2024-06-16,Latin America,Enterprise,Referral,AI Insights,1,8,14.73,267.36,83,5.1,5,39,3.48,17593.77,1
+ORD-10938,2024-06-17,Latin America,Consumer,Organic,BI Platform,1,9,19.77,272.67,67,6.1,2,2,2.74,6435.03,0
+ORD-11627,2024-06-18,North America,Consumer,Organic,BI Platform,0,5,0.0,254.83,80,4.9,2,20,3.4,4353.44,0
+ORD-10178,2024-06-19,Latin America,Consumer,Email,Training Services,1,12,10.82,333.76,73,3.6,5,13,3.22,5085.72,0
+ORD-11283,2024-06-20,Africa,Consumer,Paid Search,Training Services,0,4,17.26,513.9,130,4.7,1,9,2.92,1422.01,0
+ORD-10625,2024-06-20,Europe,Consumer,Social,Training Services,0,1,16.39,533.34,135,7.9,3,26,2.59,761.25,0
+ORD-10882,2024-06-20,Latin America,Enterprise,Email,Data Prep,1,10,3.82,266.57,103,4.4,2,22,2.8,16115.21,1
+ORD-10085,2024-06-21,North America,SMB,Organic,Training Services,1,10,8.14,304.99,102,6.2,1,7,2.82,7107.39,0
+ORD-10719,2024-06-22,Latin America,Enterprise,Paid Search,BI Platform,0,12,16.6,506.28,110,6.7,2,18,2.58,21693.91,1
+ORD-10589,2024-06-22,North America,Enterprise,Referral,Data Prep,1,12,10.53,392.07,126,1.6,2,19,3.66,17656.96,1
+ORD-11436,2024-06-22,North America,Consumer,Social,BI Platform,1,11,10.73,518.68,136,4.6,1,5,4.11,8669.85,1
+ORD-11054,2024-06-23,North America,Consumer,Paid Search,AI Insights,0,5,10.75,826.91,201,2.5,0,7,3.46,4693.95,0
+ORD-11201,2024-06-24,Africa,SMB,Organic,BI Platform,0,3,3.8,257.25,81,3.9,0,21,3.21,3983.19,1
+ORD-10499,2024-06-24,Europe,Consumer,Social,BI Platform,0,7,16.46,356.12,92,3.2,1,40,3.41,4834.42,0
+ORD-10512,2024-06-24,North America,SMB,Email,Data Prep,1,7,18.14,332.65,95,5.5,2,30,3.43,5970.91,0
+ORD-11406,2024-06-25,Latin America,Enterprise,Email,Data Prep,1,6,5.88,223.96,80,4.9,3,29,2.46,9096.97,1
+ORD-11489,2024-06-25,Europe,SMB,Paid Search,AI Insights,1,8,12.79,599.61,168,3.1,2,14,3.24,10500.72,0
+ORD-10492,2024-06-26,Asia-Pacific,SMB,Social,Data Prep,0,10,5.14,454.78,112,4.6,3,12,2.18,9432.16,1
+ORD-11209,2024-06-26,Europe,Consumer,Referral,BI Platform,1,3,6.76,219.93,61,4.2,2,22,3.13,2409.93,0
+ORD-11466,2024-06-26,Europe,Enterprise,Referral,Data Prep,1,11,10.44,367.38,103,6.2,2,34,3.09,16367.98,1
+ORD-10038,2024-06-26,North America,Consumer,Email,Training Services,1,3,11.14,135.96,59,5.8,1,24,3.54,1214.47,1
+ORD-10622,2024-06-26,Latin America,Consumer,Paid Search,BI Platform,1,10,10.83,559.97,147,4.5,1,23,3.03,7713.15,0
+ORD-11363,2024-06-28,North America,Consumer,Paid Search,AI Insights,0,1,11.77,931.63,211,4.7,0,24,2.72,1063.36,0
+ORD-11567,2024-06-28,North America,SMB,Email,BI Platform,0,13,18.81,246.66,92,6.4,2,25,2.42,14074.43,1
+ORD-11355,2024-06-28,North America,SMB,Organic,BI Platform,0,11,12.25,247.5,64,5.3,0,12,2.77,12733.2,1
+ORD-10072,2024-06-29,Asia-Pacific,Consumer,Paid Search,Training Services,0,13,16.58,379.2,106,4.6,3,19,3.37,5468.71,0
+ORD-11067,2024-06-30,Asia-Pacific,SMB,Paid Search,AI Insights,0,4,4.99,707.05,165,4.9,2,14,2.8,6550.71,0
+ORD-11798,2024-07-01,Africa,Consumer,Email,AI Insights,0,3,15.25,325.75,82,5.8,3,17,3.35,2522.99,0
+ORD-10769,2024-07-02,Africa,Consumer,Paid Search,AI Insights,1,8,10.81,647.32,168,5.1,0,40,3.75,7268.37,0
+ORD-10307,2024-07-03,Africa,Consumer,Social,Training Services,0,8,5.97,560.37,180,5.1,2,19,2.19,4011.98,1
+ORD-10078,2024-07-03,Africa,SMB,Paid Search,AI Insights,1,5,14.15,1098.68,276,6.5,4,12,3.65,6694.8,1
+ORD-11629,2024-07-03,Europe,Consumer,Organic,Training Services,0,1,21.66,133.71,47,2.5,0,29,3.12,196.11,1
+ORD-11750,2024-07-04,Asia-Pacific,Consumer,Social,AI Insights,1,2,9.21,379.38,115,4.9,2,23,3.0,1565.51,0
+ORD-10484,2024-07-05,North America,Enterprise,Referral,Data Prep,1,12,9.84,298.96,87,2.8,0,16,3.68,18221.55,1
+ORD-11759,2024-07-05,Latin America,SMB,Email,BI Platform,0,13,13.63,200.25,53,3.5,3,30,3.83,14781.62,0
+ORD-11230,2024-07-06,North America,Consumer,Referral,AI Insights,1,8,9.68,304.93,113,4.2,2,28,3.51,7672.74,0
+ORD-11300,2024-07-07,North America,Consumer,Referral,BI Platform,1,4,6.34,291.5,80,4.6,3,16,3.19,3357.39,1
+ORD-10003,2024-07-07,Asia-Pacific,SMB,Organic,BI Platform,1,5,0.0,227.87,81,4.9,0,19,3.37,6422.35,1
+ORD-10384,2024-07-07,Europe,SMB,Paid Search,BI Platform,0,2,10.85,453.38,119,4.3,2,10,3.2,2269.35,0
+ORD-10879,2024-07-08,Africa,SMB,Social,BI Platform,0,5,14.55,551.4,152,9.7,2,27,2.3,6084.32,0
+ORD-11691,2024-07-08,Latin America,Enterprise,Paid Search,AI Insights,0,3,9.34,613.93,149,8.6,1,35,2.73,6723.71,1
+ORD-11696,2024-07-08,North America,Consumer,Social,Data Prep,0,4,17.02,446.88,117,5.5,1,31,3.33,2334.39,0
+ORD-11534,2024-07-09,North America,SMB,Social,AI Insights,1,8,11.4,422.38,137,5.4,3,26,3.21,10869.38,0
+ORD-10706,2024-07-10,Asia-Pacific,Consumer,Referral,Training Services,0,9,8.99,406.02,100,4.5,0,11,2.67,3582.34,0
+ORD-10126,2024-07-10,Europe,SMB,Social,BI Platform,1,3,15.25,402.64,94,5.8,4,26,2.48,3609.96,1
+ORD-10435,2024-07-11,North America,Consumer,Paid Search,BI Platform,1,12,11.81,883.74,225,3.0,1,17,2.91,9352.21,1
+ORD-11717,2024-07-12,Africa,Enterprise,Social,AI Insights,1,10,14.83,283.12,81,4.0,2,37,2.94,22186.86,1
+ORD-11704,2024-07-12,Europe,Consumer,Organic,BI Platform,0,13,4.04,130.93,59,2.3,1,32,3.4,10868.55,1
+ORD-10537,2024-07-12,North America,SMB,Social,Data Prep,0,11,13.58,455.22,128,3.7,0,32,3.16,10049.63,1
+ORD-10086,2024-07-13,Asia-Pacific,Enterprise,Paid Search,Training Services,1,9,27.94,341.78,104,4.0,2,33,2.83,8173.86,1
+ORD-11775,2024-07-14,Africa,SMB,Email,BI Platform,1,3,11.46,203.14,50,4.1,1,38,2.64,3567.13,1
+ORD-10047,2024-07-15,North America,SMB,Paid Search,Data Prep,0,2,13.91,845.52,216,3.7,0,18,3.02,1897.09,0
+ORD-11390,2024-07-15,Latin America,Enterprise,Organic,Data Prep,1,11,11.98,268.07,87,4.7,3,35,2.85,15678.33,1
+ORD-10891,2024-07-15,Latin America,SMB,Social,Training Services,0,4,18.95,441.76,115,6.4,2,22,3.23,2302.45,0
+ORD-10062,2024-07-15,Africa,Consumer,Social,BI Platform,0,2,7.08,516.52,139,4.3,3,23,2.72,2032.09,1
+ORD-10342,2024-07-16,Asia-Pacific,Consumer,Organic,AI Insights,0,1,19.85,197.64,69,6.3,1,8,3.27,1100.86,0
+ORD-11173,2024-07-16,Asia-Pacific,Consumer,Paid Search,AI Insights,0,10,7.9,473.85,124,5.0,0,19,2.86,9322.84,1
+ORD-10233,2024-07-16,Africa,SMB,Paid Search,BI Platform,0,12,21.06,417.14,118,3.2,1,31,3.25,12608.24,1
+ORD-10561,2024-07-16,North America,Enterprise,Paid Search,BI Platform,1,7,4.99,804.12,194,4.9,2,20,3.13,14443.62,0
+ORD-11727,2024-07-17,Asia-Pacific,Enterprise,Social,Data Prep,0,10,12.02,613.76,165,2.8,1,25,3.1,14505.91,1
+ORD-10531,2024-07-19,Asia-Pacific,SMB,Referral,BI Platform,0,1,5.34,451.88,137,3.0,2,31,3.28,1620.4,0
+ORD-10293,2024-07-19,North America,Enterprise,Referral,Training Services,1,5,12.31,318.45,98,3.6,5,33,2.9,4764.87,1
+ORD-10382,2024-07-22,Asia-Pacific,Consumer,Referral,Data Prep,0,3,8.1,167.35,60,4.2,2,30,3.38,1810.99,1
+ORD-11075,2024-07-23,Europe,Enterprise,Organic,BI Platform,1,6,13.16,288.04,100,3.9,2,15,3.43,11151.26,1
+ORD-11536,2024-07-23,Asia-Pacific,SMB,Organic,Training Services,1,11,5.14,256.5,69,3.9,3,9,2.75,7490.42,1
+ORD-11685,2024-07-24,North America,Consumer,Organic,AI Insights,0,11,7.76,152.2,70,3.2,0,14,3.19,10105.78,0
+ORD-10739,2024-07-25,Europe,SMB,Email,Data Prep,1,13,10.01,358.32,116,7.4,3,9,2.73,11787.86,1
+ORD-10525,2024-07-25,Europe,Consumer,Organic,BI Platform,0,1,13.29,257.71,88,6.5,1,14,2.36,732.8,0
+ORD-10748,2024-07-26,Asia-Pacific,SMB,Referral,Training Services,1,1,4.82,312.86,81,4.3,2,35,3.63,666.7,1
+ORD-10090,2024-07-27,North America,Enterprise,Organic,BI Platform,1,10,24.24,293.75,73,1.0,2,25,3.89,16369.75,1
+ORD-10874,2024-07-27,Asia-Pacific,SMB,Referral,BI Platform,0,11,11.61,391.77,107,4.6,5,25,3.15,12824.76,1
+ORD-11276,2024-07-27,North America,SMB,Organic,Data Prep,1,5,18.29,238.98,105,8.6,3,23,2.39,4201.41,0
+ORD-11601,2024-07-28,North America,Consumer,Organic,Training Services,0,8,10.92,211.76,58,5.3,6,38,2.81,3162.34,0
+ORD-11045,2024-07-28,Europe,SMB,Social,BI Platform,1,1,17.73,215.01,62,5.7,1,13,3.26,1270.47,0
+ORD-11709,2024-07-30,North America,SMB,Paid Search,BI Platform,0,13,23.67,917.99,239,7.0,1,11,2.92,13343.3,1
+ORD-11007,2024-07-30,Europe,Consumer,Organic,BI Platform,0,9,15.08,276.71,66,4.2,1,7,2.52,6420.14,1
+ORD-11663,2024-07-30,North America,SMB,Social,BI Platform,1,5,10.52,304.87,109,4.5,2,31,3.45,6020.67,0
+ORD-11354,2024-07-30,Asia-Pacific,Enterprise,Organic,Data Prep,0,1,15.44,174.58,52,2.2,2,33,3.28,1690.48,0
+ORD-10708,2024-08-01,Europe,SMB,Social,Data Prep,0,9,12.57,444.54,111,6.2,1,33,2.32,7976.65,1
+ORD-10585,2024-08-01,Africa,Consumer,Email,Data Prep,1,10,24.32,362.92,104,6.1,0,13,2.13,4633.29,0
+ORD-10026,2024-08-01,Europe,SMB,Social,Training Services,1,13,17.39,301.07,105,7.5,0,24,3.42,8135.44,0
+ORD-11035,2024-08-01,Asia-Pacific,SMB,Organic,Data Prep,0,11,11.57,238.86,85,4.1,4,22,2.46,9684.34,0
+ORD-10487,2024-08-01,North America,Consumer,Referral,BI Platform,1,3,5.05,379.18,101,3.9,2,17,3.65,2312.94,1
+ORD-11468,2024-08-02,Asia-Pacific,Consumer,Paid Search,AI Insights,1,4,17.26,411.42,95,2.1,2,14,3.42,3403.89,0
+ORD-10031,2024-08-03,Latin America,Consumer,Social,Data Prep,0,1,14.07,396.62,97,4.5,0,24,3.06,839.22,0
+ORD-11628,2024-08-03,North America,Consumer,Organic,AI Insights,0,3,10.95,236.54,88,6.2,3,21,2.69,2742.97,0
+ORD-11242,2024-08-05,Europe,Consumer,Paid Search,BI Platform,0,9,12.49,318.77,89,4.9,2,18,3.19,6471.11,0
+ORD-11431,2024-08-06,Africa,Enterprise,Social,AI Insights,0,13,6.73,424.7,123,4.0,4,40,2.59,31437.15,1
+ORD-11741,2024-08-06,North America,SMB,Organic,AI Insights,0,6,17.73,199.75,61,5.6,1,13,2.72,8004.64,0
+ORD-11730,2024-08-06,Latin America,Enterprise,Email,Data Prep,1,5,7.31,336.64,100,8.5,2,28,3.12,7691.42,0
+ORD-11403,2024-08-06,Europe,SMB,Organic,Data Prep,1,9,4.17,342.78,87,6.2,1,8,2.87,8712.21,0
+ORD-11789,2024-08-06,North America,SMB,Social,AI Insights,0,1,14.39,597.28,153,2.0,3,1,3.04,884.57,0
+ORD-11451,2024-08-07,Africa,SMB,Paid Search,Data Prep,1,3,4.52,627.17,159,7.1,1,19,2.73,2868.26,0
+ORD-11255,2024-08-07,Asia-Pacific,SMB,Social,Data Prep,0,2,18.65,437.51,110,5.6,3,21,2.96,1657.3,0
+ORD-11428,2024-08-08,Asia-Pacific,SMB,Referral,AI Insights,1,12,17.22,302.62,65,4.0,0,31,3.77,15548.89,1
+ORD-11171,2024-08-09,Asia-Pacific,SMB,Paid Search,Data Prep,0,13,8.87,1036.53,232,6.3,0,7,2.84,12317.68,1
+ORD-11554,2024-08-09,North America,SMB,Organic,AI Insights,0,7,14.43,215.55,59,5.3,0,32,2.88,9694.55,1
+ORD-11681,2024-08-09,Asia-Pacific,Consumer,Paid Search,Training Services,1,3,11.64,549.86,152,2.9,0,16,3.2,1048.92,1
+ORD-10904,2024-08-09,Latin America,Consumer,Organic,AI Insights,1,6,8.87,233.79,88,6.3,2,17,2.97,5185.72,1
+ORD-11313,2024-08-10,North America,SMB,Social,AI Insights,0,3,8.98,616.68,145,1.8,1,22,2.99,4044.72,0
+ORD-10556,2024-08-10,North America,SMB,Social,AI Insights,1,5,3.94,454.63,137,5.0,1,18,3.59,7772.51,0
+ORD-10692,2024-08-10,North America,Enterprise,Organic,AI Insights,1,7,12.9,256.95,80,2.8,1,16,3.35,15961.56,1
+ORD-11156,2024-08-10,North America,Enterprise,Paid Search,Training Services,1,9,14.57,574.61,146,2.3,1,42,3.77,8832.08,1
+ORD-10836,2024-08-10,Asia-Pacific,SMB,Social,Data Prep,0,3,2.84,447.35,131,8.1,1,10,2.34,3034.33,0
+ORD-10485,2024-08-11,Europe,Enterprise,Social,BI Platform,1,10,7.56,817.84,190,2.4,2,42,3.42,20255.64,1
+ORD-10175,2024-08-11,North America,Enterprise,Referral,BI Platform,1,2,6.06,358.52,101,3.8,1,18,2.99,4077.01,0
+ORD-10475,2024-08-12,Europe,Enterprise,Paid Search,Data Prep,1,5,11.42,693.12,194,3.9,4,5,3.54,7194.92,1
+ORD-11633,2024-08-14,Asia-Pacific,Enterprise,Paid Search,BI Platform,1,10,14.42,770.79,199,6.3,0,23,2.41,18420.03,1
+ORD-10822,2024-08-14,North America,Enterprise,Referral,AI Insights,0,1,13.91,345.63,102,5.1,1,31,2.97,2276.55,0
+ORD-10457,2024-08-15,Europe,Consumer,Social,Data Prep,0,8,8.91,232.14,69,3.2,2,1,3.47,5133.29,1
+ORD-10027,2024-08-15,North America,SMB,Email,AI Insights,0,8,7.63,297.5,95,6.2,1,33,2.56,11343.57,0
+ORD-11610,2024-08-16,North America,SMB,Paid Search,BI Platform,1,1,15.81,198.3,78,3.4,0,13,3.67,1377.99,0
+ORD-11122,2024-08-16,Asia-Pacific,Enterprise,Paid Search,BI Platform,0,10,14.37,987.34,252,3.4,2,31,2.82,18832.05,1
+ORD-10511,2024-08-17,Asia-Pacific,Enterprise,Social,BI Platform,1,8,10.93,219.49,49,3.6,3,31,2.98,16182.58,1
+ORD-10344,2024-08-17,Asia-Pacific,SMB,Organic,AI Insights,1,12,7.98,244.63,91,2.3,6,1,2.78,17188.98,1
+ORD-10276,2024-08-17,Europe,Consumer,Organic,BI Platform,1,1,14.51,182.18,70,2.7,2,35,3.65,444.76,0
+ORD-11794,2024-08-18,Latin America,Enterprise,Paid Search,AI Insights,1,11,8.82,729.44,220,5.1,2,28,3.44,26542.66,1
+ORD-11697,2024-08-19,Asia-Pacific,Consumer,Paid Search,BI Platform,1,8,12.65,647.47,162,7.7,3,40,2.5,5581.68,0
+ORD-11464,2024-08-19,Asia-Pacific,SMB,Social,Data Prep,0,11,16.45,606.15,155,5.2,0,5,2.93,9477.76,1
+ORD-11561,2024-08-20,Africa,SMB,Social,BI Platform,1,6,3.56,248.95,77,8.5,1,1,2.68,7751.73,1
+ORD-11422,2024-08-21,Europe,Consumer,Social,Data Prep,1,2,0.83,523.73,153,3.2,2,27,3.31,1205.45,0
+ORD-11158,2024-08-21,Europe,Enterprise,Organic,Training Services,0,7,8.01,399.62,107,4.5,4,17,2.85,7635.73,1
+ORD-10493,2024-08-21,Europe,SMB,Organic,Training Services,1,9,16.62,187.54,47,1.0,4,25,3.12,5820.12,0
+ORD-10788,2024-08-22,Asia-Pacific,SMB,Email,AI Insights,1,3,16.87,343.35,100,6.2,0,34,2.84,3856.07,1
+ORD-10183,2024-08-22,Europe,Enterprise,Organic,AI Insights,1,4,9.59,198.07,73,4.8,2,33,3.76,9542.74,1
+ORD-11127,2024-08-23,Asia-Pacific,SMB,Paid Search,BI Platform,0,4,19.06,626.94,187,7.0,0,7,2.83,4417.52,0
+ORD-11298,2024-08-24,Asia-Pacific,Enterprise,Social,AI Insights,1,1,9.2,490.63,121,3.4,2,43,3.78,2275.85,0
+ORD-10991,2024-08-24,Asia-Pacific,Enterprise,Referral,AI Insights,1,8,19.8,347.18,95,4.3,2,32,3.63,16533.7,1
+ORD-10887,2024-08-24,North America,SMB,Organic,Training Services,0,10,14.1,293.51,84,8.8,0,28,2.41,6341.73,1
+ORD-11651,2024-08-26,North America,SMB,Organic,BI Platform,0,7,11.15,215.25,64,5.5,1,21,2.92,8311.61,1
+ORD-11312,2024-08-26,Africa,Consumer,Paid Search,BI Platform,0,5,12.9,945.14,225,6.4,1,38,2.62,3593.67,0
+ORD-10063,2024-08-26,Asia-Pacific,SMB,Email,AI Insights,1,3,21.55,135.8,61,5.3,1,16,2.83,3519.71,0
+ORD-11433,2024-08-27,North America,Enterprise,Referral,Training Services,0,12,13.83,375.18,87,4.1,1,28,3.52,12267.62,1
+ORD-10560,2024-08-27,North America,Consumer,Referral,BI Platform,0,7,7.27,386.94,89,3.1,1,36,3.36,5619.8,1
+ORD-11380,2024-08-27,Europe,Consumer,Social,Data Prep,0,2,11.74,376.49,98,7.5,2,14,2.62,1255.35,0
+ORD-11724,2024-08-27,Europe,SMB,Organic,BI Platform,1,3,16.39,119.55,51,4.9,3,22,3.13,3249.71,0
+ORD-10994,2024-08-27,Latin America,Consumer,Organic,AI Insights,0,9,24.66,206.12,79,5.5,2,14,2.91,6807.06,1
+ORD-11348,2024-08-28,Europe,Consumer,Email,Data Prep,0,6,6.45,403.02,116,6.8,4,15,3.36,3774.27,1
+ORD-10809,2024-08-28,Latin America,SMB,Organic,Training Services,1,12,19.42,106.36,46,4.6,2,22,3.26,6981.33,0
+ORD-10124,2024-08-28,North America,Enterprise,Email,BI Platform,1,13,15.16,264.84,73,2.6,3,30,4.02,23973.51,1
+ORD-10971,2024-08-28,North America,Consumer,Social,BI Platform,0,11,3.9,519.95,136,4.3,1,34,2.7,9197.05,1
+ORD-10979,2024-08-28,North America,Enterprise,Organic,Data Prep,0,5,22.77,301.67,86,4.3,0,50,3.07,6028.06,1
+ORD-10222,2024-08-29,Asia-Pacific,Enterprise,Referral,AI Insights,1,8,17.16,336.05,80,5.6,0,46,2.52,17132.13,1
+ORD-10478,2024-08-30,Africa,Consumer,Organic,AI Insights,0,6,10.72,166.79,54,6.3,2,17,3.04,5222.85,0
+ORD-10311,2024-08-30,Europe,SMB,Paid Search,AI Insights,1,5,5.4,898.43,240,5.2,4,25,2.49,7404.72,1
+ORD-11739,2024-09-02,Asia-Pacific,SMB,Paid Search,BI Platform,0,13,5.22,894.02,234,3.2,2,11,3.33,16404.93,1
+ORD-10754,2024-09-02,Asia-Pacific,SMB,Social,Data Prep,1,9,9.79,522.59,145,5.5,2,21,2.59,8387.86,1
+ORD-10430,2024-09-04,Latin America,SMB,Referral,AI Insights,1,5,19.0,239.45,70,5.6,1,10,3.01,6846.63,1
+ORD-10545,2024-09-04,Europe,Enterprise,Paid Search,BI Platform,0,5,8.94,641.17,166,6.4,1,28,2.4,10060.98,1
+ORD-11028,2024-09-04,Asia-Pacific,Consumer,Organic,Data Prep,1,3,21.68,381.37,120,1.4,0,12,3.8,1685.03,0
+ORD-10267,2024-09-05,North America,Consumer,Paid Search,Training Services,1,9,11.39,277.48,77,6.2,0,8,2.92,3723.47,1
+ORD-11611,2024-09-06,Asia-Pacific,Enterprise,Paid Search,Training Services,0,10,12.61,394.1,84,4.4,5,39,2.16,9972.01,0
+ORD-11395,2024-09-07,North America,SMB,Organic,AI Insights,0,1,6.34,241.29,70,9.2,2,17,1.87,1488.15,0
+ORD-10632,2024-09-07,North America,SMB,Email,BI Platform,1,1,19.26,287.07,83,6.3,1,28,2.52,559.63,0
+ORD-10957,2024-09-07,Europe,SMB,Email,Training Services,0,12,5.13,88.58,74,2.7,4,8,2.87,7969.99,1
+ORD-10943,2024-09-07,Europe,Consumer,Referral,Data Prep,0,3,20.82,175.06,46,6.2,2,38,2.79,1708.53,0
+ORD-11687,2024-09-08,Europe,Consumer,Referral,BI Platform,0,6,11.82,251.97,77,4.5,0,17,3.08,4485.27,1
+ORD-11597,2024-09-09,North America,Enterprise,Paid Search,Data Prep,1,4,22.95,175.01,61,4.9,3,54,3.17,4854.95,0
+ORD-11360,2024-09-10,Asia-Pacific,Consumer,Organic,BI Platform,0,2,0.0,214.77,93,5.0,1,9,2.67,1315.33,0
+ORD-11172,2024-09-11,North America,Enterprise,Organic,AI Insights,1,6,9.04,283.09,71,2.5,2,13,3.04,13907.93,0
+ORD-10964,2024-09-11,Latin America,Enterprise,Organic,Training Services,1,8,20.68,202.62,61,4.9,0,27,3.67,7359.15,1
+ORD-11602,2024-09-12,Asia-Pacific,SMB,Organic,AI Insights,0,1,11.8,172.57,39,6.4,5,16,2.08,1107.25,0
+ORD-10008,2024-09-14,North America,SMB,Organic,BI Platform,1,12,5.41,298.66,87,6.9,1,23,3.04,14915.61,0
+ORD-10541,2024-09-14,Africa,Enterprise,Referral,AI Insights,0,3,16.37,328.37,101,6.6,2,22,2.82,6496.29,0
+ORD-10628,2024-09-14,Africa,SMB,Referral,Training Services,1,7,12.6,349.43,98,4.1,1,12,3.69,4364.5,0
+ORD-10054,2024-09-15,Asia-Pacific,Consumer,Paid Search,Training Services,0,4,0.0,924.53,243,7.1,2,18,2.72,2052.16,0
+ORD-10306,2024-09-16,Europe,Consumer,Email,Training Services,0,10,15.55,327.63,99,1.4,2,20,3.11,3788.77,0
+ORD-10133,2024-09-16,Europe,Consumer,Referral,Data Prep,1,5,21.85,389.66,110,2.6,1,25,4.16,2701.46,1
+ORD-10985,2024-09-17,Latin America,SMB,Email,Training Services,1,6,16.32,242.56,68,6.1,0,21,2.9,4097.05,1
+ORD-10158,2024-09-18,Asia-Pacific,Consumer,Social,AI Insights,1,7,13.97,546.1,127,4.3,1,27,2.74,6215.89,1
+ORD-11547,2024-09-19,Asia-Pacific,SMB,Referral,AI Insights,1,1,19.5,444.48,117,4.3,0,18,3.68,922.52,0
+ORD-11077,2024-09-19,Europe,SMB,Organic,Data Prep,1,2,13.24,134.66,68,1.2,1,29,3.52,1688.38,1
+ORD-10452,2024-09-20,Asia-Pacific,SMB,Referral,BI Platform,0,9,24.5,325.0,129,4.0,2,23,2.95,9097.16,1
+ORD-10410,2024-09-20,Asia-Pacific,Consumer,Paid Search,Data Prep,0,11,14.88,882.11,213,2.8,2,23,3.19,6069.76,1
+ORD-10230,2024-09-20,North America,Enterprise,Paid Search,Data Prep,0,8,5.7,704.67,188,4.4,1,23,2.84,12568.11,1
+ORD-10967,2024-09-21,North America,SMB,Organic,BI Platform,0,12,15.3,302.76,99,5.2,2,9,2.95,13238.23,1
+ORD-11235,2024-09-21,North America,Consumer,Social,BI Platform,1,9,17.78,762.19,207,6.9,3,1,2.57,6114.32,0
+ORD-11442,2024-09-23,North America,Consumer,Paid Search,AI Insights,1,9,10.33,427.24,99,6.9,0,26,3.32,7751.99,0
+ORD-11555,2024-09-24,Asia-Pacific,SMB,Organic,Data Prep,1,13,13.57,271.07,90,4.3,2,11,3.42,11697.31,1
+ORD-10744,2024-09-25,Europe,SMB,Email,AI Insights,0,8,11.4,292.42,95,7.0,3,11,2.11,11248.59,0
+ORD-10995,2024-09-25,Europe,SMB,Social,AI Insights,0,11,2.84,335.39,97,3.5,1,27,3.24,16739.28,1
+ORD-10639,2024-09-25,Asia-Pacific,Consumer,Email,Data Prep,1,1,7.37,235.2,87,2.5,3,1,2.91,537.87,0
+ORD-10508,2024-09-25,Europe,SMB,Social,BI Platform,0,10,15.93,502.33,120,4.5,4,17,3.0,10764.35,1
+ORD-11163,2024-09-28,North America,SMB,Referral,Training Services,0,4,6.56,156.47,54,5.3,2,36,2.82,3023.67,0
+ORD-11492,2024-09-29,Asia-Pacific,SMB,Paid Search,BI Platform,0,10,7.66,631.86,160,2.8,2,3,3.47,12519.21,1
+ORD-10448,2024-09-29,North America,SMB,Paid Search,BI Platform,1,2,7.46,757.84,197,4.9,0,2,2.89,2269.77,0
+ORD-11445,2024-09-30,Africa,SMB,Social,BI Platform,0,11,14.49,603.78,151,5.9,1,26,2.95,12251.46,1
+ORD-11306,2024-10-01,Africa,SMB,Social,BI Platform,0,12,17.18,348.79,93,4.4,2,30,3.19,13284.47,1
+ORD-11764,2024-10-01,North America,Consumer,Social,Training Services,0,5,5.23,400.93,114,7.0,1,22,2.63,2013.58,1
+ORD-10733,2024-10-01,Europe,Enterprise,Paid Search,BI Platform,0,1,7.56,619.93,166,3.0,3,28,3.16,2656.65,1
+ORD-10584,2024-10-01,Latin America,Enterprise,Social,AI Insights,0,4,13.65,536.13,144,5.3,1,23,3.04,8798.97,1
+ORD-11244,2024-10-02,Europe,Consumer,Paid Search,AI Insights,0,13,12.57,886.55,212,6.0,2,22,2.28,11457.65,1
+ORD-11664,2024-10-02,Latin America,Consumer,Paid Search,Data Prep,1,2,17.54,579.59,163,6.4,4,6,2.97,910.08,0
+ORD-10421,2024-10-03,North America,SMB,Organic,Training Services,1,10,13.43,301.17,86,7.5,2,1,2.27,6307.69,0
+ORD-10341,2024-10-03,Latin America,SMB,Organic,AI Insights,1,4,5.18,119.62,31,5.9,5,1,2.38,6436.94,0
+ORD-10598,2024-10-04,Latin America,Enterprise,Organic,Training Services,1,7,5.24,226.23,73,5.0,1,24,3.86,7911.23,0
+ORD-10396,2024-10-04,Asia-Pacific,Enterprise,Organic,Data Prep,1,8,15.4,236.81,103,4.4,1,6,3.49,11407.52,0
+ORD-10246,2024-10-06,Africa,SMB,Email,AI Insights,0,13,7.59,360.82,104,5.3,0,15,2.24,18993.19,1
+ORD-10659,2024-10-07,Europe,SMB,Paid Search,Training Services,1,3,6.63,1057.18,249,6.5,2,35,2.31,1841.93,1
+ORD-11009,2024-10-08,Europe,Enterprise,Social,BI Platform,1,6,11.05,483.0,139,3.8,2,43,3.61,11437.21,1
+ORD-10645,2024-10-09,Asia-Pacific,SMB,Paid Search,Data Prep,0,7,13.48,340.96,89,2.9,0,22,3.44,6245.53,0
+ORD-11361,2024-10-09,Europe,Consumer,Organic,AI Insights,0,4,11.65,182.83,67,5.6,1,38,2.87,3571.89,0
+ORD-10666,2024-10-10,Asia-Pacific,Consumer,Paid Search,Data Prep,1,10,0.19,434.42,118,6.0,3,13,2.86,6457.54,0
+ORD-10176,2024-10-11,Europe,SMB,Email,Training Services,1,5,19.34,240.37,60,1.0,3,18,3.32,2864.54,1
+ORD-11144,2024-10-11,Europe,SMB,Organic,BI Platform,1,11,4.22,326.98,94,1.4,3,12,3.58,13776.07,1
+ORD-11499,2024-10-11,Asia-Pacific,Enterprise,Social,Training Services,1,12,1.16,502.47,146,3.5,0,29,4.29,14296.65,1
+ORD-11594,2024-10-13,Asia-Pacific,Consumer,Social,AI Insights,0,7,0.0,567.42,150,6.5,0,31,2.71,7265.4,0
+ORD-10408,2024-10-13,North America,Enterprise,Organic,BI Platform,0,3,8.36,189.37,67,5.3,3,39,3.09,6015.36,1
+ORD-10273,2024-10-13,Africa,Consumer,Organic,AI Insights,0,9,23.02,177.17,77,5.6,1,18,2.56,6581.98,1
+ORD-11044,2024-10-13,North America,Enterprise,Paid Search,BI Platform,1,4,19.79,645.07,157,3.3,3,48,3.01,7443.53,1
+ORD-10115,2024-10-15,Asia-Pacific,Enterprise,Social,Training Services,1,12,3.21,287.58,85,4.9,1,14,3.01,14034.5,1
+ORD-10204,2024-10-16,North America,Enterprise,Organic,AI Insights,1,2,11.34,224.1,71,3.5,0,28,3.53,4391.06,0
+ORD-11214,2024-10-16,North America,SMB,Paid Search,Training Services,0,9,14.39,863.6,191,5.3,2,17,3.34,5419.4,1
+ORD-11490,2024-10-17,North America,SMB,Paid Search,AI Insights,1,2,27.41,704.08,171,4.3,2,40,2.73,2252.95,0
+ORD-10170,2024-10-17,North America,SMB,Social,BI Platform,1,3,11.64,324.4,95,4.1,3,19,2.6,3336.46,0
+ORD-10440,2024-10-18,Asia-Pacific,SMB,Paid Search,Data Prep,1,2,2.38,673.93,190,6.0,4,9,3.21,1843.61,0
+ORD-10614,2024-10-18,North America,SMB,Referral,BI Platform,0,9,8.77,332.61,101,7.4,0,20,2.83,11145.35,1
+ORD-11538,2024-10-19,Asia-Pacific,SMB,Organic,BI Platform,1,6,19.84,218.81,61,4.3,1,1,3.59,6361.12,0
+ORD-11581,2024-10-19,Europe,Consumer,Paid Search,Training Services,1,8,6.25,824.91,215,5.8,2,22,3.2,3816.38,0
+ORD-10257,2024-10-19,North America,SMB,Paid Search,AI Insights,1,4,16.24,933.29,218,5.7,1,26,3.35,5275.8,1
+ORD-11129,2024-10-20,Latin America,SMB,Paid Search,BI Platform,1,9,22.58,666.4,165,8.0,2,29,2.92,9215.86,0
+ORD-10241,2024-10-20,Asia-Pacific,Consumer,Email,AI Insights,0,1,10.54,261.77,61,2.9,3,15,2.63,676.53,0
+ORD-10198,2024-10-20,North America,Consumer,Paid Search,AI Insights,0,6,11.71,694.21,183,3.3,5,36,2.74,5381.12,1
+ORD-10229,2024-10-21,North America,SMB,Referral,BI Platform,0,5,15.9,353.37,130,5.3,1,14,3.12,5449.39,1
+ORD-11575,2024-10-21,North America,SMB,Organic,BI Platform,0,13,8.33,223.85,69,1.4,2,6,2.64,15727.27,1
+ORD-11504,2024-10-23,Asia-Pacific,Consumer,Social,Data Prep,0,4,5.77,501.59,136,5.4,2,16,2.64,2625.43,1
+ORD-10884,2024-10-23,North America,SMB,Social,Training Services,0,1,2.6,228.56,51,4.7,0,2,2.79,734.71,0
+ORD-10094,2024-10-23,Europe,SMB,Email,Training Services,1,1,14.0,293.1,88,5.0,2,20,3.2,180.0,0
+ORD-11429,2024-10-24,Europe,SMB,Organic,AI Insights,0,12,0.38,371.88,103,4.5,2,39,2.83,18781.0,1
+ORD-11165,2024-10-25,Asia-Pacific,SMB,Paid Search,AI Insights,1,7,0.0,446.14,152,1.2,3,20,3.22,11004.57,1
+ORD-11132,2024-10-25,North America,SMB,Paid Search,AI Insights,1,11,6.05,800.29,176,6.7,2,19,2.93,16167.85,1
+ORD-11740,2024-10-26,North America,Consumer,Paid Search,Data Prep,1,1,4.27,858.12,215,4.8,2,8,3.31,224.11,0
+ORD-10859,2024-10-26,Europe,Enterprise,Social,BI Platform,0,11,13.64,388.16,115,6.0,0,40,3.27,21011.27,1
+ORD-10112,2024-10-26,Europe,Consumer,Social,Data Prep,0,5,21.36,425.91,111,4.1,3,16,2.67,2597.11,0
+ORD-11050,2024-10-26,Asia-Pacific,SMB,Social,BI Platform,0,13,0.0,551.96,140,6.2,2,25,3.44,16808.91,1
+ORD-10193,2024-10-27,Asia-Pacific,Enterprise,Organic,BI Platform,0,9,22.67,212.46,66,2.2,1,22,3.44,15292.98,1
+ORD-10814,2024-10-29,North America,SMB,Paid Search,BI Platform,0,2,3.01,745.05,183,3.9,1,21,2.4,2687.34,0
+ORD-11589,2024-10-30,North America,SMB,Referral,BI Platform,0,1,16.16,357.66,108,5.4,0,13,2.99,1108.32,0
+ORD-10610,2024-10-30,Africa,SMB,Email,AI Insights,1,9,0.09,399.19,90,8.4,0,22,2.65,14210.01,1
+ORD-10617,2024-11-01,Europe,SMB,Organic,Training Services,1,9,9.35,335.69,103,5.2,2,38,3.03,5953.3,1
+ORD-11154,2024-11-01,Africa,SMB,Social,BI Platform,1,6,17.35,489.09,149,5.8,2,9,2.77,6533.96,0
+ORD-11673,2024-11-01,North America,SMB,Social,Data Prep,0,6,20.01,659.7,157,4.7,3,13,3.29,5150.51,0
+ORD-11315,2024-11-02,Asia-Pacific,SMB,Email,Training Services,0,4,11.8,296.23,86,2.3,1,35,2.98,2842.66,1
+ORD-10297,2024-11-05,Asia-Pacific,SMB,Paid Search,Training Services,0,4,7.08,655.8,164,7.8,2,17,2.09,2792.02,0
+ORD-10427,2024-11-05,Asia-Pacific,Enterprise,Email,BI Platform,1,8,21.8,197.86,60,2.7,1,22,3.26,13646.11,1
+ORD-10019,2024-11-07,Africa,SMB,Social,Data Prep,0,9,2.41,229.87,86,3.7,1,25,3.48,8941.03,0
+ORD-11284,2024-11-07,Latin America,Consumer,Social,BI Platform,0,10,8.74,546.82,138,3.3,0,1,3.32,7897.79,1
+ORD-11407,2024-11-07,North America,Enterprise,Email,Training Services,0,9,10.56,221.96,64,6.7,2,35,3.12,9187.34,0
+ORD-10139,2024-11-07,North America,Enterprise,Paid Search,BI Platform,0,5,14.19,866.41,220,4.7,2,35,3.01,9333.99,1
+ORD-11562,2024-11-08,Latin America,SMB,Organic,AI Insights,0,2,7.49,87.6,28,2.2,4,24,3.0,2552.85,1
+ORD-10912,2024-11-08,Latin America,Enterprise,Social,Training Services,1,3,10.97,666.21,170,7.9,1,25,3.27,3108.0,1
+ORD-10736,2024-11-09,North America,Consumer,Organic,Training Services,1,2,8.5,127.78,50,6.7,1,25,2.32,702.59,0
+ORD-11559,2024-11-09,Asia-Pacific,SMB,Paid Search,Training Services,0,6,23.03,882.87,215,2.7,3,8,2.42,3490.83,0
+ORD-10046,2024-11-10,Europe,SMB,Paid Search,Training Services,0,11,11.87,861.54,210,3.2,4,9,2.58,7069.69,0
+ORD-11335,2024-11-10,Asia-Pacific,Consumer,Organic,Training Services,0,3,15.68,274.48,89,6.0,0,14,3.0,925.6,1
+ORD-11378,2024-11-11,Africa,Enterprise,Email,Data Prep,1,7,20.47,317.54,98,6.5,2,19,2.8,9504.06,1
+ORD-10681,2024-11-11,North America,Enterprise,Paid Search,BI Platform,1,13,7.71,729.92,172,6.2,3,36,3.11,25928.63,1
+ORD-11030,2024-11-11,Africa,Enterprise,Paid Search,Data Prep,1,10,2.15,744.58,181,5.9,2,40,3.21,16479.14,1
+ORD-11585,2024-11-12,Latin America,SMB,Social,AI Insights,0,2,11.91,254.43,103,7.5,0,29,2.59,3155.31,1
+ORD-10325,2024-11-12,Asia-Pacific,SMB,Referral,Training Services,1,12,11.42,393.55,83,7.7,0,20,3.31,7554.09,1
+ORD-11624,2024-11-14,Europe,Enterprise,Referral,BI Platform,1,2,13.4,405.53,113,6.1,2,36,3.07,3376.54,0
+ORD-10670,2024-11-15,North America,SMB,Social,Training Services,1,10,1.18,498.24,126,2.5,0,12,3.8,6854.59,1
+ORD-10619,2024-11-17,North America,Consumer,Email,Training Services,0,8,10.05,194.42,66,3.9,1,20,2.91,3293.32,0
+ORD-10935,2024-11-18,North America,SMB,Organic,Data Prep,0,5,5.78,342.29,104,4.6,2,26,2.56,4781.52,0
+ORD-11232,2024-11-18,North America,Enterprise,Email,Training Services,1,1,5.94,335.31,117,5.2,2,42,2.63,1058.48,1
+ORD-11217,2024-11-19,Africa,Enterprise,Referral,Training Services,1,13,14.82,241.32,84,4.1,1,38,3.03,13647.14,1
+ORD-10009,2024-11-19,Europe,Enterprise,Organic,AI Insights,0,8,9.13,312.44,92,5.6,2,40,3.15,18628.22,1
+ORD-11776,2024-11-19,Asia-Pacific,Consumer,Paid Search,BI Platform,1,8,12.14,789.53,184,3.3,2,15,3.25,6323.94,0
+ORD-11189,2024-11-20,Asia-Pacific,SMB,Email,Data Prep,0,9,3.8,385.89,109,5.8,1,30,3.09,8515.23,0
+ORD-11309,2024-11-21,Latin America,Consumer,Organic,BI Platform,0,4,24.56,240.16,80,5.8,1,5,2.65,2462.29,0
+ORD-10783,2024-11-21,Africa,Enterprise,Paid Search,AI Insights,1,12,15.55,630.19,184,6.3,4,41,3.18,26267.05,1
+ORD-10663,2024-11-22,North America,SMB,Email,Data Prep,0,2,7.7,292.65,86,6.5,0,18,2.83,1694.69,0
+ORD-10423,2024-11-22,North America,Enterprise,Social,BI Platform,1,10,17.19,644.23,154,6.2,3,3,3.01,18114.09,1
+ORD-10098,2024-11-22,North America,Enterprise,Organic,BI Platform,1,13,13.16,277.08,76,5.6,0,22,2.96,24818.5,1
+ORD-10817,2024-11-24,Africa,Consumer,Organic,AI Insights,0,5,10.06,175.22,69,6.5,0,39,2.37,4524.42,0
+ORD-10798,2024-11-24,Asia-Pacific,Consumer,Organic,Data Prep,0,6,8.39,300.05,90,4.3,0,9,3.09,3548.47,0
+ORD-11239,2024-11-25,North America,SMB,Organic,Data Prep,1,6,15.58,323.77,83,2.8,1,11,3.35,4669.43,0
+ORD-11376,2024-11-25,Asia-Pacific,Consumer,Paid Search,Data Prep,0,4,15.16,627.56,150,4.7,0,35,2.49,2616.24,0
+ORD-11170,2024-11-25,Europe,SMB,Email,AI Insights,1,12,5.56,250.88,90,3.6,1,33,3.14,17816.71,1
+ORD-10067,2024-11-25,Europe,Enterprise,Organic,BI Platform,0,5,15.95,289.53,117,5.1,0,35,3.03,8895.57,0
+ORD-10875,2024-11-26,Latin America,SMB,Email,AI Insights,1,13,14.63,358.88,94,7.7,5,24,2.79,17779.56,0
+ORD-10563,2024-11-26,Africa,Consumer,Paid Search,BI Platform,0,12,15.37,843.1,235,5.4,2,27,2.76,8844.29,1
+ORD-11658,2024-11-27,Europe,Enterprise,Paid Search,AI Insights,0,12,4.47,412.81,115,3.4,0,23,3.18,29546.47,1
+ORD-10555,2024-11-29,North America,Consumer,Organic,AI Insights,1,4,12.88,292.81,73,7.2,0,19,3.25,3155.22,1
+ORD-10227,2024-11-29,Africa,SMB,Paid Search,AI Insights,1,9,6.23,808.81,201,7.1,0,20,3.0,13150.61,1
+ORD-10145,2024-11-30,North America,Consumer,Email,BI Platform,0,1,17.29,267.5,88,6.2,2,31,2.67,872.81,0
+ORD-10755,2024-12-01,North America,SMB,Email,BI Platform,0,1,13.76,251.46,78,3.8,0,15,3.66,1027.47,1
+ORD-10722,2024-12-02,North America,SMB,Referral,AI Insights,0,1,10.89,395.6,99,3.1,2,34,2.63,1495.74,0
+ORD-10902,2024-12-02,North America,SMB,Referral,Data Prep,1,11,14.11,376.86,97,5.6,3,28,3.29,9584.44,1
+ORD-10146,2024-12-03,Europe,Enterprise,Paid Search,Training Services,1,12,13.29,598.94,150,2.9,4,13,3.26,12454.68,0
+ORD-11103,2024-12-04,Asia-Pacific,Consumer,Paid Search,Training Services,1,4,1.89,745.63,190,5.4,3,15,2.63,2372.91,0
+ORD-10642,2024-12-04,North America,Enterprise,Paid Search,AI Insights,0,8,12.58,1075.2,263,3.8,4,35,2.77,17924.42,1
+ORD-11260,2024-12-04,North America,SMB,Referral,BI Platform,1,3,6.74,313.11,97,5.8,1,28,2.84,3753.56,0
+ORD-10807,2024-12-05,North America,Enterprise,Paid Search,BI Platform,0,8,12.55,547.61,136,3.3,2,50,2.33,15178.79,1
+ORD-10039,2024-12-05,Asia-Pacific,Consumer,Referral,BI Platform,1,3,3.33,422.56,120,3.0,1,31,3.21,2186.59,1
+ORD-11249,2024-12-06,Latin America,Enterprise,Email,BI Platform,0,13,13.2,427.99,110,3.0,2,37,3.22,24753.61,1
+ORD-10662,2024-12-07,North America,Enterprise,Paid Search,BI Platform,1,10,6.2,1038.91,243,4.0,1,5,3.1,20268.74,1
+ORD-10761,2024-12-08,North America,SMB,Referral,AI Insights,0,4,15.11,363.88,92,5.3,4,15,3.09,5089.01,1
+ORD-10806,2024-12-08,Asia-Pacific,SMB,Social,Data Prep,1,6,19.06,527.89,154,5.1,4,6,2.78,5551.79,0
+ORD-10489,2024-12-11,Africa,SMB,Organic,BI Platform,0,1,9.68,290.0,90,5.5,2,14,2.82,1483.25,0
+ORD-11656,2024-12-11,North America,Consumer,Referral,Training Services,0,5,19.63,232.55,71,5.4,2,19,3.55,1659.99,0
+ORD-10595,2024-12-13,North America,Consumer,Referral,Data Prep,1,7,13.26,456.86,123,2.5,3,15,3.98,3609.06,1
+ORD-10931,2024-12-13,Europe,SMB,Paid Search,Training Services,0,6,9.52,1075.51,254,5.2,1,17,2.96,4193.78,0
+ORD-10185,2024-12-13,Asia-Pacific,Consumer,Social,Training Services,0,11,35.0,499.37,141,4.2,4,15,2.66,3417.0,0
+ORD-10846,2024-12-13,Europe,Consumer,Paid Search,Training Services,0,9,23.82,770.22,178,5.1,2,18,2.94,3434.25,1
+ORD-10365,2024-12-13,Europe,SMB,Organic,Data Prep,0,13,14.76,261.81,76,4.9,1,39,2.8,11621.49,1
+ORD-10844,2024-12-13,North America,SMB,Organic,BI Platform,1,6,1.06,183.46,49,2.6,0,28,3.15,7939.0,1
+ORD-10066,2024-12-13,Africa,Consumer,Organic,AI Insights,1,9,10.39,217.85,59,4.7,2,24,3.46,8117.82,0
+ORD-11206,2024-12-14,Africa,SMB,Paid Search,Training Services,0,10,14.86,1070.05,257,3.1,1,8,2.89,6250.94,0
+ORD-10615,2024-12-16,Asia-Pacific,Enterprise,Organic,BI Platform,0,12,6.49,226.92,75,5.1,1,45,3.65,24482.43,1
+ORD-10477,2024-12-17,Africa,Enterprise,Referral,BI Platform,1,3,7.29,367.89,105,4.8,1,27,3.32,6186.0,1
+ORD-11175,2024-12-17,Asia-Pacific,Consumer,Organic,AI Insights,1,12,10.37,364.04,98,4.9,1,22,2.78,10887.59,1
+ORD-11565,2024-12-17,Europe,SMB,Email,AI Insights,0,13,5.77,369.33,107,5.1,0,26,2.68,19319.55,1
+ORD-11473,2024-12-18,Europe,Consumer,Referral,Data Prep,1,3,13.51,315.28,79,5.1,4,24,2.82,1777.56,0
+ORD-11761,2024-12-18,North America,SMB,Organic,Data Prep,1,3,17.72,104.68,52,6.6,2,37,2.59,2470.77,1
+ORD-11089,2024-12-18,Europe,Enterprise,Email,Training Services,1,11,17.38,190.2,39,5.1,2,30,3.33,11094.86,1
+ORD-11101,2024-12-19,Europe,Consumer,Paid Search,BI Platform,1,12,8.19,640.72,148,6.8,2,22,3.31,9756.28,0
+ORD-10119,2024-12-19,Africa,Consumer,Paid Search,AI Insights,1,1,15.69,1339.2,307,3.4,1,25,3.42,738.62,1
+ORD-10930,2024-12-19,North America,Enterprise,Email,Data Prep,1,8,12.8,209.29,71,6.4,1,22,2.79,11456.82,1
+ORD-11339,2024-12-20,Europe,SMB,Organic,BI Platform,1,10,9.08,241.31,74,5.9,2,16,2.88,12345.52,1
+ORD-10116,2024-12-20,Asia-Pacific,SMB,Email,BI Platform,1,12,16.48,223.01,56,5.7,0,11,3.95,13220.28,0
+ORD-10591,2024-12-21,Europe,Consumer,Email,AI Insights,1,10,24.05,198.67,67,3.3,4,1,2.82,7533.6,0
+ORD-11304,2024-12-22,Asia-Pacific,SMB,Email,Data Prep,1,3,11.72,329.12,91,5.1,2,32,3.54,2461.68,1
+ORD-10137,2024-12-22,Europe,SMB,Email,AI Insights,1,12,0.0,339.34,63,4.3,4,14,3.69,19081.06,1
+ORD-10142,2024-12-23,Latin America,SMB,Social,AI Insights,1,8,18.61,326.92,78,5.3,3,18,3.05,10427.42,0
+ORD-11478,2024-12-23,Europe,SMB,Paid Search,AI Insights,0,2,17.38,658.1,169,3.6,1,30,3.1,2547.13,0
+ORD-10151,2024-12-23,Latin America,Enterprise,Referral,BI Platform,1,10,19.58,379.81,109,5.0,0,27,3.21,17639.5,1
+ORD-10895,2024-12-24,Latin America,Enterprise,Paid Search,AI Insights,0,6,16.9,483.05,137,6.9,1,21,2.37,12731.6,1
+ORD-11176,2024-12-24,Europe,SMB,Paid Search,Data Prep,0,9,10.3,859.73,218,3.2,3,25,3.03,8460.72,1
+ORD-10399,2024-12-25,Europe,SMB,Organic,Data Prep,1,11,15.12,114.82,54,5.4,0,16,2.98,9451.49,1
+ORD-11688,2024-12-28,Africa,Enterprise,Paid Search,BI Platform,1,6,9.56,760.02,183,6.4,0,21,2.61,12056.48,0
+ORD-10324,2024-12-29,Asia-Pacific,SMB,Organic,AI Insights,1,10,14.71,275.08,89,4.4,2,8,3.36,13191.03,1
+ORD-10953,2024-12-29,North America,Enterprise,Email,Data Prep,1,4,4.91,319.39,82,6.6,2,28,2.93,6055.47,0
+ORD-11641,2024-12-30,North America,Enterprise,Paid Search,BI Platform,1,3,2.12,644.22,192,6.4,1,39,3.41,6335.13,1
+ORD-11240,2024-12-30,Asia-Pacific,SMB,Social,BI Platform,1,10,9.5,467.47,124,4.5,0,28,3.55,11721.22,1
+ORD-11291,2025-01-02,Asia-Pacific,Consumer,Paid Search,BI Platform,1,4,21.84,1129.35,255,2.5,5,24,3.35,2705.47,0
+ORD-10069,2025-01-02,Europe,Consumer,Referral,BI Platform,0,8,11.21,359.22,104,2.4,0,19,3.57,5789.64,1
+ORD-10345,2025-01-02,Asia-Pacific,Consumer,Social,BI Platform,0,7,11.0,436.79,111,2.4,1,27,2.99,5695.13,1
+ORD-10096,2025-01-02,Europe,SMB,Paid Search,Training Services,0,12,19.29,792.92,185,5.3,1,8,2.31,6544.66,0
+ORD-11069,2025-01-02,Europe,Enterprise,Paid Search,Training Services,1,11,21.87,904.14,228,5.7,2,10,3.01,10448.37,1
+ORD-10574,2025-01-03,Asia-Pacific,SMB,Email,Training Services,1,11,10.64,265.27,77,2.3,4,8,3.4,6795.2,0
+ORD-10575,2025-01-03,Europe,Enterprise,Referral,BI Platform,0,1,12.58,252.85,70,5.7,2,37,3.08,1477.24,1
+ORD-11616,2025-01-05,North America,SMB,Paid Search,Data Prep,0,6,14.78,758.22,158,6.7,3,24,2.99,5422.8,0
+ORD-11626,2025-01-05,Europe,Enterprise,Organic,AI Insights,0,2,5.83,316.08,101,5.8,0,28,2.89,4672.06,0
+ORD-10445,2025-01-06,Asia-Pacific,Enterprise,Paid Search,Training Services,0,4,10.0,922.09,233,5.0,5,20,2.51,4250.42,1
+ORD-10741,2025-01-07,North America,SMB,Organic,BI Platform,1,9,15.34,199.86,78,5.5,2,23,3.58,10286.88,1
+ORD-11454,2025-01-07,Europe,Enterprise,Email,BI Platform,1,10,9.87,283.21,77,4.7,0,31,3.13,19538.09,1
+ORD-10543,2025-01-07,Latin America,SMB,Paid Search,AI Insights,0,11,24.06,851.04,213,4.4,2,32,2.45,13037.76,1
+ORD-10401,2025-01-07,Latin America,Consumer,Paid Search,AI Insights,0,7,15.77,438.34,98,6.4,1,28,2.69,6137.71,0
+ORD-11070,2025-01-08,Asia-Pacific,SMB,Organic,Data Prep,1,7,12.36,216.69,89,5.2,3,31,3.52,6237.73,0
+ORD-11606,2025-01-08,Latin America,SMB,Organic,AI Insights,0,6,21.74,206.38,85,4.7,1,11,3.25,6993.04,0
+ORD-11023,2025-01-09,Africa,Consumer,Social,AI Insights,1,11,7.86,312.88,104,7.6,1,15,3.35,10087.1,0
+ORD-11268,2025-01-09,Europe,Consumer,Paid Search,BI Platform,0,5,26.15,1052.48,250,5.9,3,29,2.37,3111.64,0
+ORD-10471,2025-01-09,Europe,SMB,Email,BI Platform,0,6,9.18,254.61,88,5.4,2,17,3.23,7530.15,0
+ORD-11272,2025-01-09,Europe,Consumer,Email,Data Prep,0,4,9.81,119.59,57,5.0,2,9,3.22,2466.69,1
+ORD-10048,2025-01-09,Asia-Pacific,SMB,Paid Search,Data Prep,0,7,9.63,463.2,117,5.5,3,12,2.34,6369.01,0
+ORD-11511,2025-01-09,North America,Consumer,Referral,AI Insights,0,9,10.74,505.8,126,7.6,2,28,3.23,8020.25,0
+ORD-10934,2025-01-10,Asia-Pacific,SMB,Referral,AI Insights,0,7,0.05,359.83,85,5.3,1,12,3.04,10931.54,0
+ORD-10123,2025-01-10,Europe,SMB,Paid Search,AI Insights,1,11,12.79,634.89,141,5.3,1,13,3.15,15631.1,1
+ORD-11462,2025-01-11,North America,Enterprise,Paid Search,BI Platform,0,1,7.91,725.42,188,5.9,0,24,2.92,1600.73,0
+ORD-11038,2025-01-12,Europe,SMB,Organic,Training Services,1,6,6.78,227.74,93,2.0,5,17,2.82,4202.48,0
+ORD-11413,2025-01-12,Latin America,SMB,Email,BI Platform,1,9,0.0,314.44,82,2.8,0,10,3.67,12203.79,1
+ORD-10225,2025-01-12,Latin America,SMB,Referral,AI Insights,1,6,10.74,397.9,108,6.4,0,31,3.47,8136.81,1
+ORD-10573,2025-01-13,Asia-Pacific,Enterprise,Paid Search,Training Services,0,4,12.18,927.08,248,1.4,1,22,3.89,3983.89,0
+ORD-11482,2025-01-14,Africa,SMB,Paid Search,Data Prep,0,10,14.31,556.48,141,8.6,2,6,2.71,8587.6,1
+ORD-10646,2025-01-16,North America,Enterprise,Social,Data Prep,0,13,10.17,234.78,73,4.3,1,20,2.91,19333.57,0
+ORD-11706,2025-01-16,North America,SMB,Social,AI Insights,1,10,16.68,388.18,119,6.3,1,8,2.96,13009.57,1
+ORD-10333,2025-01-16,Asia-Pacific,Consumer,Organic,Training Services,1,3,13.19,258.74,76,5.6,3,22,2.59,1211.68,0
+ORD-11650,2025-01-16,North America,SMB,Paid Search,Training Services,1,11,7.91,858.46,226,3.9,0,5,3.02,7384.35,0
+ORD-10889,2025-01-17,Asia-Pacific,SMB,Referral,Training Services,0,10,20.28,259.74,69,1.0,1,23,3.85,5797.64,1
+ORD-10652,2025-01-18,Asia-Pacific,SMB,Organic,Training Services,0,8,11.22,326.0,81,5.2,3,12,2.38,5167.34,0
+ORD-11005,2025-01-19,Europe,Enterprise,Paid Search,AI Insights,1,8,2.72,607.24,163,4.1,2,26,2.8,20094.16,1
+ORD-11149,2025-01-20,Latin America,Consumer,Organic,BI Platform,1,9,9.22,302.15,86,5.4,2,27,2.98,6948.58,0
+ORD-10476,2025-01-23,Europe,SMB,Email,AI Insights,1,2,20.74,383.89,92,6.8,4,24,2.49,2141.96,0
+ORD-11178,2025-01-23,North America,Consumer,Paid Search,Training Services,1,13,9.63,659.52,184,7.3,2,12,2.03,5683.08,0
+ORD-11634,2025-01-23,Latin America,Enterprise,Email,BI Platform,0,3,7.41,220.12,56,4.7,2,31,3.31,6036.31,0
+ORD-11317,2025-01-23,North America,SMB,Email,Training Services,1,11,6.48,455.72,107,5.8,3,17,2.69,7511.48,0
+ORD-11550,2025-01-24,North America,Enterprise,Email,AI Insights,0,9,9.46,144.38,57,2.8,2,31,2.93,21026.5,1
+ORD-11263,2025-01-24,Latin America,Consumer,Email,Training Services,1,9,17.54,457.18,101,5.4,2,2,3.01,3322.0,0
+ORD-11479,2025-01-24,Europe,Enterprise,Email,BI Platform,1,9,16.31,286.11,69,1.6,1,27,3.52,16648.38,1
+ORD-10885,2025-01-24,Europe,Consumer,Paid Search,AI Insights,0,5,21.12,814.92,212,3.1,1,26,3.48,4316.24,0
+ORD-11680,2025-01-26,Asia-Pacific,SMB,Social,AI Insights,1,8,18.43,616.45,160,5.2,0,22,3.24,10498.38,1
+ORD-11420,2025-01-26,Asia-Pacific,SMB,Social,AI Insights,0,13,16.24,349.99,72,6.6,1,4,3.19,17186.88,0
+ORD-10956,2025-01-27,Asia-Pacific,Consumer,Email,BI Platform,1,3,9.71,374.3,109,8.2,0,23,3.07,2497.73,1
+ORD-11174,2025-01-27,Europe,SMB,Organic,Data Prep,1,12,7.57,218.07,87,4.4,3,29,3.74,10807.36,0
+ORD-10948,2025-01-27,Asia-Pacific,SMB,Email,Data Prep,1,5,23.6,363.8,92,4.9,2,11,1.97,4167.7,0
+ORD-11074,2025-01-28,Asia-Pacific,Enterprise,Email,BI Platform,1,1,14.77,192.57,62,5.6,2,25,2.88,1973.59,0
+ORD-10552,2025-01-28,North America,Enterprise,Paid Search,Data Prep,0,1,5.3,877.64,212,4.8,2,21,3.26,1493.37,0
+ORD-10168,2025-01-30,Europe,SMB,Email,BI Platform,0,2,24.84,363.34,101,7.4,4,26,2.0,1557.48,0
+ORD-10572,2025-01-31,Europe,SMB,Social,Data Prep,0,6,4.28,76.43,28,4.8,3,27,3.32,5702.3,0
+ORD-11333,2025-01-31,Latin America,Enterprise,Paid Search,AI Insights,1,1,13.04,714.5,178,5.6,0,6,4.03,2324.45,0
+ORD-10919,2025-02-01,Africa,SMB,Paid Search,AI Insights,0,8,5.19,1047.39,257,5.5,0,20,3.31,12123.01,1
+ORD-10406,2025-02-02,North America,Consumer,Referral,AI Insights,1,10,17.56,321.57,69,5.0,3,25,2.8,8669.4,0
+ORD-10721,2025-02-03,Europe,SMB,Referral,Data Prep,1,12,4.89,346.95,94,2.5,1,27,3.41,11684.05,1
+ORD-11695,2025-02-03,Africa,Consumer,Referral,BI Platform,1,13,15.94,439.53,109,7.2,1,36,2.99,8961.68,1
+ORD-11150,2025-02-03,North America,Enterprise,Organic,Training Services,1,12,23.91,260.53,88,4.5,0,31,3.11,10710.7,1
+ORD-11274,2025-02-04,North America,Consumer,Referral,AI Insights,0,4,1.99,395.67,121,5.4,3,33,2.66,3984.5,1
+ORD-10491,2025-02-06,Asia-Pacific,Consumer,Email,AI Insights,0,9,14.99,244.61,86,5.0,3,20,2.57,7863.03,0
+ORD-10450,2025-02-06,North America,SMB,Social,Training Services,1,7,0.0,629.86,164,3.6,3,17,2.59,5428.96,1
+ORD-10319,2025-02-06,Latin America,Enterprise,Paid Search,BI Platform,0,9,9.47,603.99,142,4.7,0,32,3.29,17647.72,1
+ORD-11551,2025-02-07,Europe,Enterprise,Organic,Training Services,0,12,15.59,229.14,76,3.8,0,33,4.05,12122.88,1
+ORD-11049,2025-02-08,North America,SMB,Paid Search,AI Insights,1,12,1.97,595.92,168,1.0,3,1,3.6,18402.07,1
+ORD-10854,2025-02-08,North America,SMB,Referral,Training Services,0,7,20.51,281.3,87,3.0,1,19,3.7,4425.7,0
+ORD-10932,2025-02-09,Europe,SMB,Email,Data Prep,0,11,2.97,365.21,96,4.0,1,17,2.75,10581.84,1
+ORD-11584,2025-02-10,Africa,Enterprise,Organic,BI Platform,0,4,16.37,388.92,115,8.7,1,35,2.71,7418.6,0
+ORD-11064,2025-02-11,Europe,SMB,Referral,AI Insights,0,2,13.94,397.64,113,4.3,4,19,2.95,2932.12,1
+ORD-11078,2025-02-13,Africa,SMB,Organic,BI Platform,1,1,14.2,325.61,100,4.1,1,22,3.21,1351.77,0
+ORD-10695,2025-02-15,Africa,SMB,Paid Search,Data Prep,1,1,16.96,496.76,133,7.0,3,22,2.61,807.23,1
+ORD-10727,2025-02-15,North America,Consumer,Email,BI Platform,1,6,18.29,237.64,64,3.0,4,5,3.45,4014.65,0
+ORD-11787,2025-02-16,Asia-Pacific,SMB,Organic,BI Platform,1,13,26.46,215.73,83,7.8,2,26,2.79,12878.09,1
+ORD-10857,2025-02-16,Asia-Pacific,SMB,Referral,BI Platform,1,1,7.89,414.19,122,4.4,2,28,3.15,1157.83,0
+ORD-11199,2025-02-17,Asia-Pacific,Enterprise,Email,Data Prep,0,4,14.52,224.74,91,6.9,0,42,3.38,5568.94,1
+ORD-10918,2025-02-18,Europe,Enterprise,Email,Data Prep,0,6,16.57,170.85,62,4.1,0,20,2.44,8401.35,1
+ORD-10500,2025-02-19,Asia-Pacific,Consumer,Paid Search,Training Services,0,7,12.66,663.74,152,4.8,2,25,2.83,3498.94,0
+ORD-10207,2025-02-20,Asia-Pacific,Enterprise,Referral,AI Insights,1,7,7.01,378.56,107,6.3,2,37,2.88,17025.01,1
+ORD-10014,2025-02-20,Europe,Consumer,Referral,AI Insights,0,1,11.88,465.03,125,4.8,3,23,2.66,1087.0,0
+ORD-11351,2025-02-20,Asia-Pacific,SMB,Email,BI Platform,1,2,16.85,358.12,96,4.1,2,27,3.3,1957.11,1
+ORD-11471,2025-02-20,North America,SMB,Paid Search,AI Insights,1,4,10.95,842.55,205,3.6,1,20,3.24,5771.11,0
+ORD-11719,2025-02-21,Asia-Pacific,Consumer,Paid Search,AI Insights,0,12,17.61,813.51,195,3.8,2,26,2.89,9952.7,1
+ORD-11527,2025-02-21,Europe,Consumer,Organic,Training Services,0,10,6.13,230.22,84,4.0,1,26,2.97,4492.41,0
+ORD-10404,2025-02-22,Latin America,SMB,Referral,Data Prep,0,3,4.23,557.19,127,4.7,2,26,2.84,2829.64,0
+ORD-11065,2025-02-22,Latin America,Enterprise,Paid Search,Training Services,1,5,4.02,854.44,217,7.0,1,50,2.99,5829.48,1
+ORD-10469,2025-02-23,Europe,Consumer,Organic,BI Platform,1,1,17.52,100.48,35,4.9,2,25,3.02,752.23,1
+ORD-11342,2025-02-23,Europe,Consumer,Referral,BI Platform,0,13,19.78,442.54,124,7.1,2,42,2.21,9349.17,0
+ORD-10202,2025-02-24,Europe,Consumer,Paid Search,Training Services,0,10,0.0,462.24,131,5.1,1,31,2.99,4369.83,0
+ORD-11337,2025-02-24,Africa,Enterprise,Email,AI Insights,0,8,16.66,314.01,72,4.0,0,27,3.48,16770.41,1
+ORD-11737,2025-02-24,North America,SMB,Email,BI Platform,1,2,15.03,410.26,113,7.9,3,13,2.43,1856.68,0
+ORD-11671,2025-02-24,Africa,SMB,Social,BI Platform,0,12,21.25,582.74,156,6.4,0,27,3.36,12614.51,1
+ORD-11393,2025-02-24,North America,SMB,Paid Search,AI Insights,1,8,15.45,1022.55,247,6.2,0,4,3.01,10157.41,0
+ORD-10970,2025-02-25,North America,Enterprise,Paid Search,Training Services,1,10,13.57,734.56,174,8.3,1,20,3.09,10364.23,1
+ORD-10105,2025-02-26,Asia-Pacific,SMB,Organic,Data Prep,0,12,1.82,143.9,50,2.0,1,3,3.26,11852.79,0
+ORD-11136,2025-02-26,Europe,SMB,Email,BI Platform,1,4,5.08,418.82,124,6.3,1,25,2.76,5173.85,1
+ORD-10076,2025-02-26,North America,SMB,Paid Search,BI Platform,0,11,12.04,769.55,173,3.0,1,7,3.54,12847.8,0
+ORD-10665,2025-02-27,Asia-Pacific,Consumer,Referral,Training Services,1,6,14.73,263.92,61,4.2,1,29,3.45,2423.93,1
+ORD-11187,2025-02-28,Latin America,SMB,Email,Training Services,1,6,1.28,480.32,113,5.5,2,37,2.9,4425.88,1
+ORD-10864,2025-03-01,North America,SMB,Organic,Data Prep,0,13,9.34,328.1,78,3.6,0,16,3.16,12115.54,0
+ORD-10791,2025-03-01,Europe,Consumer,Email,BI Platform,1,12,10.01,279.44,95,5.0,2,18,2.92,9553.44,1
+ORD-10162,2025-03-02,North America,SMB,Organic,BI Platform,1,1,15.8,281.59,97,5.4,0,33,3.17,1035.45,1
+ORD-11197,2025-03-02,Asia-Pacific,Enterprise,Paid Search,BI Platform,0,5,12.95,714.02,184,5.3,3,23,2.25,9686.48,0
+ORD-11500,2025-03-03,Asia-Pacific,Consumer,Referral,Data Prep,1,13,10.63,198.9,74,6.9,2,1,2.9,7438.99,1
+ORD-11734,2025-03-03,Asia-Pacific,Consumer,Paid Search,BI Platform,1,6,12.07,810.27,198,5.2,0,14,3.11,4771.56,1
+ORD-10300,2025-03-04,Asia-Pacific,Consumer,Organic,Training Services,1,2,5.26,357.65,104,7.8,2,21,2.9,819.86,0
+ORD-10700,2025-03-04,North America,Enterprise,Paid Search,AI Insights,1,5,22.83,981.18,237,2.2,2,40,2.71,9539.7,0
+ORD-11301,2025-03-05,Africa,Enterprise,Paid Search,AI Insights,0,8,18.88,620.99,176,7.5,2,18,2.35,17029.54,0
+ORD-10463,2025-03-05,Europe,Enterprise,Referral,AI Insights,1,9,6.14,303.01,91,4.2,0,35,2.96,21437.9,1
+ORD-10851,2025-03-05,North America,SMB,Social,BI Platform,0,1,19.29,388.94,113,5.7,1,11,2.59,1151.78,0
+ORD-10334,2025-03-06,North America,SMB,Referral,BI Platform,1,11,4.93,456.25,125,5.7,1,34,3.2,13900.18,1
+ORD-10224,2025-03-07,North America,SMB,Email,BI Platform,1,2,7.1,164.82,51,4.6,6,9,3.17,2332.91,0
+ORD-10977,2025-03-07,Europe,SMB,Organic,Training Services,1,5,21.44,303.81,93,4.7,0,6,3.45,3101.79,0
+ORD-10865,2025-03-08,Latin America,Consumer,Organic,Training Services,1,12,17.76,200.05,55,5.6,3,23,2.57,5102.24,0
+ORD-11583,2025-03-09,North America,SMB,Email,AI Insights,0,13,4.99,157.14,64,4.5,3,29,3.07,19063.01,1
+ORD-11120,2025-03-09,Asia-Pacific,Consumer,Paid Search,Training Services,0,11,15.15,930.07,235,4.0,2,8,2.29,4079.84,0
+ORD-10192,2025-03-10,North America,SMB,Organic,AI Insights,0,9,11.9,361.98,105,3.2,3,31,2.19,12335.14,1
+ORD-10182,2025-03-10,Europe,Consumer,Social,BI Platform,0,3,14.74,323.97,117,3.3,3,26,2.83,2277.67,0
+ORD-10432,2025-03-10,Asia-Pacific,Enterprise,Email,BI Platform,1,6,2.68,304.05,92,3.2,3,31,2.95,12811.61,0
+ORD-11692,2025-03-11,North America,Consumer,Social,Training Services,0,9,9.17,339.21,104,3.3,1,15,2.77,3572.45,0
+ORD-11243,2025-03-11,North America,SMB,Paid Search,BI Platform,0,8,13.49,729.05,162,4.7,2,17,2.61,9438.74,0
+ORD-11773,2025-03-14,Latin America,SMB,Referral,AI Insights,0,13,20.22,601.58,165,6.1,4,28,2.23,16375.1,0
+ORD-10937,2025-03-14,North America,SMB,Social,BI Platform,1,9,16.81,483.46,138,5.2,3,1,3.05,9996.15,0
+ORD-11553,2025-03-14,Europe,SMB,Organic,AI Insights,1,11,21.78,340.1,102,6.0,3,19,2.41,13465.88,1
+ORD-10984,2025-03-14,North America,Enterprise,Email,BI Platform,1,7,10.93,399.04,136,4.4,2,40,2.44,13445.69,1
+ORD-10161,2025-03-14,Latin America,SMB,Paid Search,Data Prep,1,10,5.49,974.52,235,5.7,2,16,3.42,9699.19,1
+ORD-10709,2025-03-15,Europe,SMB,Referral,AI Insights,0,9,10.03,177.84,56,3.7,2,21,3.54,13304.08,1
+ORD-10429,2025-03-16,Asia-Pacific,SMB,Social,AI Insights,0,9,11.49,519.64,116,6.8,1,25,2.57,12362.83,1
+ORD-10825,2025-03-16,North America,SMB,Paid Search,BI Platform,1,9,11.86,630.94,166,6.1,1,27,3.47,10960.9,0
+ORD-10963,2025-03-16,North America,SMB,Email,BI Platform,0,9,8.92,386.74,116,6.9,3,12,2.68,10964.18,1
+ORD-10915,2025-03-17,Latin America,Enterprise,Paid Search,Data Prep,1,11,14.52,688.23,180,6.8,1,21,3.36,15500.29,1
+ORD-11545,2025-03-17,Europe,SMB,Social,AI Insights,1,7,10.27,614.1,159,5.6,1,14,2.26,9894.75,0
+ORD-11125,2025-03-17,Africa,SMB,Paid Search,Training Services,1,4,26.44,491.95,154,5.1,2,19,2.98,2221.42,0
+ORD-10020,2025-03-17,Asia-Pacific,Consumer,Referral,Data Prep,1,8,12.09,320.78,108,4.8,0,34,3.41,4692.75,1
+ORD-11215,2025-03-17,Africa,Consumer,Organic,BI Platform,0,5,0.17,271.78,69,6.4,3,15,2.3,4168.11,1
+ORD-10966,2025-03-18,Latin America,SMB,Email,Data Prep,1,7,0.74,186.73,64,7.3,1,26,2.91,7091.64,1
+ORD-10592,2025-03-19,Europe,SMB,Referral,Training Services,0,13,20.93,258.6,91,4.2,2,43,3.04,7444.72,1
+ORD-11386,2025-03-20,Asia-Pacific,Consumer,Referral,Data Prep,1,10,1.9,329.76,88,5.6,1,35,3.61,6714.16,1
+ORD-10381,2025-03-20,Latin America,Consumer,Paid Search,Training Services,0,4,16.57,699.7,167,4.6,1,22,2.86,1681.56,1
+ORD-11106,2025-03-20,North America,Consumer,Organic,Training Services,1,8,9.77,241.62,66,6.8,2,27,3.15,3499.61,0
+ORD-11786,2025-03-21,Europe,SMB,Organic,BI Platform,1,12,15.72,264.42,76,4.6,1,22,3.51,13317.6,1
+ORD-10447,2025-03-21,Africa,SMB,Paid Search,BI Platform,0,7,4.39,870.54,213,5.4,3,10,2.35,8953.77,0
+ORD-10037,2025-03-22,Europe,SMB,Organic,BI Platform,0,4,13.2,267.4,96,8.8,3,25,2.62,5046.88,0
+ORD-11515,2025-03-22,North America,Enterprise,Social,Training Services,0,4,10.05,623.6,167,7.2,2,28,2.81,4541.68,0
+ORD-10360,2025-03-22,Latin America,SMB,Paid Search,BI Platform,1,8,20.02,559.75,159,6.1,0,5,3.69,8464.68,0
+ORD-10496,2025-03-26,Europe,Consumer,Referral,BI Platform,1,8,9.64,282.82,70,3.1,2,20,3.18,6054.17,0
+ORD-11510,2025-03-27,North America,Consumer,Organic,AI Insights,0,11,10.82,378.41,107,5.6,2,33,2.68,9817.22,1
+ORD-11614,2025-03-27,Asia-Pacific,SMB,Paid Search,BI Platform,1,3,8.55,346.65,105,4.0,3,43,2.68,3468.77,0
+ORD-11672,2025-03-27,Asia-Pacific,SMB,Social,BI Platform,0,11,9.79,361.5,99,3.3,0,16,3.28,13457.89,0
+ORD-10921,2025-03-27,Asia-Pacific,Consumer,Paid Search,Data Prep,0,6,16.2,682.9,178,6.9,2,11,2.22,3155.59,0
+ORD-11441,2025-03-28,North America,SMB,Organic,Training Services,1,9,12.04,259.42,84,4.7,1,11,3.46,5962.94,1
+ORD-11362,2025-03-28,Africa,Enterprise,Referral,Training Services,0,6,5.19,537.9,141,5.3,1,13,2.91,7074.81,1
+ORD-10042,2025-03-28,Asia-Pacific,Enterprise,Email,AI Insights,0,6,9.52,293.73,78,3.9,0,36,3.45,14160.59,1
+ORD-10640,2025-03-30,Asia-Pacific,Consumer,Email,Data Prep,1,12,9.1,212.06,68,5.7,0,6,3.33,6748.93,0
+ORD-11155,2025-03-31,North America,SMB,Referral,Data Prep,0,12,19.67,349.35,102,2.6,2,16,2.33,9757.08,1
+ORD-10958,2025-03-31,Europe,SMB,Organic,Data Prep,0,7,24.28,209.79,75,3.1,1,3,2.86,5148.83,0
+ORD-11401,2025-03-31,North America,Consumer,Email,AI Insights,1,5,11.08,283.82,94,6.1,1,31,2.66,4513.47,1
+ORD-10792,2025-04-01,Europe,SMB,Referral,BI Platform,1,9,19.22,538.71,142,2.5,0,28,3.06,9798.59,1
+ORD-11326,2025-04-02,Europe,SMB,Organic,BI Platform,0,12,23.85,308.32,82,5.8,3,17,2.39,12436.04,1
+ORD-11088,2025-04-03,Europe,Enterprise,Social,BI Platform,1,3,12.04,707.83,177,7.9,4,42,2.44,5741.53,0
+ORD-10596,2025-04-03,Asia-Pacific,Enterprise,Organic,AI Insights,1,8,7.48,154.36,41,3.6,3,19,3.04,19077.72,1
+ORD-11524,2025-04-04,Asia-Pacific,SMB,Referral,BI Platform,1,4,6.75,255.27,89,7.6,2,26,3.07,4981.07,1
+ORD-10989,2025-04-04,Asia-Pacific,SMB,Social,BI Platform,0,4,19.62,593.18,156,5.0,1,4,3.11,4055.69,0
+ORD-10767,2025-04-06,North America,Enterprise,Referral,Data Prep,0,11,18.76,365.65,119,5.2,0,33,3.06,14839.65,1
+ORD-10465,2025-04-07,Asia-Pacific,Enterprise,Email,BI Platform,1,10,9.17,288.99,90,5.9,1,22,3.08,19995.33,1
+ORD-10669,2025-04-08,Europe,SMB,Email,BI Platform,1,5,14.51,347.17,102,5.4,1,10,2.89,5819.06,0
+ORD-10648,2025-04-11,Asia-Pacific,SMB,Organic,BI Platform,0,4,20.15,206.37,46,3.7,2,20,2.82,4056.02,0
+ORD-10911,2025-04-12,Asia-Pacific,Enterprise,Referral,Training Services,0,10,4.48,247.36,94,5.3,0,34,3.36,11572.43,1
+ORD-10548,2025-04-13,Asia-Pacific,Enterprise,Paid Search,Data Prep,1,5,10.33,831.2,171,3.6,2,29,3.33,7424.35,1
+ORD-10433,2025-04-13,Asia-Pacific,Consumer,Referral,AI Insights,1,3,21.02,359.82,121,5.4,1,16,2.98,2514.04,0
+ORD-10093,2025-04-14,Europe,Enterprise,Referral,BI Platform,0,12,13.49,216.42,69,4.0,0,24,2.88,22419.66,1
+ORD-11340,2025-04-14,North America,SMB,Social,AI Insights,0,12,10.6,461.4,126,3.4,1,6,3.41,16954.23,1
+ORD-11427,2025-04-16,North America,Enterprise,Paid Search,Training Services,1,12,9.17,445.04,107,5.7,1,20,2.7,12989.71,0
+ORD-10753,2025-04-16,Europe,Consumer,Organic,BI Platform,0,12,16.11,348.22,95,6.3,0,17,2.71,8517.04,0
+ORD-11757,2025-04-16,Latin America,Consumer,Paid Search,Training Services,0,13,8.86,397.99,112,7.6,2,27,3.24,5651.17,0
+ORD-10481,2025-04-17,North America,Enterprise,Paid Search,BI Platform,1,12,21.39,469.04,111,7.3,3,31,2.3,20822.85,1
+ORD-10104,2025-04-18,Asia-Pacific,SMB,Organic,Training Services,0,4,14.43,203.59,52,4.0,1,17,2.83,2264.6,0
+ORD-10750,2025-04-18,North America,SMB,Organic,AI Insights,0,13,5.22,318.6,86,5.2,5,39,1.9,19435.69,1
+ORD-11760,2025-04-19,Europe,Consumer,Email,AI Insights,1,8,7.35,189.88,47,4.5,2,1,2.35,7415.5,1
+ORD-10354,2025-04-20,Europe,SMB,Organic,BI Platform,0,13,2.68,276.74,63,1.7,2,27,3.26,17019.33,1
+ORD-10351,2025-04-20,North America,Enterprise,Social,Data Prep,1,2,7.56,297.32,89,4.4,5,28,3.1,3168.45,0
+ORD-10929,2025-04-21,Asia-Pacific,Consumer,Referral,BI Platform,1,2,2.1,264.77,73,5.4,4,13,3.09,1662.07,0
+ORD-10768,2025-04-21,North America,SMB,Organic,Data Prep,0,6,11.29,218.67,60,6.8,3,20,2.69,5268.47,0
+ORD-10877,2025-04-21,Europe,Consumer,Organic,AI Insights,0,8,0.0,362.5,96,7.1,2,23,2.61,8326.62,0
+ORD-10177,2025-04-22,Latin America,Consumer,Organic,AI Insights,1,8,4.82,236.04,75,5.3,2,9,3.28,7856.51,1
+ORD-10554,2025-04-22,North America,SMB,Referral,Data Prep,0,6,8.8,201.59,73,4.1,0,6,2.92,5760.31,0
+ORD-11113,2025-04-22,Latin America,SMB,Social,AI Insights,1,2,8.56,409.39,109,5.0,1,9,3.56,2930.55,1
+ORD-11222,2025-04-22,Latin America,SMB,Email,BI Platform,1,12,15.57,297.18,88,5.1,0,21,3.77,13591.01,1
+ORD-11241,2025-04-22,Europe,Consumer,Paid Search,AI Insights,0,9,6.34,701.46,179,6.9,2,15,2.61,8360.01,0
+ORD-10483,2025-04-23,Europe,Consumer,Paid Search,Training Services,0,11,19.97,712.14,177,4.9,3,20,2.81,4367.67,0
+ORD-11722,2025-04-23,Asia-Pacific,Enterprise,Social,Training Services,1,3,19.21,394.17,94,3.7,1,25,3.1,2806.48,0
+ORD-10272,2025-04-25,North America,SMB,Organic,Data Prep,0,3,10.83,250.51,78,1.7,1,31,3.04,2257.12,0
+ORD-10392,2025-04-26,Africa,Consumer,Organic,BI Platform,0,6,8.92,471.26,140,4.7,2,16,2.57,4705.8,0
+ORD-10933,2025-04-26,Asia-Pacific,SMB,Referral,Data Prep,1,11,15.15,471.11,145,3.2,4,20,3.56,9910.47,0
+ORD-10379,2025-04-28,Asia-Pacific,Consumer,Email,BI Platform,0,3,17.04,146.32,68,5.1,2,15,3.28,2053.62,0
+ORD-10707,2025-04-30,Asia-Pacific,Consumer,Paid Search,BI Platform,0,3,9.78,957.45,236,4.9,2,12,2.51,2391.41,0
+ORD-11213,2025-04-30,Europe,SMB,Social,BI Platform,1,11,7.07,589.41,147,3.1,0,3,3.31,13883.6,1
+ORD-11744,2025-05-01,Asia-Pacific,SMB,Paid Search,Training Services,0,13,21.7,1137.92,286,5.0,0,20,2.61,7077.32,1
+ORD-10438,2025-05-03,Asia-Pacific,SMB,Paid Search,Data Prep,1,3,1.07,735.98,186,4.3,1,20,2.93,3293.23,1
+ORD-10059,2025-05-04,North America,SMB,Organic,BI Platform,1,13,6.4,164.18,65,6.0,0,39,2.6,16283.9,1
+ORD-10513,2025-05-05,North America,Enterprise,Referral,BI Platform,0,10,14.54,351.49,87,4.9,2,36,2.88,18755.06,1
+ORD-10258,2025-05-06,North America,Enterprise,Email,BI Platform,1,9,25.12,286.67,78,2.7,1,41,3.96,15031.7,1
+ORD-10215,2025-05-06,Asia-Pacific,SMB,Paid Search,BI Platform,1,11,17.53,1120.1,266,6.3,2,5,2.79,12031.5,0
+ORD-11793,2025-05-07,Asia-Pacific,Enterprise,Paid Search,Data Prep,0,2,22.31,709.83,173,6.4,0,28,3.16,2837.86,1
+ORD-10033,2025-05-07,Europe,Enterprise,Paid Search,Data Prep,0,9,16.61,911.68,242,2.7,1,26,2.94,12827.58,1
+ORD-10703,2025-05-07,Asia-Pacific,Consumer,Paid Search,Training Services,1,9,6.3,775.54,183,3.6,1,27,3.11,3989.74,1
+ORD-11529,2025-05-07,North America,Enterprise,Social,Training Services,1,3,7.3,422.04,145,3.2,1,24,3.31,3249.04,0
+ORD-10135,2025-05-08,North America,Enterprise,Social,AI Insights,1,9,12.76,428.71,141,6.3,1,25,3.76,20010.05,1
+ORD-11621,2025-05-08,Europe,SMB,Referral,Training Services,0,13,8.97,286.98,81,5.2,0,40,2.83,8267.02,1
+ORD-11702,2025-05-09,Europe,Enterprise,Email,AI Insights,1,5,21.42,382.85,88,6.7,4,24,3.76,10015.0,0
+ORD-10387,2025-05-10,Latin America,SMB,Paid Search,AI Insights,0,10,13.07,611.34,172,4.5,0,31,3.1,13733.66,1
+ORD-10099,2025-05-11,Latin America,Enterprise,Paid Search,BI Platform,1,8,0.82,414.32,97,7.9,4,36,2.22,17178.61,1
+ORD-11792,2025-05-13,North America,Consumer,Social,AI Insights,0,6,11.63,672.07,182,2.6,1,32,2.73,5300.34,1
+ORD-11334,2025-05-14,Latin America,Consumer,Referral,BI Platform,1,12,7.54,234.35,60,8.7,2,10,2.58,9581.34,1
+ORD-10221,2025-05-14,Europe,Enterprise,Referral,BI Platform,1,6,19.92,458.8,123,3.3,2,32,3.56,10751.16,1
+ORD-11025,2025-05-15,Europe,Consumer,Referral,BI Platform,0,6,3.49,60.0,39,3.1,0,34,3.39,4701.39,0
+ORD-11299,2025-05-15,Europe,Enterprise,Email,AI Insights,0,10,10.28,219.98,55,3.8,1,29,2.88,23259.55,1
+ORD-10842,2025-05-15,Africa,SMB,Social,BI Platform,0,5,11.82,324.56,89,4.8,4,6,2.67,5674.74,0
+ORD-11540,2025-05-15,Asia-Pacific,SMB,Referral,AI Insights,1,6,6.83,401.55,129,5.6,4,19,2.61,8864.54,1
+ORD-10866,2025-05-17,Asia-Pacific,Consumer,Organic,BI Platform,1,9,10.78,225.11,78,5.1,8,24,3.14,6883.04,0
+ORD-10559,2025-05-18,Europe,Enterprise,Organic,BI Platform,0,12,15.64,232.63,87,5.1,0,41,2.42,22196.27,1
+ORD-11577,2025-05-18,Asia-Pacific,Consumer,Organic,BI Platform,1,9,12.78,181.53,85,3.8,1,27,2.24,6728.68,1
+ORD-10036,2025-05-18,North America,Enterprise,Social,Training Services,1,13,16.47,303.44,105,4.1,1,34,3.69,12799.67,1
+ORD-10618,2025-05-18,North America,Enterprise,Social,AI Insights,0,1,21.31,605.11,153,3.5,3,40,3.24,2130.21,1
+ORD-10746,2025-05-19,Europe,Consumer,Email,AI Insights,1,3,12.18,316.7,102,6.2,1,14,3.46,2348.25,0
+ORD-10756,2025-05-20,Europe,Enterprise,Social,Data Prep,1,10,13.13,599.32,155,6.4,2,37,2.8,14298.96,1
+ORD-11749,2025-05-21,Europe,Consumer,Organic,AI Insights,1,13,0.0,234.51,62,4.5,3,25,3.24,13681.82,1
+ORD-11738,2025-05-22,Africa,Enterprise,Social,AI Insights,1,4,16.68,296.22,81,7.2,1,21,3.11,8797.3,1
+ORD-10818,2025-05-23,Africa,Consumer,Organic,BI Platform,0,11,17.74,285.0,92,5.1,0,20,2.99,7483.03,0
+ORD-11653,2025-05-23,North America,Enterprise,Email,Data Prep,0,6,0.0,128.48,66,5.6,1,8,3.0,10057.04,0
+ORD-11259,2025-05-23,Latin America,SMB,Paid Search,Data Prep,0,3,14.81,887.8,223,3.9,2,20,2.66,2618.91,0
+ORD-11563,2025-05-24,Latin America,SMB,Paid Search,Data Prep,0,12,2.1,874.34,227,5.8,0,30,3.1,11838.36,1
+ORD-11535,2025-05-25,Europe,SMB,Referral,AI Insights,0,12,3.4,203.97,83,5.9,0,1,1.84,18050.29,1
+ORD-11736,2025-05-25,Latin America,Enterprise,Email,BI Platform,1,12,8.6,211.46,60,5.5,1,19,2.44,23833.14,1
+ORD-10529,2025-05-25,Europe,SMB,Social,BI Platform,0,13,17.1,354.49,120,5.2,4,7,2.59,14205.25,0
+ORD-11642,2025-05-25,Europe,Enterprise,Paid Search,BI Platform,0,8,7.09,823.59,198,2.9,1,29,3.99,16112.07,1
+ORD-10453,2025-05-26,North America,SMB,Paid Search,BI Platform,0,13,12.56,896.49,223,5.0,2,27,2.87,15416.21,1
+ORD-10542,2025-05-26,Asia-Pacific,Consumer,Organic,BI Platform,1,13,4.03,153.25,68,4.4,0,26,3.62,10878.74,1
+ORD-11001,2025-05-26,Europe,SMB,Social,BI Platform,1,3,0.03,372.93,87,7.0,1,13,3.06,4015.85,1
+ORD-11452,2025-05-28,Asia-Pacific,SMB,Referral,AI Insights,0,4,14.32,548.28,142,7.2,2,28,2.49,5527.08,1
+ORD-10781,2025-05-28,Latin America,Consumer,Paid Search,Data Prep,0,5,8.63,943.55,203,4.5,1,13,2.77,2842.55,0
+ORD-10082,2025-05-30,Asia-Pacific,SMB,Paid Search,Data Prep,1,2,11.46,918.59,243,5.8,1,6,3.1,2042.16,1
+ORD-11506,2025-06-01,Asia-Pacific,Enterprise,Organic,AI Insights,0,1,8.48,409.32,97,1.9,1,27,2.86,2358.19,0
+ORD-10071,2025-06-03,Europe,SMB,Referral,BI Platform,1,11,8.33,395.76,105,4.6,0,40,3.1,13666.39,1
+ORD-11731,2025-06-03,North America,Enterprise,Email,AI Insights,1,3,8.91,283.29,67,6.8,4,13,3.09,6980.27,1
+ORD-10675,2025-06-04,Europe,Enterprise,Organic,Data Prep,1,11,13.79,211.76,51,5.1,2,29,3.45,15881.69,1
+ORD-10983,2025-06-04,Europe,SMB,Social,AI Insights,1,6,8.53,382.14,106,5.1,2,45,3.0,8684.05,1
+ORD-11081,2025-06-04,Latin America,Enterprise,Organic,Data Prep,1,7,0.0,384.52,133,5.5,0,25,3.34,11893.88,1
+ORD-10910,2025-06-05,Asia-Pacific,Consumer,Referral,BI Platform,1,3,11.47,216.45,66,2.4,1,25,2.99,1925.25,0
+ORD-10315,2025-06-05,Europe,Consumer,Paid Search,BI Platform,0,2,8.29,799.26,197,4.7,0,14,2.52,1686.42,0
+ORD-10773,2025-06-07,Asia-Pacific,Consumer,Organic,Data Prep,0,2,13.33,321.66,116,6.8,2,16,2.96,1375.78,0
+ORD-11041,2025-06-07,Asia-Pacific,SMB,Organic,Training Services,0,3,9.79,155.2,43,4.3,2,27,3.15,2161.15,0
+ORD-10793,2025-06-07,North America,Enterprise,Email,Data Prep,0,4,3.82,139.94,58,3.0,2,36,2.86,5768.88,0
+ORD-10580,2025-06-08,Europe,Consumer,Email,Data Prep,1,3,11.29,401.82,120,4.8,0,21,2.8,1802.54,0
+ORD-10156,2025-06-08,North America,SMB,Paid Search,BI Platform,0,7,19.66,730.54,180,3.9,3,28,2.57,7481.11,1
+ORD-11660,2025-06-08,North America,SMB,Email,BI Platform,0,1,0.0,197.65,63,5.0,2,26,2.51,1295.89,0
+ORD-10363,2025-06-09,North America,SMB,Paid Search,Training Services,1,5,16.0,1194.97,284,2.0,3,7,3.37,3133.61,1
+ORD-10705,2025-06-10,Africa,Enterprise,Organic,Training Services,0,4,8.98,261.63,73,5.5,1,8,3.52,4389.78,0
+ORD-11027,2025-06-10,Europe,Enterprise,Paid Search,Data Prep,1,4,10.03,1187.33,287,5.5,1,24,3.03,5809.02,0
+ORD-11636,2025-06-11,Europe,SMB,Organic,BI Platform,0,4,12.0,153.21,65,2.2,2,27,2.72,4833.27,1
+ORD-10794,2025-06-11,North America,SMB,Paid Search,BI Platform,0,7,3.67,816.34,205,2.2,2,17,3.05,8987.13,0
+ORD-10999,2025-06-12,North America,Consumer,Paid Search,AI Insights,0,8,13.14,604.44,149,4.8,1,24,2.96,6723.22,0
+ORD-10686,2025-06-14,Europe,Consumer,Social,Data Prep,1,4,12.47,535.4,131,3.9,3,24,1.84,2174.81,0
+ORD-10219,2025-06-14,Europe,SMB,Social,BI Platform,1,6,2.86,562.1,116,3.2,2,21,3.45,7820.49,1
+ORD-10779,2025-06-14,Asia-Pacific,Consumer,Organic,Data Prep,0,6,13.39,376.45,110,4.1,3,22,2.67,3099.63,0
+ORD-10006,2025-06-15,Asia-Pacific,Enterprise,Organic,Data Prep,0,8,11.03,163.07,52,5.0,2,25,2.74,12443.03,0
+ORD-10845,2025-06-16,Latin America,Consumer,Paid Search,BI Platform,1,2,11.99,825.24,202,3.9,2,20,3.43,1536.47,1
+ORD-11646,2025-06-19,North America,SMB,Referral,Data Prep,0,2,28.21,244.71,68,5.0,1,9,3.05,1026.09,0
+ORD-10283,2025-06-19,North America,Enterprise,Paid Search,AI Insights,0,4,13.2,994.11,233,7.4,2,18,2.57,9135.28,0
+ORD-11778,2025-06-19,Europe,Consumer,Organic,Training Services,1,4,7.47,284.13,84,6.6,2,16,3.24,1629.07,1
+ORD-11402,2025-06-20,Latin America,Consumer,Email,Data Prep,0,10,9.52,360.1,94,3.3,0,30,2.97,5941.07,1
+ORD-10376,2025-06-22,Latin America,SMB,Organic,AI Insights,1,7,9.76,381.05,120,4.9,1,20,3.16,9884.73,1
+ORD-10292,2025-06-23,Latin America,SMB,Referral,Data Prep,0,1,5.8,443.98,117,6.1,2,26,3.36,563.01,0
+ORD-10216,2025-06-24,North America,SMB,Paid Search,Data Prep,1,11,8.8,522.22,130,6.0,0,17,3.12,10301.87,0
+ORD-10308,2025-06-24,North America,SMB,Referral,BI Platform,0,2,4.27,257.87,82,5.2,4,41,3.15,2350.33,0
+ORD-10055,2025-06-24,Asia-Pacific,Consumer,Organic,Data Prep,1,5,2.75,60.0,46,5.2,2,19,2.94,3291.61,1
+ORD-10812,2025-06-26,Latin America,SMB,Email,Data Prep,0,9,20.42,194.73,54,6.1,1,11,2.39,7719.18,1
+ORD-10765,2025-06-27,North America,SMB,Organic,AI Insights,0,3,12.49,289.52,102,6.0,2,39,2.22,4099.37,0
+ORD-10081,2025-06-27,Europe,SMB,Organic,BI Platform,0,8,11.59,266.2,72,3.5,4,1,2.26,9140.55,0
+ORD-10538,2025-06-28,North America,SMB,Email,AI Insights,0,4,16.25,392.11,96,4.3,4,31,2.44,5249.58,0
+ORD-11487,2025-06-29,Europe,SMB,Paid Search,BI Platform,0,7,17.75,959.46,249,5.6,1,37,3.2,7586.15,1
+ORD-11381,2025-06-29,North America,Enterprise,Organic,Data Prep,1,7,5.79,199.58,58,5.3,3,46,3.42,10978.41,1
+ORD-11237,2025-06-30,Europe,Enterprise,Organic,AI Insights,0,13,14.21,277.04,73,8.5,1,33,2.53,28506.92,1
+ORD-11190,2025-07-01,Europe,Consumer,Referral,BI Platform,1,3,10.41,278.57,75,3.8,1,17,3.77,2430.75,1
+ORD-10518,2025-07-02,North America,SMB,Paid Search,Training Services,0,5,11.67,647.13,171,5.7,5,20,2.03,3156.12,0
+ORD-10080,2025-07-03,Asia-Pacific,SMB,Email,BI Platform,1,13,11.56,313.56,71,3.9,0,15,2.44,15014.67,1
+ORD-11325,2025-07-04,Asia-Pacific,Enterprise,Paid Search,Data Prep,1,2,12.72,832.68,215,2.1,0,23,3.0,3172.65,1
+ORD-10050,2025-07-04,North America,Enterprise,Paid Search,BI Platform,0,10,11.16,550.17,158,4.7,3,44,2.98,19437.37,1
+ORD-10993,2025-07-04,North America,Consumer,Organic,BI Platform,1,5,6.82,384.48,107,5.7,1,22,2.6,4347.41,0
+ORD-11684,2025-07-05,North America,SMB,Organic,AI Insights,0,8,8.02,262.18,65,2.8,0,17,3.22,11219.38,1
+ORD-10188,2025-07-05,Asia-Pacific,Consumer,Paid Search,Data Prep,1,7,4.21,838.02,199,2.5,3,10,3.23,4435.09,0
+ORD-10687,2025-07-06,Latin America,Consumer,Organic,BI Platform,1,13,10.78,201.55,76,4.7,1,22,3.38,9748.8,1
+ORD-10594,2025-07-07,North America,SMB,Paid Search,AI Insights,0,10,12.21,849.09,210,3.8,1,1,2.73,13545.79,1
+ORD-10641,2025-07-07,Asia-Pacific,Enterprise,Social,BI Platform,0,1,25.09,397.74,83,6.7,1,32,2.69,1463.3,0
+ORD-10535,2025-07-08,North America,SMB,Organic,AI Insights,1,3,20.02,237.43,82,6.7,2,18,2.91,3830.52,0
+ORD-11521,2025-07-08,Africa,SMB,Paid Search,AI Insights,0,2,11.95,672.16,185,5.6,1,27,2.61,2811.88,0
+ORD-11674,2025-07-09,Asia-Pacific,SMB,Paid Search,AI Insights,0,1,5.73,539.24,132,5.4,1,18,2.92,1238.42,0
+ORD-10393,2025-07-09,Asia-Pacific,Enterprise,Paid Search,BI Platform,1,6,9.36,598.84,145,5.6,1,26,2.88,12012.44,1
+ORD-11269,2025-07-09,Europe,SMB,Referral,Training Services,0,8,13.4,435.68,127,4.3,3,19,2.49,4616.79,0
+ORD-10092,2025-07-10,Europe,SMB,Organic,BI Platform,0,2,14.56,293.89,99,3.3,3,44,2.75,2066.84,0
+ORD-10732,2025-07-10,North America,SMB,Organic,AI Insights,0,13,13.5,182.93,64,6.6,1,27,2.74,17908.7,1
+ORD-10803,2025-07-10,Africa,Consumer,Paid Search,BI Platform,0,13,8.8,880.54,219,4.6,2,17,3.22,10497.42,0
+ORD-10187,2025-07-11,North America,SMB,Organic,BI Platform,1,2,12.6,257.54,102,2.8,2,13,3.23,2316.91,1
+ORD-11248,2025-07-12,Latin America,Consumer,Organic,Training Services,0,8,14.83,205.84,57,8.1,2,11,3.02,3406.34,0
+ORD-10509,2025-07-13,North America,Consumer,Referral,BI Platform,1,13,10.18,289.8,85,5.5,1,29,2.58,9691.85,1
+ORD-10952,2025-07-13,North America,Consumer,Organic,AI Insights,1,4,9.41,288.19,86,5.4,1,32,3.65,3662.88,0
+ORD-10029,2025-07-14,Asia-Pacific,SMB,Organic,AI Insights,0,11,7.6,144.76,77,2.9,1,33,2.91,15746.3,0
+ORD-10819,2025-07-14,North America,Consumer,Referral,Data Prep,0,12,16.21,400.33,101,5.1,1,27,2.62,6656.75,1
+ORD-11159,2025-07-15,Asia-Pacific,Consumer,Social,BI Platform,0,10,17.51,315.43,119,4.8,4,19,3.29,7100.79,0
+ORD-10327,2025-07-16,Africa,SMB,Social,BI Platform,0,11,12.47,737.58,185,5.5,1,24,2.36,12825.74,1
+ORD-11153,2025-07-16,North America,Consumer,Referral,BI Platform,0,3,15.83,369.75,101,4.6,3,11,2.41,2192.18,0
+ORD-11032,2025-07-16,Europe,SMB,Paid Search,BI Platform,0,1,20.1,446.33,127,4.0,2,17,3.36,910.14,0
+ORD-10371,2025-07-17,North America,Enterprise,Organic,Training Services,1,11,10.11,361.97,85,4.0,2,33,2.82,11878.5,0
+ORD-10546,2025-07-17,Europe,Consumer,Organic,BI Platform,0,11,5.82,385.11,139,4.7,0,25,2.42,8620.18,0
+ORD-10243,2025-07-17,Africa,Consumer,Referral,Data Prep,0,1,15.81,292.68,74,4.0,0,25,3.88,269.89,0
+ORD-10284,2025-07-18,Africa,SMB,Social,Data Prep,0,9,15.6,518.1,130,5.7,1,5,3.41,7374.66,0
+ORD-11423,2025-07-18,Europe,SMB,Referral,BI Platform,0,2,12.94,262.84,88,2.5,1,13,2.96,2479.76,1
+ORD-11216,2025-07-18,Europe,Consumer,Organic,Data Prep,1,4,8.12,228.33,93,2.5,2,29,3.21,2249.42,0
+ORD-10101,2025-07-19,Asia-Pacific,Enterprise,Paid Search,Data Prep,1,7,7.24,896.57,208,3.4,2,26,3.28,10738.27,0
+ORD-10166,2025-07-19,Asia-Pacific,Consumer,Referral,AI Insights,1,11,3.71,401.26,133,7.7,2,17,2.6,10185.89,0
+ORD-10366,2025-07-20,Asia-Pacific,Consumer,Referral,Data Prep,1,3,28.52,370.45,124,5.6,1,21,3.54,1493.78,0
+ORD-10488,2025-07-21,Africa,Enterprise,Organic,Training Services,0,10,14.9,196.83,61,3.4,0,25,3.56,9960.55,1
+ORD-11677,2025-07-21,Europe,Consumer,Email,Training Services,0,2,2.97,331.82,112,3.3,2,6,2.83,381.08,1
+ORD-11669,2025-07-21,Asia-Pacific,Consumer,Referral,AI Insights,0,1,16.04,124.59,38,4.8,1,20,3.38,703.76,0
+ORD-11732,2025-07-22,Asia-Pacific,SMB,Paid Search,BI Platform,1,1,5.33,874.68,235,3.2,2,18,3.13,1686.61,0
+ORD-10235,2025-07-22,Asia-Pacific,Consumer,Paid Search,AI Insights,1,13,18.35,548.96,154,4.2,2,6,3.18,10856.54,0
+ORD-10165,2025-07-23,Europe,Enterprise,Email,BI Platform,0,3,16.25,313.42,101,2.9,0,23,3.3,5320.74,1
+ORD-11564,2025-07-23,Asia-Pacific,SMB,Email,BI Platform,0,6,15.92,350.59,94,5.2,0,27,3.8,6388.16,1
+ORD-10651,2025-07-23,Latin America,Consumer,Organic,AI Insights,1,3,17.49,245.4,68,4.7,1,19,3.34,2433.68,0
+ORD-10190,2025-07-24,Latin America,Enterprise,Organic,Data Prep,0,9,10.72,242.91,84,2.4,3,34,2.95,13253.26,0
+ORD-11470,2025-07-24,Latin America,Consumer,Paid Search,AI Insights,1,1,7.94,724.99,188,7.8,0,38,3.43,1099.62,0
+ORD-10789,2025-07-24,Africa,SMB,Referral,AI Insights,0,9,15.85,288.09,65,2.2,1,30,3.32,12004.03,1
+ORD-11580,2025-07-27,Latin America,SMB,Email,Training Services,1,3,6.28,380.1,97,5.9,2,9,3.13,1993.83,0
+ORD-10906,2025-07-29,Europe,Consumer,Paid Search,AI Insights,0,13,14.53,987.31,229,5.6,0,39,2.6,10968.18,1
+ORD-11558,2025-07-29,Asia-Pacific,SMB,Paid Search,Data Prep,0,6,3.4,686.72,165,3.9,1,26,2.41,6018.08,0
+ORD-10841,2025-07-30,Asia-Pacific,Consumer,Paid Search,BI Platform,0,5,14.21,862.97,219,3.1,1,1,2.92,3868.58,0
+ORD-10847,2025-07-30,Asia-Pacific,Consumer,Referral,Training Services,1,2,7.81,411.85,117,5.6,3,21,2.99,1048.45,0
+ORD-10553,2025-07-30,Latin America,SMB,Paid Search,BI Platform,1,7,14.31,561.09,143,8.7,1,11,2.47,7651.18,0
+ORD-11600,2025-07-31,Latin America,Enterprise,Paid Search,AI Insights,0,13,10.29,638.58,166,6.4,2,39,2.66,30236.52,1
+ORD-11694,2025-07-31,Asia-Pacific,Enterprise,Email,AI Insights,1,4,11.75,207.51,50,5.6,3,12,3.81,9127.09,0
+ORD-10699,2025-07-31,North America,SMB,Email,BI Platform,0,1,5.38,262.53,96,6.0,5,24,1.8,913.72,1
+ORD-11058,2025-08-01,Africa,Consumer,Referral,Data Prep,1,5,23.31,389.19,94,4.6,2,18,3.23,2101.23,0
+ORD-10278,2025-08-01,Asia-Pacific,SMB,Organic,AI Insights,0,9,11.25,320.73,88,6.7,0,18,3.28,12447.85,1
+ORD-11389,2025-08-02,North America,SMB,Organic,Training Services,1,5,14.1,268.59,81,5.6,0,33,2.52,2717.98,1
+ORD-11777,2025-08-03,Europe,Enterprise,Email,Training Services,1,7,18.87,227.49,78,4.2,2,32,3.46,6936.45,1
+ORD-10913,2025-08-03,Latin America,Enterprise,Organic,BI Platform,0,11,3.07,272.91,85,3.1,2,1,3.48,23190.23,1
+ORD-11233,2025-08-03,Asia-Pacific,Enterprise,Email,AI Insights,0,8,0.89,460.54,120,6.7,0,32,2.82,20231.71,0
+ORD-11186,2025-08-05,Europe,Enterprise,Paid Search,BI Platform,1,11,18.46,742.67,175,2.9,1,32,3.68,19730.22,0
+ORD-10778,2025-08-06,Asia-Pacific,Enterprise,Social,Data Prep,0,5,25.68,334.15,71,4.5,2,15,2.91,5960.88,0
+ORD-10304,2025-08-06,Asia-Pacific,SMB,Paid Search,Data Prep,1,8,12.0,890.62,251,4.8,1,5,3.5,7140.07,1
+ORD-10437,2025-08-07,Europe,SMB,Social,Data Prep,1,6,8.48,403.65,111,4.4,0,14,3.33,5489.88,0
+ORD-10811,2025-08-07,North America,Consumer,Organic,AI Insights,0,13,20.52,273.46,81,4.8,7,16,1.8,10687.65,0
+ORD-10303,2025-08-07,Europe,Consumer,Referral,AI Insights,0,3,19.61,409.89,113,5.8,2,14,2.91,2484.46,0
+ORD-10271,2025-08-07,North America,SMB,Organic,Training Services,0,12,11.04,203.68,66,3.9,2,24,3.44,7614.2,1
+ORD-11662,2025-08-08,Asia-Pacific,Enterprise,Organic,BI Platform,1,9,15.81,215.92,69,4.8,1,24,3.3,16617.19,1
+ORD-11788,2025-08-08,Asia-Pacific,Consumer,Paid Search,BI Platform,1,6,8.47,879.85,240,3.8,4,15,2.67,4759.66,0
+ORD-11726,2025-08-08,Europe,Enterprise,Referral,BI Platform,0,9,13.01,296.44,98,4.5,1,36,3.54,17090.88,1
+ORD-11193,2025-08-09,Latin America,SMB,Social,AI Insights,0,4,11.71,359.81,98,7.5,2,1,2.84,5605.6,0
+ORD-10479,2025-08-09,Europe,SMB,Paid Search,BI Platform,0,12,13.99,614.55,155,4.5,2,33,3.3,13815.05,1
+ORD-11289,2025-08-11,Africa,Consumer,Social,Data Prep,0,2,10.22,531.64,144,7.2,1,25,2.88,1231.4,0
+ORD-10650,2025-08-12,Europe,SMB,Paid Search,Data Prep,0,2,9.89,250.47,75,4.0,5,23,2.62,1906.38,0
+ORD-10247,2025-08-13,Europe,SMB,Email,BI Platform,0,13,18.58,379.83,96,6.5,0,19,3.12,14072.88,0
+ORD-10321,2025-08-14,Europe,Enterprise,Social,BI Platform,0,7,3.86,251.92,72,2.9,1,13,3.26,14500.7,1
+ORD-11453,2025-08-14,Latin America,SMB,Organic,Data Prep,0,3,8.97,319.12,101,5.8,2,21,2.97,2980.23,0
+ORD-11228,2025-08-14,Latin America,SMB,Email,BI Platform,1,11,5.87,301.08,102,5.0,2,24,3.28,14023.81,1
+ORD-10195,2025-08-15,North America,Consumer,Email,AI Insights,0,2,11.05,315.02,111,6.1,2,28,2.02,1763.58,0
+ORD-10103,2025-08-15,Latin America,Enterprise,Email,AI Insights,0,7,1.89,155.76,65,5.1,2,20,2.8,17732.44,1
+ORD-10832,2025-08-16,Europe,Consumer,Social,AI Insights,0,5,8.66,408.8,108,4.7,2,1,2.68,4592.38,0
+ORD-10352,2025-08-17,Africa,Consumer,Social,AI Insights,1,1,13.16,355.13,102,6.4,3,16,2.83,486.32,1
+ORD-11341,2025-08-17,Asia-Pacific,Enterprise,Organic,Data Prep,1,1,11.04,267.65,91,4.5,2,14,3.19,1394.56,0
+ORD-10871,2025-08-18,North America,SMB,Paid Search,BI Platform,0,1,5.09,820.62,213,6.0,2,26,2.9,1460.83,0
+ORD-10301,2025-08-18,North America,Enterprise,Email,BI Platform,0,1,12.45,161.62,40,4.5,0,20,3.59,2123.15,1
+ORD-10718,2025-08-19,Asia-Pacific,SMB,Social,Training Services,1,4,5.39,315.0,91,6.9,1,40,3.09,2811.15,0
+ORD-11343,2025-08-19,Africa,Enterprise,Social,BI Platform,1,1,31.4,497.9,147,5.5,2,24,3.55,1402.07,1
+ORD-11286,2025-08-20,Europe,Enterprise,Organic,Training Services,0,6,4.19,141.9,59,3.6,1,28,2.76,7046.45,0
+ORD-11699,2025-08-20,Asia-Pacific,Consumer,Organic,BI Platform,0,9,16.39,246.5,89,1.6,0,22,2.85,6451.88,1
+ORD-11494,2025-08-20,Europe,SMB,Social,BI Platform,1,1,6.92,406.29,122,5.7,2,10,3.47,1302.03,1
+ORD-10900,2025-08-21,Europe,SMB,Organic,BI Platform,0,9,7.5,322.07,93,2.3,5,33,2.49,11419.16,0
+ORD-10386,2025-08-22,Asia-Pacific,Consumer,Organic,Training Services,1,3,9.49,266.93,95,5.0,3,14,3.0,1566.82,0
+ORD-11257,2025-08-24,Asia-Pacific,Enterprise,Referral,Training Services,1,11,10.24,492.13,131,1.2,0,42,4.15,11865.45,1
+ORD-10712,2025-08-24,Asia-Pacific,Enterprise,Paid Search,BI Platform,0,1,12.34,237.07,68,2.1,0,15,3.17,1585.6,0
+ORD-10179,2025-08-25,Asia-Pacific,Enterprise,Social,AI Insights,0,3,11.61,255.69,72,3.3,2,16,3.27,7092.19,0
+ORD-11630,2025-08-25,Europe,SMB,Email,BI Platform,0,8,11.3,211.7,52,4.9,1,23,2.24,9477.5,0
+ORD-11208,2025-08-27,North America,Enterprise,Paid Search,BI Platform,0,2,17.6,943.75,228,2.2,1,34,3.67,3649.28,1
+ORD-11718,2025-08-28,Asia-Pacific,SMB,Paid Search,BI Platform,0,8,11.42,768.13,208,5.9,1,38,2.49,9388.91,1
+ORD-10266,2025-08-29,North America,SMB,Referral,BI Platform,0,4,10.04,319.85,86,4.3,2,3,3.17,5170.82,0
+ORD-10164,2025-08-29,Africa,Consumer,Organic,Training Services,0,10,21.79,195.28,63,5.5,3,18,2.61,4132.42,0
+ORD-11502,2025-08-31,Europe,Enterprise,Organic,AI Insights,1,10,21.11,307.01,99,4.5,4,24,2.8,20465.76,1
+ORD-11062,2025-09-01,North America,SMB,Paid Search,AI Insights,0,12,14.16,850.44,214,4.6,1,27,2.85,15851.39,1
+ORD-10878,2025-09-01,Africa,Consumer,Social,AI Insights,0,7,10.06,635.76,158,4.2,1,21,2.92,6404.12,0
+ORD-11011,2025-09-01,Africa,Consumer,Paid Search,AI Insights,1,7,15.23,807.55,208,1.6,2,5,3.66,6099.07,1
+ORD-10467,2025-09-01,Latin America,SMB,Email,AI Insights,0,2,20.3,229.05,86,5.7,3,25,2.47,2373.33,0
+ORD-11519,2025-09-02,North America,SMB,Referral,AI Insights,1,13,24.11,365.99,89,8.5,3,11,2.55,15470.43,1
+ORD-11548,2025-09-02,Europe,Consumer,Social,AI Insights,0,4,19.86,505.61,127,4.6,1,25,3.64,3126.84,1
+ORD-11770,2025-09-02,Africa,Consumer,Organic,Data Prep,0,8,14.55,280.81,78,6.0,1,1,3.08,4853.73,1
+ORD-11425,2025-09-03,Europe,Consumer,Referral,AI Insights,0,6,7.1,188.49,56,3.0,1,28,3.75,5599.09,1
+ORD-11622,2025-09-04,Asia-Pacific,SMB,Organic,BI Platform,1,8,13.19,257.92,67,6.5,3,5,2.95,9224.95,1
+ORD-11377,2025-09-04,Asia-Pacific,SMB,Organic,AI Insights,0,10,1.33,163.45,59,5.5,4,14,2.7,15329.44,0
+ORD-10972,2025-09-07,North America,Consumer,Organic,Training Services,1,10,9.2,321.35,104,4.8,3,15,2.53,4210.6,0
+ORD-10944,2025-09-07,Europe,SMB,Paid Search,BI Platform,1,11,19.4,240.52,65,4.1,2,9,2.5,11940.11,1
+ORD-11756,2025-09-07,North America,SMB,Referral,Training Services,1,7,10.35,337.61,90,3.4,2,36,3.76,4701.61,1
+ORD-11324,2025-09-08,Europe,Enterprise,Paid Search,Data Prep,1,10,14.59,526.02,116,5.1,0,28,3.29,14221.1,1
+ORD-11530,2025-09-09,Europe,Consumer,Paid Search,BI Platform,0,2,6.64,601.58,135,5.3,1,32,2.33,1383.64,0
+ORD-10863,2025-09-11,Africa,Enterprise,Social,AI Insights,0,10,11.99,550.57,153,4.4,1,26,3.27,22602.69,1
+ORD-11053,2025-09-12,North America,SMB,Organic,BI Platform,0,2,4.29,257.48,71,5.3,0,16,2.75,2177.04,0
+ORD-10100,2025-09-13,Latin America,SMB,Social,BI Platform,0,9,12.59,411.37,107,4.7,2,15,2.92,10223.77,1
+ORD-11410,2025-09-13,Asia-Pacific,SMB,Organic,BI Platform,1,5,8.81,289.43,82,3.4,3,13,2.76,5936.15,0
+ORD-11285,2025-09-13,Latin America,SMB,Social,Data Prep,1,1,0.21,694.27,167,4.3,1,15,3.12,1241.53,1
+ORD-10368,2025-09-14,Europe,SMB,Paid Search,Data Prep,1,7,18.79,485.04,140,4.3,2,26,2.59,5790.53,0
+ORD-11477,2025-09-14,Latin America,SMB,Organic,BI Platform,1,3,12.65,230.61,71,6.2,1,31,2.96,3762.21,1
+ORD-10742,2025-09-15,Asia-Pacific,SMB,Referral,BI Platform,1,2,9.26,404.81,104,3.1,0,34,3.84,2133.68,1
+ORD-10982,2025-09-15,Asia-Pacific,SMB,Social,AI Insights,0,2,22.55,302.51,76,4.0,0,10,3.22,2409.63,1
+ORD-10010,2025-09-16,Europe,Enterprise,Email,BI Platform,0,13,7.97,144.93,44,3.1,0,36,3.09,25811.22,1
+ORD-10630,2025-09-16,Latin America,Consumer,Social,Data Prep,0,11,13.95,368.54,105,5.4,3,23,2.57,6063.96,1
+ORD-10108,2025-09-17,North America,Consumer,Paid Search,AI Insights,1,9,6.9,828.3,211,6.9,2,26,2.93,8805.57,1
+ORD-11043,2025-09-18,Asia-Pacific,Enterprise,Organic,AI Insights,0,12,18.91,298.75,82,5.7,0,49,2.77,25529.07,1
+ORD-10840,2025-09-18,North America,Consumer,Organic,AI Insights,1,8,20.45,326.17,96,2.0,3,34,3.43,6379.01,1
+ORD-10880,2025-09-18,Europe,Consumer,Paid Search,AI Insights,0,2,21.84,542.04,157,3.3,0,15,3.9,1388.88,0
+ORD-10510,2025-09-18,North America,Consumer,Paid Search,Training Services,1,4,17.62,718.13,186,1.0,1,4,3.92,1515.88,1
+ORD-10601,2025-09-21,Asia-Pacific,Consumer,Email,BI Platform,1,7,3.18,257.9,79,6.2,1,6,2.74,6024.96,1
+ORD-10905,2025-09-22,Asia-Pacific,SMB,Paid Search,BI Platform,0,7,23.3,360.11,94,6.2,3,31,2.72,7218.93,0
+ORD-11592,2025-09-22,Latin America,Consumer,Organic,Training Services,0,5,18.43,152.93,49,1.8,2,33,2.63,1833.09,1
+ORD-10600,2025-09-23,Europe,SMB,Organic,Data Prep,1,1,10.25,213.98,55,4.0,1,10,3.49,1076.33,1
+ORD-10514,2025-09-23,Europe,SMB,Email,BI Platform,0,9,13.73,459.79,127,4.0,3,17,2.97,10057.29,1
+ORD-10172,2025-09-23,North America,Consumer,Email,Data Prep,1,5,15.7,218.62,60,2.8,1,22,3.03,2280.32,1
+ORD-11128,2025-09-24,Asia-Pacific,SMB,Referral,Data Prep,0,7,16.59,102.59,49,2.6,1,20,3.54,6015.03,0
+ORD-11195,2025-09-24,North America,SMB,Organic,Data Prep,0,12,14.75,315.94,101,7.8,3,19,2.84,10274.66,0
+ORD-10654,2025-09-24,Asia-Pacific,SMB,Social,BI Platform,1,9,18.06,211.93,54,4.6,2,32,3.92,10084.31,1
+ORD-11595,2025-09-25,Asia-Pacific,Consumer,Social,Training Services,0,7,7.47,640.52,139,4.6,2,17,2.95,2784.12,1
+ORD-10024,2025-09-25,Asia-Pacific,Consumer,Email,Training Services,0,13,8.77,223.62,76,4.7,1,23,2.4,5493.48,0
+ORD-10947,2025-09-26,Asia-Pacific,Enterprise,Paid Search,AI Insights,1,6,8.85,660.67,193,3.0,1,31,3.44,13616.93,1
+ORD-10203,2025-09-26,North America,SMB,Organic,Training Services,0,9,7.05,234.38,70,2.8,3,20,3.16,6034.69,1
+ORD-10883,2025-09-26,Europe,SMB,Paid Search,BI Platform,0,12,9.9,726.4,175,5.9,1,29,2.66,14131.02,0
+ORD-11019,2025-09-29,Europe,Consumer,Referral,AI Insights,1,9,16.14,294.23,86,4.3,2,15,2.97,7314.36,1
+ORD-11747,2025-09-29,Africa,Consumer,Email,AI Insights,1,6,16.25,210.2,74,6.2,2,25,3.38,5054.47,1
+ORD-11518,2025-10-02,North America,Enterprise,Organic,BI Platform,1,5,4.99,408.06,111,5.0,2,22,3.32,10518.23,1
+ORD-10109,2025-10-02,Latin America,Consumer,Email,AI Insights,0,7,18.93,331.01,97,7.9,2,7,2.59,5764.37,0
+ORD-10506,2025-10-03,Europe,SMB,Email,AI Insights,0,2,7.36,280.02,82,5.5,2,17,3.7,3065.35,1
+ORD-10328,2025-10-04,Africa,Enterprise,Organic,Training Services,1,6,11.02,198.15,62,5.5,3,21,3.06,6290.33,1
+ORD-10310,2025-10-04,Europe,SMB,Referral,AI Insights,1,12,5.4,354.21,89,8.7,2,41,2.99,17927.12,1
+ORD-11457,2025-10-04,Europe,SMB,Referral,BI Platform,0,1,8.02,447.86,103,5.6,2,28,2.84,1226.91,1
+ORD-10358,2025-10-04,Europe,SMB,Organic,BI Platform,1,6,12.21,187.37,71,4.2,1,2,3.02,7061.71,1
+ORD-10378,2025-10-05,Europe,Enterprise,Referral,AI Insights,0,7,16.35,281.79,100,4.4,1,36,2.65,15389.17,1
+ORD-11472,2025-10-06,North America,SMB,Paid Search,Data Prep,0,2,23.89,1003.93,234,4.9,4,19,2.16,1456.27,0
+ORD-11152,2025-10-07,North America,Enterprise,Paid Search,Training Services,0,6,11.28,481.62,118,1.9,2,29,3.28,6007.19,1
+ORD-11686,2025-10-07,Europe,SMB,Email,AI Insights,1,12,14.85,242.91,76,3.8,3,15,2.84,16359.43,1
+ORD-10821,2025-10-08,Africa,Consumer,Organic,BI Platform,0,10,8.03,148.17,78,8.2,1,2,2.65,7701.13,0
+ORD-10462,2025-10-08,Latin America,SMB,Organic,AI Insights,0,8,13.76,254.83,79,6.9,1,24,2.62,10944.19,1
+ORD-11765,2025-10-09,North America,Consumer,Social,Data Prep,0,1,1.8,685.46,167,6.7,0,29,2.62,810.01,1
+ORD-10544,2025-10-09,North America,Consumer,Paid Search,BI Platform,0,5,18.39,566.2,133,4.3,1,30,3.3,3024.78,1
+ORD-10504,2025-10-09,Africa,SMB,Social,Data Prep,1,4,16.74,299.88,89,7.4,4,4,2.27,2989.17,0
+ORD-11570,2025-10-09,Europe,Consumer,Email,AI Insights,0,10,4.18,436.28,106,3.6,3,11,2.68,9519.65,1
+ORD-11094,2025-10-10,Africa,Consumer,Paid Search,Training Services,0,12,12.62,719.44,202,3.8,0,19,3.36,5277.92,1
+ORD-11635,2025-10-10,Europe,SMB,Referral,AI Insights,0,10,8.23,333.21,118,3.9,3,15,2.97,14212.71,0
+ORD-11200,2025-10-10,Africa,Consumer,Paid Search,BI Platform,0,13,15.09,937.46,255,7.6,0,7,2.48,9710.2,1
+ORD-11204,2025-10-11,North America,Enterprise,Email,AI Insights,1,12,15.27,262.62,65,4.2,0,20,2.94,26302.35,1
+ORD-11084,2025-10-11,Latin America,SMB,Social,Training Services,0,8,16.42,562.7,143,7.5,2,23,2.74,4318.43,0
+ORD-11404,2025-10-11,North America,Consumer,Organic,Training Services,0,11,12.45,315.37,80,4.7,3,26,3.27,4415.92,0
+ORD-11349,2025-10-12,North America,Enterprise,Email,AI Insights,0,8,4.44,443.07,135,4.1,1,31,3.36,19592.6,1
+ORD-11146,2025-10-12,Asia-Pacific,SMB,Paid Search,BI Platform,0,9,6.36,698.93,174,6.1,1,14,2.61,11133.92,0
+ORD-10981,2025-10-13,Asia-Pacific,Enterprise,Email,Training Services,0,1,8.71,255.19,64,5.9,3,32,3.15,1045.38,1
+ORD-10443,2025-10-14,North America,Enterprise,Social,AI Insights,0,3,3.44,521.43,145,3.4,1,36,3.14,7533.15,1
+ORD-11516,2025-10-14,North America,Consumer,Referral,Data Prep,0,6,10.64,212.42,60,6.6,2,16,3.27,3599.36,0
+ORD-10892,2025-10-16,North America,Consumer,Social,Training Services,0,7,14.74,520.48,133,3.7,0,8,3.19,2608.64,1
+ORD-11412,2025-10-17,Asia-Pacific,Consumer,Organic,BI Platform,1,5,15.81,215.71,68,3.2,0,25,4.02,3330.36,0
+ORD-11383,2025-10-18,Latin America,Enterprise,Organic,BI Platform,0,12,11.98,219.08,94,3.2,1,26,3.26,23317.61,1
+ORD-11784,2025-10-19,North America,Consumer,Organic,BI Platform,0,2,15.47,313.5,67,3.0,1,3,2.77,1524.93,1
+ORD-10194,2025-10-19,North America,SMB,Referral,AI Insights,0,1,19.48,208.86,61,5.4,1,16,2.85,795.72,0
+ORD-10547,2025-10-19,North America,Consumer,Email,AI Insights,1,6,15.03,378.84,126,7.8,2,25,2.24,5302.27,1
+ORD-10644,2025-10-19,Africa,SMB,Email,Data Prep,1,1,13.24,227.5,66,3.0,2,29,3.6,976.62,1
+ORD-10676,2025-10-20,Latin America,Enterprise,Paid Search,AI Insights,0,2,6.07,1112.72,276,5.1,2,43,2.73,4712.47,0
+ORD-11456,2025-10-20,North America,Enterprise,Referral,BI Platform,0,3,29.75,248.14,81,7.0,1,36,2.81,4489.81,1
+ORD-11654,2025-10-21,Latin America,Consumer,Email,BI Platform,0,12,12.74,242.33,67,6.8,1,25,2.56,8824.26,1
+ORD-11247,2025-10-21,North America,SMB,Email,BI Platform,0,4,14.54,389.16,105,3.3,0,11,3.4,4501.19,0
+ORD-11525,2025-10-21,North America,Consumer,Organic,BI Platform,1,9,6.18,259.57,75,4.0,1,41,2.81,7126.33,0
+ORD-11008,2025-10-21,Asia-Pacific,Enterprise,Organic,AI Insights,0,1,18.37,294.23,85,7.5,1,19,2.9,2150.42,0
+ORD-11114,2025-10-21,Latin America,SMB,Referral,BI Platform,1,7,14.47,359.01,109,3.7,2,21,2.98,8110.67,1
+ORD-10694,2025-10-21,Latin America,Consumer,Email,Training Services,1,4,14.41,162.09,58,4.6,2,21,2.88,1682.08,1
+ORD-10259,2025-10-22,Africa,Enterprise,Organic,AI Insights,1,6,18.46,234.67,57,7.2,0,18,2.55,12377.03,1
+ORD-10607,2025-10-22,North America,SMB,Organic,Training Services,0,6,8.3,333.14,90,6.7,2,19,2.73,3643.36,0
+ORD-10236,2025-10-24,Europe,Consumer,Email,BI Platform,0,1,14.86,182.76,64,4.7,2,4,3.3,586.8,0
+ORD-10577,2025-10-24,Africa,SMB,Social,Data Prep,0,3,18.84,407.24,97,8.0,0,33,3.14,2361.33,0
+ORD-10621,2025-10-27,Europe,Enterprise,Organic,Training Services,0,8,26.85,226.23,74,1.2,3,21,3.19,6978.57,0
+ORD-11647,2025-10-27,Asia-Pacific,Consumer,Organic,BI Platform,0,6,9.21,329.79,96,5.9,1,32,2.95,4357.66,0
+ORD-11645,2025-10-27,Europe,SMB,Email,Training Services,0,13,18.86,453.89,142,5.5,1,25,3.79,7746.91,1
+ORD-10797,2025-10-28,North America,SMB,Email,BI Platform,1,6,19.21,270.66,101,5.6,3,7,2.97,6355.99,0
+ORD-10486,2025-10-28,Europe,Consumer,Referral,BI Platform,0,10,10.65,296.38,97,4.5,0,20,3.63,7709.87,0
+ORD-11212,2025-10-29,Africa,Consumer,Referral,Data Prep,0,7,11.58,250.78,90,5.7,4,9,2.16,3967.85,1
+ORD-11623,2025-10-29,North America,SMB,Organic,Data Prep,0,10,3.84,204.6,67,4.4,0,24,2.86,9869.63,1
+ORD-10540,2025-10-30,Latin America,Enterprise,Paid Search,AI Insights,1,5,20.37,720.23,180,4.8,2,22,2.77,10181.71,1
+ORD-11123,2025-10-31,North America,SMB,Referral,BI Platform,0,13,16.13,279.6,75,6.4,1,17,2.34,14895.97,0
+ORD-11236,2025-10-31,North America,SMB,Organic,BI Platform,1,5,1.25,235.22,91,4.6,3,28,2.75,6340.79,0
+ORD-11596,2025-11-01,North America,Enterprise,Paid Search,AI Insights,0,3,4.67,794.95,196,4.3,4,9,1.9,7190.45,1
+ORD-10473,2025-11-01,North America,Consumer,Organic,BI Platform,1,2,23.54,147.29,33,2.9,1,13,3.23,1154.17,0
+ORD-10299,2025-11-02,Asia-Pacific,Enterprise,Organic,BI Platform,1,2,9.89,256.72,79,4.5,1,39,3.33,4130.26,1
+ORD-10173,2025-11-02,Latin America,SMB,Email,Training Services,0,11,26.88,420.68,127,6.3,1,1,2.58,6118.48,1
+ORD-11771,2025-11-04,Asia-Pacific,Enterprise,Social,AI Insights,0,11,16.37,499.04,99,6.3,2,28,3.21,23375.12,0
+ORD-10588,2025-11-04,North America,Consumer,Organic,Training Services,1,1,9.52,264.61,85,2.9,0,23,3.28,788.47,0
+ORD-10633,2025-11-05,Europe,SMB,Email,BI Platform,1,12,13.82,178.46,38,6.3,0,17,2.26,13420.78,1
+ORD-10631,2025-11-05,Asia-Pacific,Consumer,Organic,Data Prep,0,7,24.17,281.54,92,7.4,1,30,2.94,3541.71,0
+ORD-11373,2025-11-05,Asia-Pacific,Consumer,Social,Training Services,0,4,10.97,605.44,159,2.6,2,36,3.02,1553.42,1
+ORD-11417,2025-11-07,Africa,Enterprise,Referral,BI Platform,1,7,8.91,266.55,94,5.9,0,17,3.08,13624.96,1
+ORD-10049,2025-11-08,North America,Consumer,Social,Data Prep,1,9,2.0,686.32,159,3.1,0,32,3.35,5711.06,0
+ORD-11278,2025-11-08,Asia-Pacific,SMB,Paid Search,BI Platform,1,5,7.36,509.65,116,2.2,3,28,3.45,6677.68,1
+ORD-10620,2025-11-08,Asia-Pacific,Enterprise,Organic,Training Services,0,2,11.68,345.95,120,4.6,0,21,2.87,2067.81,0
+ORD-10329,2025-11-08,North America,Enterprise,Social,BI Platform,0,3,10.22,248.24,76,4.0,0,15,3.52,5751.79,1
+ORD-10191,2025-11-09,North America,SMB,Paid Search,AI Insights,0,13,8.79,705.58,179,5.3,0,21,3.27,18511.57,0
+ORD-10253,2025-11-10,North America,Consumer,Paid Search,Data Prep,1,13,10.81,354.26,114,5.1,0,17,2.46,7690.73,1
+ORD-10764,2025-11-10,Latin America,SMB,Email,Training Services,1,8,16.5,318.72,90,4.1,1,12,3.35,4442.08,0
+ORD-11603,2025-11-10,Asia-Pacific,Consumer,Paid Search,Data Prep,1,12,18.64,907.31,232,6.8,0,17,3.04,6228.95,1
+ORD-10522,2025-11-10,North America,SMB,Social,AI Insights,0,3,22.34,246.08,62,3.8,1,13,3.2,3958.8,1
+ORD-10220,2025-11-10,Europe,SMB,Email,Data Prep,0,4,19.51,264.23,77,4.7,2,8,2.72,3542.93,0
+ORD-11092,2025-11-11,North America,SMB,Email,Training Services,0,1,20.62,207.11,65,6.3,0,32,2.47,635.83,0
+ORD-10635,2025-11-11,North America,Consumer,Organic,Training Services,1,9,6.78,217.42,72,6.6,2,36,2.75,3937.27,0
+ORD-10682,2025-11-11,North America,Enterprise,Referral,AI Insights,0,9,16.23,351.55,106,5.6,1,32,3.7,19736.72,1
+ORD-10992,2025-11-12,Asia-Pacific,Consumer,Email,BI Platform,1,5,11.34,357.03,81,4.3,2,19,2.78,3771.2,0
+ORD-11016,2025-11-12,Asia-Pacific,SMB,Organic,Data Prep,0,8,17.36,281.96,71,5.5,0,15,2.74,6634.77,0
+ORD-10770,2025-11-13,North America,Enterprise,Paid Search,Training Services,0,13,0.0,444.12,114,5.5,3,6,3.47,15776.13,1
+ORD-11742,2025-11-13,North America,Consumer,Social,AI Insights,0,3,3.75,198.63,65,2.0,3,9,2.74,2836.41,0
+ORD-11648,2025-11-14,Latin America,SMB,Organic,Data Prep,0,6,9.51,168.86,69,8.3,3,14,1.98,5359.56,0
+ORD-10035,2025-11-15,North America,Enterprise,Organic,BI Platform,1,10,15.17,333.1,108,4.8,2,35,3.2,18509.57,1
+ORD-10265,2025-11-16,North America,Consumer,Paid Search,AI Insights,0,5,7.68,935.13,242,5.8,3,26,2.92,4776.38,0
+ORD-10270,2025-11-16,North America,Consumer,Paid Search,AI Insights,0,13,7.91,687.54,181,4.3,2,7,3.07,12294.65,0
+ORD-11612,2025-11-17,Asia-Pacific,SMB,Social,BI Platform,0,6,12.6,419.45,105,5.9,1,1,2.65,7045.51,0
+ORD-11579,2025-11-18,Asia-Pacific,Consumer,Referral,AI Insights,0,12,15.18,228.73,53,5.2,2,50,2.57,10261.35,1
+ORD-10287,2025-11-18,Europe,SMB,Social,BI Platform,1,1,8.65,553.92,139,3.9,3,10,3.25,1177.24,0
+ORD-10804,2025-11-18,North America,Enterprise,Paid Search,BI Platform,0,1,3.93,602.58,171,4.5,1,33,3.48,2106.43,0
+ORD-11735,2025-11-19,Asia-Pacific,Consumer,Email,AI Insights,1,6,9.84,101.45,29,3.0,3,18,2.81,5342.83,1
+ORD-11262,2025-11-19,Europe,Enterprise,Paid Search,BI Platform,0,6,18.8,579.85,154,4.1,2,25,2.89,10775.92,1
+ORD-11254,2025-11-19,North America,SMB,Organic,Data Prep,1,6,7.6,62.63,39,3.2,1,32,4.22,5672.27,1
+ORD-11020,2025-11-20,Latin America,SMB,Organic,Data Prep,1,1,11.99,265.64,78,8.3,3,23,2.76,1042.71,0
+ORD-11421,2025-11-20,Europe,Consumer,Social,Training Services,0,13,14.14,429.98,98,4.4,1,1,2.55,5347.93,1
+ORD-10289,2025-11-20,North America,SMB,Paid Search,Training Services,0,5,8.21,1044.5,263,5.4,3,24,3.08,3358.84,1
+ORD-11357,2025-11-20,Europe,Enterprise,Paid Search,Training Services,0,13,3.53,775.93,176,5.3,2,34,2.74,14813.96,1
+ORD-11513,2025-11-21,Asia-Pacific,SMB,Social,AI Insights,1,5,14.77,365.99,104,4.7,1,21,3.79,7209.04,1
+ORD-11723,2025-11-21,Africa,SMB,Organic,Training Services,0,4,23.22,302.05,87,3.7,1,25,3.33,2148.64,1
+ORD-10262,2025-11-22,Europe,SMB,Email,Data Prep,0,2,3.83,265.44,72,2.2,1,17,4.15,2081.23,1
+ORD-10627,2025-11-22,North America,SMB,Organic,BI Platform,0,10,13.16,312.31,85,1.7,3,26,3.12,11517.83,1
+ORD-11501,2025-11-22,Latin America,SMB,Paid Search,Data Prep,1,9,2.59,869.03,217,6.5,2,3,2.75,8615.31,0
+ORD-11632,2025-11-22,Asia-Pacific,Consumer,Paid Search,BI Platform,1,7,26.11,671.45,173,5.3,3,10,2.9,4328.27,1
+ORD-10636,2025-11-22,Asia-Pacific,SMB,Paid Search,Training Services,0,12,10.44,1038.79,241,3.4,4,15,2.86,7604.57,0
+ORD-10917,2025-11-23,North America,Consumer,Paid Search,AI Insights,0,2,11.4,904.6,215,5.9,0,16,2.9,1742.53,0
+ORD-10075,2025-11-23,North America,Consumer,Social,BI Platform,1,9,13.28,434.12,124,4.5,2,22,3.12,6848.12,1
+ORD-11375,2025-11-24,North America,Enterprise,Paid Search,Data Prep,0,3,3.9,866.37,233,5.9,2,46,2.33,4620.54,0
+ORD-10269,2025-11-24,North America,SMB,Paid Search,Training Services,1,6,4.57,559.37,133,4.2,1,24,2.88,4312.8,1
+ORD-11117,2025-11-24,Asia-Pacific,Consumer,Referral,AI Insights,0,5,14.63,403.8,91,2.7,2,15,2.95,4364.36,0
+ORD-11234,2025-11-24,North America,Consumer,Paid Search,AI Insights,0,5,15.12,317.3,74,3.5,0,15,3.02,4681.1,0
+ORD-10557,2025-11-25,Europe,SMB,Organic,BI Platform,0,6,10.49,149.12,54,6.1,1,26,2.41,7236.51,1
+ORD-11229,2025-11-26,North America,SMB,Social,AI Insights,0,8,10.93,231.37,55,8.1,2,21,2.29,11515.78,0
+ORD-11539,2025-11-26,Europe,SMB,Social,BI Platform,0,1,15.18,177.29,52,6.0,1,1,3.09,1209.53,0
+ORD-10776,2025-11-27,Africa,SMB,Email,AI Insights,0,10,20.38,284.13,86,7.4,4,20,2.44,12048.73,0
+ORD-10916,2025-11-28,North America,SMB,Paid Search,Data Prep,0,3,10.34,935.59,231,2.4,1,16,3.45,2735.78,1
+ORD-10480,2025-11-28,Europe,SMB,Paid Search,BI Platform,1,6,13.11,894.75,225,2.0,6,5,3.48,7052.32,1
+ORD-10634,2025-11-29,North America,SMB,Organic,Training Services,0,7,17.13,313.0,99,4.5,1,16,3.55,4683.11,0
+ORD-11659,2025-11-29,North America,Consumer,Organic,Data Prep,0,8,10.45,235.16,65,4.8,2,9,2.65,4378.52,1
+ORD-11104,2025-11-29,North America,SMB,Organic,AI Insights,0,3,21.33,269.27,83,3.2,1,26,3.36,3816.9,0
+ORD-11607,2025-11-30,North America,Enterprise,Social,BI Platform,1,1,10.24,485.27,111,7.6,1,46,3.15,2066.51,0
+ORD-10439,2025-11-30,Africa,SMB,Social,BI Platform,1,2,17.67,383.3,107,5.3,1,12,3.06,1966.56,0
+ORD-11353,2025-11-30,Europe,Enterprise,Social,Training Services,1,9,7.67,518.74,137,8.6,1,38,2.93,9565.9,0
+ORD-11131,2025-12-02,Europe,Enterprise,Social,Training Services,0,1,20.22,566.28,145,4.5,3,34,2.59,1204.93,0
+ORD-11790,2025-12-04,Asia-Pacific,Consumer,Referral,Data Prep,0,1,9.37,329.94,88,2.6,2,27,3.38,405.59,1
+ORD-10724,2025-12-04,North America,Consumer,Organic,BI Platform,0,2,13.09,327.24,90,5.9,2,19,2.62,1599.45,0
+ORD-10725,2025-12-04,North America,Enterprise,Referral,BI Platform,0,2,20.98,336.07,109,3.2,2,27,3.08,3215.11,1
+ORD-11181,2025-12-07,North America,SMB,Social,AI Insights,1,10,8.46,236.25,72,6.2,0,1,3.17,14455.82,1
+ORD-11225,2025-12-08,Latin America,Enterprise,Paid Search,Training Services,1,10,7.12,863.81,196,4.2,3,2,3.53,10977.89,1
+ORD-11474,2025-12-08,Europe,Consumer,Social,BI Platform,0,11,17.22,420.23,118,6.3,3,24,2.24,7408.2,0
+ORD-10653,2025-12-11,North America,Consumer,Referral,BI Platform,1,11,9.04,491.79,141,3.7,2,20,3.48,8518.71,1
+ORD-11139,2025-12-15,Asia-Pacific,Enterprise,Referral,AI Insights,1,9,10.88,227.66,69,5.6,3,20,2.61,21110.5,1
+ORD-10873,2025-12-15,Europe,SMB,Organic,BI Platform,1,7,12.82,260.14,77,6.8,1,8,2.52,8107.97,0
+ORD-11366,2025-12-17,North America,Enterprise,Paid Search,Training Services,0,10,6.95,650.6,185,5.4,4,21,3.16,10948.86,0
+ORD-11310,2025-12-17,Europe,SMB,Organic,BI Platform,0,11,3.46,254.17,82,6.1,1,13,3.33,14439.93,1
+ORD-11609,2025-12-18,Europe,Enterprise,Organic,Data Prep,0,11,0.0,242.65,91,4.8,3,20,3.71,18073.57,1
+ORD-10330,2025-12-18,Asia-Pacific,Enterprise,Referral,BI Platform,1,2,9.44,235.15,55,1.3,1,26,4.12,4061.02,1
+ORD-11033,2025-12-19,Latin America,Consumer,Paid Search,Training Services,1,8,4.96,469.72,126,7.0,2,17,2.72,4200.01,0
+ORD-10285,2025-12-19,Europe,SMB,Organic,BI Platform,1,12,22.24,119.72,28,3.2,0,1,2.96,12563.99,1
+ORD-11379,2025-12-19,Europe,SMB,Social,AI Insights,0,9,12.96,650.97,156,2.7,2,1,3.18,12056.42,0
+ORD-10590,2025-12-19,Latin America,SMB,Organic,BI Platform,1,9,17.91,224.35,62,6.9,3,23,2.84,9665.13,0
+ORD-11264,2025-12-20,Africa,SMB,Email,BI Platform,1,5,5.65,235.86,88,3.8,3,20,2.93,6037.75,1
+ORD-10322,2025-12-20,Europe,SMB,Paid Search,BI Platform,1,10,7.96,568.42,152,5.0,5,7,2.52,12297.48,0
+ORD-11111,2025-12-21,Europe,Enterprise,Paid Search,BI Platform,0,12,12.43,497.88,124,4.6,2,40,3.37,23040.34,1
+ORD-10120,2025-12-21,Africa,SMB,Referral,Data Prep,1,10,17.67,206.8,64,5.4,1,8,3.39,8337.01,1
+ORD-10057,2025-12-21,Africa,SMB,Paid Search,AI Insights,0,3,5.44,938.84,216,8.0,2,10,1.86,4679.46,0
+ORD-10398,2025-12-21,Europe,Enterprise,Paid Search,AI Insights,0,3,3.62,774.09,193,4.9,1,30,3.26,7208.18,1
+ORD-10364,2025-12-22,Asia-Pacific,Consumer,Paid Search,Data Prep,1,9,14.89,866.8,220,4.7,1,12,3.45,5017.67,1
+ORD-10680,2025-12-22,North America,SMB,Organic,BI Platform,0,7,15.6,133.89,55,3.5,1,23,2.71,8157.73,0
+ORD-10759,2025-12-23,Europe,Enterprise,Email,Training Services,0,5,0.0,320.05,97,5.9,4,46,2.84,6055.96,0
+ORD-11546,2025-12-23,North America,Consumer,Social,AI Insights,0,10,24.49,532.17,127,8.6,2,5,2.15,7826.63,0
+ORD-10223,2025-12-23,Latin America,Enterprise,Organic,AI Insights,0,4,7.87,261.22,98,4.4,5,15,2.64,9964.74,1
+ORD-10097,2025-12-23,North America,SMB,Organic,BI Platform,0,11,9.29,116.76,40,3.7,4,2,3.42,13199.8,0
+ORD-10320,2025-12-24,Latin America,SMB,Organic,AI Insights,0,8,15.46,230.97,88,6.3,1,8,2.99,10680.36,1
+ORD-10536,2025-12-25,Africa,Consumer,Referral,BI Platform,1,13,20.78,324.6,98,6.6,1,24,3.11,8779.48,1
+ORD-10960,2025-12-25,Africa,SMB,Social,Data Prep,0,5,20.38,357.75,94,6.3,0,9,3.39,3786.61,1
+ORD-10456,2025-12-25,Latin America,Consumer,Paid Search,AI Insights,0,5,17.24,703.13,194,3.5,1,34,3.6,3947.58,1
+ORD-11508,2025-12-26,North America,SMB,Referral,Training Services,1,8,24.24,235.61,59,5.9,0,14,3.43,4727.07,1
+ORD-10011,2025-12-27,Latin America,SMB,Paid Search,AI Insights,0,6,12.71,695.26,183,3.1,1,17,3.11,8176.71,0
+ORD-10425,2025-12-27,Asia-Pacific,Enterprise,Social,BI Platform,0,2,25.47,451.06,114,2.9,0,34,3.77,3239.86,0
+ORD-10005,2025-12-27,Latin America,SMB,Organic,AI Insights,1,1,10.43,312.62,107,5.7,0,1,3.17,1322.23,0
+ORD-10800,2025-12-27,Asia-Pacific,SMB,Email,Data Prep,1,1,10.7,309.63,76,5.6,5,9,2.51,1069.41,1
+ORD-11338,2025-12-28,Asia-Pacific,Consumer,Referral,AI Insights,0,9,11.86,283.98,97,3.8,0,7,2.82,7947.03,0
+ORD-10121,2025-12-29,Asia-Pacific,SMB,Referral,BI Platform,0,12,17.49,323.99,91,4.3,2,25,3.06,13088.26,1
+ORD-11205,2025-12-30,North America,Consumer,Email,BI Platform,1,5,16.99,325.21,86,2.0,1,17,3.48,3145.79,1
+ORD-10564,2025-12-31,Asia-Pacific,SMB,Referral,AI Insights,1,1,14.43,288.2,78,6.6,2,36,2.75,1133.89,1
+ORD-11185,2025-12-31,Asia-Pacific,Enterprise,Social,BI Platform,1,3,13.1,448.37,120,4.3,1,13,3.0,5305.88,0
